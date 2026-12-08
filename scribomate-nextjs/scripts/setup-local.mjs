@@ -88,6 +88,60 @@ export function writeEnvLocal(target, content, { force }) {
   return { status: 'replaced', backup };
 }
 
+const PREVIEW_BUCKET = 'tts-voice-previews';
+
+/**
+ * Load the shipped TTS voice previews (supabase/seed-assets/voice-previews/*.mp3) into the local
+ * storage bucket, so the voice picker plays without any API key. Idempotent: an object that is
+ * already there with the same size is skipped. Never throws - a failure is reported as a warning.
+ * `fetchImpl` is injectable for tests. The service key is only sent as a header, never printed.
+ * @returns {Promise<{ uploaded: number, skipped: number, failed: number, total: number }>}
+ */
+export async function uploadVoicePreviews({ dir, apiUrl, serviceKey, fetchImpl = fetch, log = console.log }) {
+  const result = { uploaded: 0, skipped: 0, failed: 0, total: 0 };
+  try {
+    const files = fs.existsSync(dir) ? fs.readdirSync(dir).filter((f) => f.endsWith('.mp3')).sort() : [];
+    result.total = files.length;
+    if (files.length === 0) {
+      log(`No voice previews found in ${dir} - skipped.`);
+      return result;
+    }
+    const headers = { Authorization: `Bearer ${serviceKey}`, apikey: serviceKey };
+    const existing = new Map();
+    const listRes = await fetchImpl(`${apiUrl}/storage/v1/object/list/${PREVIEW_BUCKET}`, {
+      method: 'POST',
+      headers: { ...headers, 'content-type': 'application/json' },
+      body: JSON.stringify({ limit: 10000, prefix: '' }),
+    });
+    if (listRes.ok) {
+      for (const o of await listRes.json()) existing.set(o.name, o.metadata?.size ?? o.metadata?.contentLength);
+    } else {
+      log(`Warning: could not list bucket ${PREVIEW_BUCKET} (HTTP ${listRes.status}); uploading everything.`);
+    }
+    for (const f of files) {
+      const body = fs.readFileSync(path.join(dir, f));
+      if (existing.get(f) === body.length) {
+        result.skipped++;
+        continue;
+      }
+      const res = await fetchImpl(`${apiUrl}/storage/v1/object/${PREVIEW_BUCKET}/${encodeURIComponent(f)}`, {
+        method: 'POST',
+        headers: { ...headers, 'content-type': 'audio/mpeg', 'x-upsert': 'true' },
+        body,
+      });
+      if (res.ok) result.uploaded++;
+      else {
+        result.failed++;
+        log(`Warning: upload of ${f} failed (HTTP ${res.status}).`);
+      }
+    }
+  } catch (e) {
+    result.failed = Math.max(result.failed, 1);
+    log(`Warning: voice previews could not be loaded: ${e instanceof Error ? e.message : e}`);
+  }
+  return result;
+}
+
 // ---------------------------------------------------------------------------------------------
 // Orchestration
 // ---------------------------------------------------------------------------------------------
@@ -122,7 +176,7 @@ function sh(cmd, { capture = false, cwd } = {}) {
   return spawnSync(cmd, { shell: true, cwd, stdio: capture ? ['ignore', 'pipe', 'pipe'] : 'inherit', encoding: 'utf8', maxBuffer: 16 * 1024 * 1024 });
 }
 
-function main() {
+async function main() {
   const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
   const opts = parseArgs(process.argv.slice(2));
   if (opts.help) {
@@ -185,6 +239,18 @@ function main() {
   }
   console.log(envNote);
 
+  step('Loading the voice previews into local storage (so the voice picker plays without an API key)');
+  const previews = await uploadVoicePreviews({
+    dir: path.join(root, 'supabase', 'seed-assets', 'voice-previews'),
+    apiUrl: env.API_URL,
+    serviceKey: env.SERVICE_ROLE_KEY,
+  });
+  if (previews.failed > 0) {
+    console.log(`Voice previews: ${previews.failed} of ${previews.total} could not be loaded - the picker will be silent for those. Run \`npm run setup\` again to retry; everything else works.`);
+  } else {
+    console.log(`Voice previews: ${previews.uploaded} uploaded, ${previews.skipped} already there.`);
+  }
+
   // The demo book comes from supabase/seed-demo.sql, which the CLI applies on the first start of
   // a fresh database - no extra step here.
   const base = `http://localhost:${opts.port}`;
@@ -217,4 +283,4 @@ the demo book does not.
   }
 }
 
-if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) main();
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) await main();

@@ -120,3 +120,48 @@ describe('checkNodeVersion', () => {
     expect(setup.nodeVersionOk('20.11.0', '22.23.4')).toBe(false);
   });
 });
+
+describe('uploadVoicePreviews', () => {
+  let dir: string;
+  beforeEach(() => {
+    dir = fs.mkdtempSync(path.join(os.tmpdir(), 'previews-'));
+    fs.writeFileSync(path.join(dir, 'a.mp3'), Buffer.from('aaaa'));
+    fs.writeFileSync(path.join(dir, 'b.mp3'), Buffer.from('bb'));
+  });
+  afterEach(() => fs.rmSync(dir, { recursive: true, force: true }));
+
+  function fakeFetch(existing: Array<{ name: string; metadata: { size: number } }>, uploadStatus = 200) {
+    const uploads: Array<{ url: string; headers: Record<string, string> }> = [];
+    const impl = async (url: string, init: { method: string; headers: Record<string, string> }) => {
+      if (url.includes('/object/list/')) return { ok: true, status: 200, json: async () => existing };
+      uploads.push({ url, headers: init.headers });
+      return { ok: uploadStatus === 200, status: uploadStatus };
+    };
+    return { impl, uploads };
+  }
+
+  it('uploads new files as audio/mpeg with upsert and skips same-size ones', async () => {
+    const f = fakeFetch([{ name: 'a.mp3', metadata: { size: 4 } }]);
+    const r = await setup.uploadVoicePreviews({ dir, apiUrl: 'http://x', serviceKey: 'k', fetchImpl: f.impl as never, log: () => {} });
+    expect(r).toEqual({ uploaded: 1, skipped: 1, failed: 0, total: 2 });
+    expect(f.uploads).toHaveLength(1);
+    expect(f.uploads[0].url).toBe('http://x/storage/v1/object/tts-voice-previews/b.mp3');
+    expect(f.uploads[0].headers['content-type']).toBe('audio/mpeg');
+    expect(f.uploads[0].headers['x-upsert']).toBe('true');
+  });
+
+  it('re-uploads when the size differs', async () => {
+    const f = fakeFetch([{ name: 'a.mp3', metadata: { size: 1 } }]);
+    const r = await setup.uploadVoicePreviews({ dir, apiUrl: 'http://x', serviceKey: 'k', fetchImpl: f.impl as never, log: () => {} });
+    expect(r.uploaded).toBe(2);
+  });
+
+  it('reports failures without throwing', async () => {
+    const f = fakeFetch([], 500);
+    const r = await setup.uploadVoicePreviews({ dir, apiUrl: 'http://x', serviceKey: 'k', fetchImpl: f.impl as never, log: () => {} });
+    expect(r.failed).toBe(2);
+    const boom = async () => { throw new Error('down'); };
+    const r2 = await setup.uploadVoicePreviews({ dir, apiUrl: 'http://x', serviceKey: 'k', fetchImpl: boom as never, log: () => {} });
+    expect(r2.failed).toBeGreaterThan(0);
+  });
+});
