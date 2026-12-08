@@ -1,0 +1,250 @@
+{
+  "errors": {
+    "notFound": {
+      "title": "Seite nicht gefunden",
+      "description": "Die gesuchte Seite existiert nicht oder wurde verschoben.",
+      "home": "Zur Startseite",
+      "back": "Zurück",
+      "hint": "Tipp: Überprüfe die URL auf Tippfehler."
+    },
+    "general": {
+      "title": "Ein Fehler ist aufgetreten",
+      "description": "Das hätte nicht passieren sollen. Wir haben den Fehler protokolliert.",
+      "details": "Technische Details",
+      "retry": "Erneut versuchen",
+      "home": "Zur Startseite"
+    },
+    "insufficientCredits": {
+      "title": "Nicht genug Credits",
+      "message": "Du brauchst {{required}} Credits — verfügbar: {{available}}.",
+      "cta": "Credits kaufen"
+    }
+  },
+  "imagePicker": {
+    "title": "Bilder auswählen",
+    "maxHint": "Wähle bis zu {{max}} aus",
+    "noStyleSelected": "Keine Stilreferenz",
+    "noImageSelected": "Keine Bildreferenz",
+    "noCharacters": "Keine Charaktere verfügbar",
+    "noMoments": "Keine Szenenbilder verfügbar",
+    "charactersNoImage": "Noch kein Bild generiert"
+  },
+  "footer": {
+    "terms": "AGB",
+    "privacy": "Datenschutz",
+    "imprint": "Impressum",
+    "withdrawal": "Widerruf",
+    "faq": "FAQ",
+    "blog": "Blog",
+    "about": "Über den Gründer",
+    "copyright": "© {{year}} {{brand}}"
+  },
+  "floatingMenu": {
+    "nav": {
+      "home": "Startseite",
+      "bookCreator": "Buch-Ersteller",
+      "sectionCreator": "Abschnitt-Ersteller",
+      "backToBookCreator": "Zurück zum Buch-Ersteller",
+      "backToWhiteboardConversation": "Zurück zur Konversation",
+      "backToWhiteboard": "Zurück zum Whiteboard",
+      "worldEditor": "Welt-Editor",
+      "backToWorldEditor": "Zurück zum Welt-Editor",
+      "plotManagement": "Plot-Verwaltung"
+    },
+    "theme": "Farbschema",
+    "themeLight": "Hell",
+    "themeDark": "Dunkel",
+    "language": "Sprache",
+    "languageEn": "EN",
+    "languageDe": "DE"
+  },
+  "modelSelectorSimple": {
+    "title": "Modell wählen",
+    "creativeFreedom": "Kreative Freiheit",
+    "loading": "Initialisierung...",
+    "noModels": "Keine passenden Modelle gefunden",
+    "advancedMode": "Erweiterte Konfiguration",
+    "parameters": "Parameter",
+    "overspendWarning": {
+      "title": "Wirklich Pro?",
+      "useRecommended": "Flash verwenden ✓",
+      "confirm": "Trotzdem Pro verwenden"
+    }
+  },
+  "common": {
+    "new": "Neu",
+    "add": "Hinzufügen",
+    "newKeyName": "Neuer Schlüsselname...",
+    "continue": "Weiter",
+    "cancel": "Abbrechen",
+    "save": "Speichern",
+    "edit": "Bearbeiten",
+    "delete": "Löschen",
+    "back": "Zurück",
+    "pricing": "Preise",
+    "tryAgain": "Erneut versuchen",
+    "retry": "Erneut versuchen",
+    "login": "Anmelden",
+    "logout": "Abmelden",
+    "userMenu": "Nutzermenü für {{name}}",
+    "refreshing": "Aktualisieren...",
+    "confirm": "Bestätigen",
+    "completed": "Abgeschlossen",
+    "collapse": "Einklappen",
+    "clear": "Löschen",
+    "close": "Schließen",
+    "copied": "Kopiert!",
+    "copy": "Kopieren",
+    "copyFailed": "Kopieren fehlgeschlagen",
+    "copyResponse": "Antwort kopieren",
+    "error": "Fehler",
+    "expand": "Erweitern",
+    "enlarge": "Vergrößern",
+    "showDetails": "Details anzeigen",
+    "hideDetails": "Details ausblenden",
+    "remove": "Entfernen",
+    "none": "Keine",
+    "failed": "Fehlgeschlagen",
+    "loading": "Lädt...",
+    "pin": "Anheften",
+    "reset": "Zurücksetzen",
+    "select": "Auswählen",
+    "selected": "Ausgewählt",
+    "send": "Senden",
+    "success": "Erfolg",
+    "unpin": "Lösen",
+    "unlockedAfterPreviousStep": "Schließe vorherigen Schritt ab, um fortzufahren",
+    "notSelectedYet": "Noch keine(n) {{entity}} ausgewählt",
+    "welcome": "Willkommen",
+    "dismiss": "Schließen",
+    "aria": {
+      "removeTag": "Tag entfernen",
+      "synonymSuggest": "Synonyme vorschlagen"
+    },
+    "relativeTime": {
+      "justNow": "Gerade eben",
+      "minutesAgo": "vor {{count}} Min.",
+      "hoursAgo": "vor {{count}} Std.",
+      "yesterday": "Gestern",
+      "daysAgo": "vor {{count}} Tagen",
+      "weeksAgo": "vor {{count}} Wochen"
+    },
+    "credits": "Credits",
+    "viewAll": "Alle anzeigen",
+    "start": "Start",
+    "goHome": "Zur Startseite",
+    "previous": "Zurück",
+    "next": "Weiter",
+    "done": "Fertig",
+    "showMetadata": "Metadaten anzeigen",
+    "more": "mehr"
+  },
+  "modelSelector": {
+    "badges": {
+      "reasoning": "Reasoning",
+      "verbose": "Ausführlich",
+      "concise": "Knapp",
+      "creative": "Kreativ",
+      "analytical": "Analytisch",
+      "fast": "Schnell",
+      "balanced": "Ausgewogen",
+      "super-budget": "Super Budget",
+      "budget": "Budget",
+      "allround": "Allround",
+      "premium": "Premium"
+    },
+    "changeHint": "Klicken, um KI-Modell zu ändern",
+    "error": "Fehler beim Laden der Modelle",
+    "label": "KI-Modell",
+    "loading": "Modelle werden geladen...",
+    "noModels": "Keine Modelle verfügbar",
+    "noModelsInTier": "Keine Modelle in dieser Qualitätsstufe verfügbar.",
+    "selectModel": "Modell wählen",
+    "simple": "Einfach",
+    "simpleSelection": "Einfache Auswahl",
+    "tierNotAvailable": "Für diese Aufgabe nicht verfügbar - höhere Qualität erforderlich",
+    "tierRecommended": "Empfohlene Qualitätsstufe für diese Aufgabe",
+    "unavailable": "Modell derzeit nicht verfügbar"
+  },
+  "creatorFlow": {
+    "steps": {
+      "outset": "Ausgangspunkt",
+      "type": "Typ",
+      "details": "Details"
+    }
+  },
+  "modeTypeSelection": {
+    "title": "Wähle deinen",
+    "accent": "Ausgangspunkt.",
+    "dek": "Zwei Wege — eine schnelle Geschichte oder deine persönliche im Brainstorming mit genau der Hilfe, die du dir wünschst.",
+    "bookTypeLabel": "Welche Art von Buch?",
+    "selectTypeFirst": "Wähle einen Buchtyp um Modi freizuschalten",
+    "createError": "Buch konnte nicht erstellt werden. Bitte erneut versuchen.",
+    "whiteboard": {
+      "blurb": "Deine persönliche Geschichte — gemeinsam entwickelt.",
+      "feature1": "assistiertes Brainstorming",
+      "feature2": "deine eigene Geschichte"
+    },
+    "wizard": {
+      "blurb": "Klassischer Buch-Wizard — Schritt für Schritt durch alle Felder.",
+      "feature1": "tiefe Kontrolle",
+      "feature2": "alle Optionen"
+    }
+  },
+  "budgetMode": {
+    "title": "Budget Modus",
+    "description": "Minimale API-Kosten."
+  },
+  "nav": {
+    "home": "Startseite",
+    "settings": "Einstellungen",
+    "channels": "Channels",
+    "blog": "Blog",
+    "showcase": "Showcase",
+    "menu": "Menü",
+    "language": "Sprache"
+  },
+  "sidepanel": {
+    "noItems": "Keine Einträge vorhanden"
+  },
+  "expiration": {
+    "expired": "Abgelaufen",
+    "expiresOn": "Läuft ab: {{date}}"
+  },
+  "json": {
+    "title": "JSON-Ansicht"
+  },
+  "auth": {
+    "login": "Anmelden",
+    "welcomeTitle": "Willkommen bei Scribomate",
+    "welcomeSubtitle": "Melde dich an, um KI-gestützte Bücher zu erstellen",
+    "continueWithGoogle": "Mit Google fortfahren",
+    "tosRequiredHint": "Bitte akzeptiere die AGB und Datenschutzerklärung, um fortzufahren",
+    "autoAccountCreation": "Mit Google wird automatisch ein Konto erstellt, falls du noch keins hast.",
+    "logout": "Abmelden",
+    "loginRequired": "Anmeldung erforderlich",
+    "loginRequiredDesc": "Bitte melde dich an, um diese Seite aufzurufen.",
+    "password": {
+      "divider": "oder",
+      "emailLabel": "E-Mail",
+      "passwordLabel": "Passwort",
+      "submit": "Mit E-Mail anmelden",
+      "invalidCredentials": "E-Mail oder Passwort ist falsch.",
+      "emailNotConfirmed": "Diese E-Mail-Adresse ist noch nicht bestätigt.",
+      "pendingApproval": "Dieses Konto ist noch nicht freigeschaltet. Ein Admin kann es unter Admin → Beta-Nutzer freischalten.",
+      "failed": "Anmeldung fehlgeschlagen. Bitte versuche es erneut."
+    }
+  },
+  "ageGroupSelector": {
+    "shortLabel": "Alter:"
+  },
+  "beta": {
+    "bannerGreeting": "Willkommen, {{name}}!",
+    "bannerStatus": "Dein Konto steht auf der Warteliste. Wir benachrichtigen dich, sobald der Beta-Zugang verfügbar ist. Entdecke in der Zwischenzeit unsere Inhalte!",
+    "exploreContent": "Entdecke unsere Inhalte, während du wartest:"
+  },
+  "cost": {
+    "estimate": "ca. {{credits}} Credits",
+    "tooltip": "Realistische Schätzung. Tatsächlicher Verbrauch kann etwas darüber oder darunter liegen."
+  }
+}

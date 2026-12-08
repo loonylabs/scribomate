@@ -1,0 +1,24 @@
+{
+  "jobs": {
+    "status": {
+      "pending": "Preparing…",
+      "running": "Running…",
+      "completed": "Done",
+      "failed": "Failed"
+    },
+    "error": {
+      "insufficientCredits": "You need at least {{required}} credits — available: {{available}}.",
+      "networkError": "Network error. Please try again.",
+      "workerCrashed": "Processing ended unexpectedly. Please try again.",
+      "staleRecovery": "Previous request was cancelled. Please restart."
+    },
+    "toasts": {
+      "completed": "Created successfully",
+      "failed": "Creation failed"
+    },
+    "cta": {
+      "retry": "Try again",
+      "cancel": "Cancel"
+    }
+  }
+}

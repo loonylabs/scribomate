@@ -1,0 +1,605 @@
+{
+  "bookManagement": {
+    "title": "Meine Bücher",
+    "createNew": "Neues Buch erstellen",
+    "newBook": "Neues Buch",
+    "createTitlePlaceholder": "Buchtitel eingeben...",
+    "enterTitle": "Buchtitel eingeben...",
+    "cancel": "Abbrechen",
+    "createButton": "Erstellen",
+    "create": "Erstellen",
+    "creating": "Erstelle...",
+    "loading": "Bücher laden...",
+    "noBooks": "Noch keine Bücher. Erstelle dein erstes Buch!",
+    "noBooksDesc": "Klicke auf \"Neues Buch erstellen\" um loszulegen.",
+    "modified": "Geändert: {{date}}",
+    "selectBook": "Buch verwenden",
+    "switch": "Wechseln",
+    "active": "AKTIV",
+    "created": "Erstellt",
+    "lastModified": "Geändert",
+    "loadError": "Fehler beim Laden der Bücher",
+    "enterTitleError": "Bitte geben Sie einen Buchtitel ein",
+    "createSuccess": "Neues Buch erstellt!",
+    "createError": "Buch konnte nicht erstellt werden",
+    "switchSuccess": "Buch erfolgreich gewechselt!",
+    "switchError": "Buch konnte nicht gewechselt werden",
+    "deleteConfirmTitle": "Buch löschen",
+    "deleteConfirmMessage": "Sind Sie sicher, dass Sie \"{{title}}\" löschen möchten? Dies kann nicht rückgängig gemacht werden.",
+    "deleteSuccess": "Buch gelöscht",
+    "deleteError": "Buch konnte nicht gelöscht werden",
+    "rename": "Umbenennen",
+    "save": "Speichern",
+    "aiRename": "KI Umbenennen",
+    "generating": "Generiere...",
+    "titleEmptyError": "Bitte geben Sie einen Buchtitel ein",
+    "renameEmptyError": "Titel darf nicht leer sein",
+    "renameSuccess": "Buch erfolgreich umbenannt!",
+    "renameError": "Buch konnte nicht umbenannt werden",
+    "aiTitleError": "Fehler beim Generieren des KI-Titels",
+    "untitled": "Unbenanntes Buch",
+    "creditsUsed": "Credits: {{count}}",
+    "creditsLoading": "Credits werden geladen...",
+    "creditsError": "Credits nicht verfügbar",
+    "dateUnknown": "Unbekannt",
+    "dateInvalid": "Ungültiges Datum",
+    "whiteboardComplete": "Whiteboard abgeschlossen",
+    "whiteboardInProgress": "Whiteboard in Arbeit",
+    "bookCreatorComplete": "Book Creator abgeschlossen",
+    "bookCreatorInProgress": "Book Creator in Arbeit",
+    "miraCards": "Mira Cards",
+    "sectionsComplete": "Abgeschlossen",
+    "sectionsInProgress": "In Arbeit",
+    "hasSections": "Hat Abschnitte",
+    "sectionCount": "{{count}} Abschnitt",
+    "sectionCount_other": "{{count}} Abschnitte",
+    "wordCount": "{{count}} Wort",
+    "wordCount_other": "{{count}} Wörter",
+    "bookTypes": {
+      "childrens_book": "Kinderbuch",
+      "young_adult": "Jugendbuch",
+      "novel": "Roman"
+    },
+    "ageGroups": {
+      "2-3": "2–3 J.",
+      "4-6": "4–6 J.",
+      "7-8": "7–8 J.",
+      "9-11": "9–11 J.",
+      "12-13": "12–13 J."
+    },
+    "entryStrategies": {
+      "dialog": "Dialog",
+      "decomposition": "Ideenzerlegung",
+      "wild_ideas": "Wilde Ideen"
+    },
+    "manageBooks": "Bücher verwalten",
+    "switchBook": "Buch wechseln",
+    "aiGenerating": "KI generiert...",
+    "aiSuggestion": "KI-Vorschlag",
+    "aiSuggestions": "KI-Vorschläge",
+    "discardSuggestion": "Verwerfen",
+    "useSuggestion": "Vorschlag verwenden"
+  },
+  "worldManagement": {
+    "title": "Meine Welten",
+    "loading": "Welten laden...",
+    "noWorlds": "Noch keine Welten. Welten werden automatisch erstellt, wenn du den Book Creator nutzt.",
+    "loadError": "Fehler beim Laden der Welten",
+    "deleteConfirmTitle": "Welt löschen",
+    "deleteConfirmMessage": "Bist du sicher, dass du \"{{name}}\" löschen möchtest? Dies kann nicht rückgängig gemacht werden.",
+    "deleteConfirmMessageWithBooks": "Bist du sicher, dass du \"{{name}}\" und die {{bookCount}} zugehörigen Bücher löschen möchtest? Alle Bücher, Abschnitte und Entitäten werden dauerhaft gelöscht. Dies kann nicht rückgängig gemacht werden.",
+    "deleteSuccess": "Welt gelöscht",
+    "deleteError": "Welt konnte nicht gelöscht werden",
+    "renameSuccess": "Welt erfolgreich umbenannt!",
+    "renameError": "Welt konnte nicht umbenannt werden",
+    "renameEmptyError": "Name darf nicht leer sein",
+    "bookCount": "{{count}} Buch",
+    "bookCount_other": "{{count}} Bücher",
+    "entityCount": "{{count}} Entität",
+    "entityCount_other": "{{count}} Entitäten",
+    "toggleBooks": "Bücher",
+    "toggleWorlds": "Welten",
+    "switchToWorlds": "Welten anzeigen",
+    "switchToBooks": "Bücher anzeigen",
+    "openWorld": "Öffnen"
+  },
+  "worldEditor": {
+    "title": "Welt-Editor",
+    "loading": "Welt wird geladen...",
+    "noWorldSelected": "Keine Welt ausgewählt",
+    "description": "Beschreibung",
+    "descriptionPlaceholder": "Beschreibe deine Welt...",
+    "descriptionSaved": "Beschreibung gespeichert",
+    "descriptionError": "Beschreibung konnte nicht gespeichert werden",
+    "characters": "Charaktere",
+    "loadingCharacters": "Charaktere werden geladen...",
+    "noCharacters": "Noch keine Charaktere. Füge deinen ersten Charakter hinzu.",
+    "addCharacter": "Hinzufügen",
+    "newCharacter": "Neuer Charakter",
+    "characterCreated": "Charakter erstellt",
+    "characterCreateError": "Charakter konnte nicht erstellt werden",
+    "characterUpdated": "Charakter aktualisiert",
+    "characterUpdateError": "Charakter konnte nicht aktualisiert werden",
+    "characterDeleted": "Charakter gelöscht",
+    "characterDeleteError": "Charakter konnte nicht gelöscht werden",
+    "deleteCharacterTitle": "Charakter löschen",
+    "deleteCharacterMessage": "Bist du sicher, dass du \"{{name}}\" löschen möchtest?",
+    "characterNamePlaceholder": "Name des Charakters",
+    "characterDescriptionPlaceholder": "Charakterbeschreibung...",
+    "series": "Serien",
+    "loadingSeries": "Serien werden geladen...",
+    "noSeries": "Noch keine Serien. Erstelle eine Serie, um deine Bücher zu organisieren.",
+    "createSeries": "Neu",
+    "newSeries": "Neue Serie",
+    "seriesCreated": "Serie erstellt",
+    "seriesCreateError": "Serie konnte nicht erstellt werden",
+    "untitledSeries": "Unbenannte Serie",
+    "statusDraft": "Entwurf",
+    "statusActive": "Aktiv",
+    "sidepanel": {
+      "overview": "Übersicht"
+    },
+    "worldLore": "Welt-Lore",
+    "loadingLore": "Lade Welt-Lore...",
+    "noWorldLore": "Noch keine Welt-Lore",
+    "loreCreatedInBookCreator": "Welt-Lore wird im Book Creator erstellt, wenn du deine erste Geschichte generierst.",
+    "openBookCreator": "Book Creator öffnen",
+    "immutable": "Kern",
+    "factSource": "Ep. {{episode}}",
+    "characterNaming": "Charaktere:",
+    "placeNaming": "Orte:",
+    "moreFacts": "+{{count}} weitere Fakten",
+    "rules": "Regeln",
+    "places": "Orte",
+    "facts": "Fakten",
+    "loreInfoText": "Details im Hauptbereich ansehen. Im Book Creator bearbeiten.",
+    "createLoreInBookCreator": "Im Book Creator erstellt",
+    "unnamedCharacter": "Unbenannter Charakter",
+    "backToOverview": "Zurück zur Übersicht",
+    "characterNotFound": "Charakter nicht gefunden",
+    "characterNotFoundHint": "Der Charakter wurde möglicherweise gelöscht.",
+    "characterImageCount": "{{count}} Referenzbilder",
+    "createSeriesHint": "Erstelle eine Serie, um deine Bücher zu organisieren"
+  },
+  "genre": {
+    "field": {
+      "name": "Name",
+      "name.placeholder": "Genre-Name...",
+      "description": "Beschreibung",
+      "description.placeholder": "Genre-Beschreibung...",
+      "coreElements": "Kernelemente",
+      "coreElements.placeholder": "Kernelement hinzufügen..."
+    },
+    "step": {
+      "inputTitle": "1. Beschreibe dein Buchkonzept",
+      "inputDescription": "Beschreibe dein Konzept, um passende Genres zu generieren.",
+      "description": "Wähle das Genre für deine Geschichte",
+      "selectionTitle": "2. Genre auswählen",
+      "selectionDescription": "Wähle ein Genre für dein Buch.",
+      "inputPlaceholder": "z.B. Ein lustiges Buch über einen Drachen, der kochen lernt...",
+      "generateButtonText": "Genres generieren"
+    },
+    "panel": {
+      "title": "Genre"
+    }
+  },
+  "worldLore": {
+    "field": {
+      "premise": "Prämisse",
+      "premise.placeholder": "Die Kernprämisse deiner Welt...",
+      "rules": "Weltregeln",
+      "rules.placeholder": "Eine Weltregel hinzufügen...",
+      "places": "Orte",
+      "places.placeholder": "Einen bedeutenden Ort hinzufügen...",
+      "namingConventions": "Namenskonventionen",
+      "facts": "Entdeckte Fakten"
+    },
+    "step": {
+      "inputTitle": "Welt-Lore definieren",
+      "inputDescription": "Lege die Regeln, Orte und Konventionen fest, die deine Welt definieren.",
+      "description": "Definiere Welt-Konsistenz über Episoden hinweg",
+      "selectionTitle": "Generierte Welt-Lore",
+      "selectionDescription": "Wähle die Welt-Lore, die am besten zu deiner Vision passt.",
+      "inputPlaceholder": "Beschreibe deine Welt (Magiesysteme, Regeln, Kulturen, Namensmuster...)",
+      "generateButtonText": "Welt-Lore generieren"
+    },
+    "panel": {
+      "title": "Welt-Lore"
+    },
+    "emptyState": "Generiere Welt-Lore, um Regeln und Orte für deine Welt festzulegen",
+    "generating": "Baue deine Welt..."
+  },
+  "setting": {
+    "field": {
+      "name": "Name",
+      "name.placeholder": "Setting-Name...",
+      "description": "Beschreibung",
+      "description.placeholder": "Setting-Beschreibung...",
+      "location": "Ort",
+      "location.placeholder": "Ort...",
+      "time": "Zeit",
+      "time.placeholder": "Zeitperiode...",
+      "atmosphere": "Atmosphäre",
+      "atmosphere.mood": "Stimmung",
+      "atmosphere.sensoryDetails": "Sensorische Details",
+      "atmosphere.thematicElements": "Thematische Elemente"
+    },
+    "step": {
+      "inputTitle": "3. Setting definieren",
+      "inputDescription": "Beschreibe die Welt, in der deine Geschichte spielt.",
+      "description": "Definiere die Welt und den Zeitraum",
+      "selectionTitle": "4. Setting auswählen",
+      "selectionDescription": "Wähle ein passendes Setting für dein Buch.",
+      "inputPlaceholder": "z.B. In einer mittelalterlichen Welt mit magischen Elementen...",
+      "generateButtonText": "Settings generieren"
+    },
+    "panel": {
+      "title": "Setting"
+    }
+  },
+  "bookType": {
+    "field": {
+      "type": "Typ"
+    },
+    "types": {
+      "childrens_book": "Kinderbuch",
+      "young_adult": "Jugendbuch",
+      "novel": "Roman"
+    },
+    "descriptions": {
+      "childrens_book": "Geschichten für Kinder (6-12 Jahre) mit einfacher Sprache und positiven Werten.",
+      "young_adult": "Coming-of-Age Geschichten für Jugendliche (12-18 Jahre).",
+      "novel": "Komplexe Erzählungen für Erwachsene mit tiefgründigen Charakteren und Handlungssträngen."
+    },
+    "step": {
+      "inputTitle": "Buchtyp auswählen",
+      "inputDescription": "Wähle die Art des Buches, das du erstellen möchtest.",
+      "description": "Wähle deinen Buchtyp",
+      "selectionTitle": "Buchtypen",
+      "selectionDescription": "Wähle ein Format für dein Buch."
+    },
+    "panel": {
+      "title": "Buchtyp"
+    }
+  },
+  "audience": {
+    "field": {
+      "name": "Name",
+      "name.placeholder": "Zielgruppen-Name...",
+      "description": "Beschreibung",
+      "description.placeholder": "Zielgruppen-Beschreibung...",
+      "age": "Alter",
+      "age.placeholder": "Altersbereich...",
+      "interests": "Interessen",
+      "interests.placeholder": "Interesse hinzufügen...",
+      "preferences": "Vorlieben",
+      "preferences.placeholder": "Vorliebe hinzufügen...",
+      "dislikes": "Abneigungen",
+      "dislikes.placeholder": "Abneigungen hinzufügen...",
+      "needs": "Bedürfnisse",
+      "needs.placeholder": "Bedürfnisse hinzufügen..."
+    },
+    "step": {
+      "inputTitle": "5. Zielgruppe definieren",
+      "inputDescription": "Beschreibe die Leser, für die dein Buch bestimmt ist.",
+      "description": "Definiere deine Zielleser",
+      "selectionTitle": "6. Zielgruppe auswählen",
+      "selectionDescription": "Wähle eine passende Zielgruppe für dein Buch.",
+      "inputPlaceholder": "z.B. Teenager, die Fantasy und Abenteuer mögen...",
+      "generateButtonText": "Zielgruppen generieren"
+    },
+    "panel": {
+      "title": "Zielgruppe"
+    }
+  },
+  "plot": {
+    "field": {
+      "name": "Name",
+      "name.placeholder": "Handlungs-Titel...",
+      "description": "Beschreibung",
+      "description.placeholder": "Handlungs-Beschreibung...",
+      "keyMoments": "Schlüsselmomente",
+      "keyMoments.placeholder": "Schlüsselmoment hinzufügen..."
+    },
+    "step": {
+      "inputTitle": "7. Handlung entwickeln",
+      "inputDescription": "Beschreibe die Handlung deines Buches.",
+      "description": "Strukturiere deinen Handlungsbogen",
+      "selectionTitle": "8. Handlung auswählen",
+      "selectionDescription": "Wähle eine passende Handlung für dein Buch.",
+      "inputPlaceholder": "z.B. Eine spannende Geschichte über eine unerwartete Freundschaft zwischen...",
+      "generateButtonText": "Handlungen generieren"
+    },
+    "panel": {
+      "title": "Handlung"
+    }
+  },
+  "narrative": {
+    "field": {
+      "name": "Name",
+      "name.placeholder": "Narrativ-Name...",
+      "description": "Beschreibung",
+      "description.placeholder": "Narrativ-Beschreibung...",
+      "technique": "Erzähltechnik",
+      "technique.placeholder": "Erzähltechnik...",
+      "perspective": "Perspektive",
+      "perspective.placeholder": "Perspektive...",
+      "timeStructure": "Zeitliche Struktur",
+      "timeStructure.placeholder": "Zeitliche Struktur...",
+      "impact": "Wirkung",
+      "impact.readerExperience": "Lesererlebnis",
+      "impact.narrativeStrengths": "Erzählerische Stärken",
+      "impact.challenges": "Herausforderungen",
+      "stylisticElements": "Stilistische Elemente",
+      "styleElements.dialoguePortion": "Dialoganteil",
+      "styleElements.dialogueStyle": "Dialogstil",
+      "styleElements.linguisticStyle": "Sprachstil",
+      "styleElements.sentenceComplexity": "Satzkomplexität",
+      "styleElements.rhythm": "Rhythmus",
+      "writingDefaults": "Schreibstandards",
+      "writingDefaults.defaultSceneApproach": "Standard-Szenenansatz",
+      "writingDefaults.defaultPacing": "Standard-Tempo",
+      "writingDefaults.defaultDetailLevel": "Standard-Detaillevel"
+    },
+    "step": {
+      "inputTitle": "9. Narrativ entwickeln",
+      "inputDescription": "Beschreibe den Erzählstil für deine Geschichte.",
+      "description": "Wähle deinen Erzählstil",
+      "selectionTitle": "10. Narrativ auswählen",
+      "selectionDescription": "Wähle einen passenden Erzählstil für dein Buch.",
+      "inputPlaceholder": "z.B. Ein spannendes Narrativ mit einfacher Sprache und linearer Geschichte...",
+      "generateButtonText": "Narrative generieren"
+    },
+    "panel": {
+      "title": "Narrativ"
+    }
+  },
+  "style": {
+    "field": {
+      "name": "Name",
+      "name.placeholder": "Stil-Name...",
+      "description": "Beschreibung",
+      "description.placeholder": "Beschreibe den Schreibstil...",
+      "proseStyle": "Prosa-Stil",
+      "proseStyle.placeholder": "Prosa-Stil...",
+      "tone": "Emotionaler Ton",
+      "tone.placeholder": "Emotionalen Ton hinzufügen...",
+      "sentenceStructure": "Satzstruktur",
+      "sentenceStructure.placeholder": "Satzstruktur...",
+      "vocabularyLevel": "Vokabular-Niveau",
+      "vocabularyLevel.placeholder": "Vokabular-Niveau...",
+      "dialogueStyle": "Dialog-Stil",
+      "dialogueStyle.placeholder": "Dialog-Stil...",
+      "descriptionDensity": "Beschreibungsdichte",
+      "descriptionDensity.placeholder": "Beschreibungsdichte...",
+      "styleInfluences": "Stil-Einflüsse",
+      "styleInfluences.placeholder": "z.B. Die sparsame Klarheit Hemingways trifft auf den dunklen Humor Vonneguts",
+      "avoidances": "Stil-Vermeidungen",
+      "avoidances.placeholder": "z.B. Vermeide schwülstige Prosa, übermäßige Adverbien, klischeehafte Metaphern",
+      "emotionalDefaults": "Emotionale Standards",
+      "emotionalDefaults.defaultEmotionalRange": "Standard-Emotionsspektrum",
+      "emotionalDefaults.proseConstraints": "Prosa-Einschränkungen",
+      "emotionalDefaults.toneGuardrails": "Tonale Leitplanken"
+    },
+    "step": {
+      "inputTitle": "11. Schreibstil definieren",
+      "inputDescription": "Beschreibe, wie deine Geschichte klingen und sich anfühlen soll.",
+      "description": "Definiere deine Schreibstimme",
+      "selectionTitle": "12. Stil auswählen",
+      "selectionDescription": "Wähle einen unverwechselbaren Schreibstil für dein Buch.",
+      "inputPlaceholder": "z.B. Ein literarischer Stil mit poetischer Sprache und reichen Beschreibungen...",
+      "generateButtonText": "Stile generieren"
+    },
+    "panel": {
+      "title": "Stil & Stimme"
+    }
+  },
+  "character": {
+    "field": {
+      "name": "Name",
+      "name.placeholder": "Charakter-Name...",
+      "description": "Beschreibung",
+      "description.placeholder": "Charakter beschreiben...",
+      "appearance": "Aussehen",
+      "appearance.placeholder": "Charakter-Aussehen...",
+      "strengths": "Stärken",
+      "strengths.placeholder": "Stärke hinzufügen...",
+      "weaknesses": "Schwächen",
+      "weaknesses.placeholder": "Schwäche hinzufügen...",
+      "selfImage": "Selbstbild",
+      "selfImage.placeholder": "Charakter-Selbstbild...",
+      "specialty": "Spezialität",
+      "specialty.placeholder": "Charakter-Spezialität...",
+      "speakingStyle": "Sprechstil",
+      "speakingStyle.placeholder": "Charakter-Sprechstil...",
+      "relationships": "Beziehungen",
+      "relationships.friends": "Freunde",
+      "relationships.family": "Familie",
+      "relationships.rivals": "Rivalen",
+      "family": "Familie",
+      "friends": "Freunde",
+      "rivals": "Rivalen"
+    },
+    "step": {
+      "inputTitle": "13. Charakter entwickeln",
+      "inputDescription": "Beschreibe die Charaktere, die in deiner Geschichte vorkommen werden.",
+      "description": "Erschaffe unvergessliche Charaktere",
+      "selectionTitle": "14. Charakter auswählen",
+      "selectionDescription": "Wähle einen passenden Charakter für dein Buch.",
+      "inputPlaceholder": "z.B. Ein mutiges junges Mädchen mit magischen Fähigkeiten, das ihre Heimat retten will...",
+      "generateButtonText": "Charaktere generieren"
+    },
+    "panel": {
+      "title": "Charaktere"
+    }
+  },
+  "bookCreator": {
+    "title": "Buch-Wizard",
+    "loadingBook": "Buch wird geladen...",
+    "modeDescription": "Der klassische strukturierte Ansatz.",
+    "modeCard": {
+      "title": "Buch-Wizard"
+    },
+    "selectBookType": "Buchtyp auswählen",
+    "fromWhiteboard": "Vom Whiteboard",
+    "promptPlaceholder": "Beschreibe, was du generieren möchtest...",
+    "promptAccessibility": "Gib deinen Prompt für die KI-Generierung ein",
+    "suggestions": "Vorschläge",
+    "selectOne": "Wähle eine Option für dein Buch.",
+    "selectMultiple": "Wähle eine oder füge mehrere zu deiner Sammlung hinzu.",
+    "noSuggestions": "Klicke auf \"Generieren\", um KI-Vorschläge zu erhalten",
+    "resetConfirmMessage": "Dies setzt alle Buchdaten zurück. Diese Aktion kann nicht rückgängig gemacht werden.",
+    "resetConfirmTitle": "Buch zurücksetzen?",
+    "reviewDescription": "Überprüfe deine Bucheinstellungen bevor du fortfährst",
+    "reviewTitle": "Dein Buch überprüfen",
+    "review": {
+      "label": "Überprüfung",
+      "description": "Überprüfe dein Buch-Setup"
+    },
+    "aiTitle": {
+      "generated": "Titelvorschläge generiert",
+      "generateError": "Titelgenerierung fehlgeschlagen"
+    },
+    "multiSelect": {
+      "addAll": "Alle hinzufügen",
+      "adding": "Wird hinzugefügt...",
+      "continue": "Weiter",
+      "addAllDisabledTooltip": "Nur verfügbar, wenn noch keine Elemente hinzugefügt wurden. Entferne bestehende Elemente, um diese Funktion zu nutzen."
+    },
+    "seriesDefined": "Auf Serienebene definiert",
+    "lockedStepHint": "Diese Entität wird über alle Episoden der Serie geteilt. Zum Bearbeiten nutze den Serien-Manager.",
+    "nextStep": "Nächster Schritt",
+    "preparingWorld": "Kreativbereich wird vorbereitet...",
+    "worldLoreLocked": "Geerbt von Episode 1",
+    "worldLoreLockedHint": "Welt-Lore wird über alle Episoden geteilt, um Konsistenz zu gewährleisten. Sie wurde in Episode 1 definiert."
+  },
+  "language": {
+    "en": "Englisch",
+    "de": "Deutsch"
+  },
+  "bookSummary": {
+    "tabs": {
+      "bookManagement": "Bücher verwalten",
+      "wizard": "Wizard"
+    },
+    "createPage": "Buchseite erstellen",
+    "missingRequiredFields": "Bitte vervollständige die folgenden erforderlichen Schritte:",
+    "completeSteps": "Erfülle alle kreativen Anforderungen, um fortzufahren"
+  },
+  "storyCubes": {
+    "title": "Story Cubes",
+    "description": "Würfle für zufällige Inspiration."
+  },
+  "plotManagement": {
+    "assignToCollection": "Zur Sammlung hinzufügen",
+    "collections": "Sammlungen",
+    "allCollections": "Alle",
+    "editCollection": "Sammlung bearbeiten",
+    "newCollection": "Neu",
+    "title": "Plot-Verwaltung",
+    "subtitle": "Plane, priorisiere und verfolge deine Buchideen",
+    "createPlot": "Neue Idee",
+    "loading": "Laden...",
+    "loadError": "Bücher konnten nicht geladen werden",
+    "emptyAll": "Noch keine Bücher. Erstelle deine erste Idee!",
+    "emptyFiltered": "Keine Bücher in dieser Kategorie",
+    "emptyTagFiltered": "Keine Bücher mit den gewählten Tags",
+    "filterByTags": "Tags",
+    "clearTagFilter": "Zurücksetzen",
+    "untitled": "Ohne Titel",
+    "sections": "Abschnitte",
+    "words": "Wörter",
+    "tabs": {
+      "all": "Alle",
+      "ideas": "Ideen",
+      "inProgress": "In Arbeit",
+      "completed": "Fertig",
+      "published": "Veröffentlicht"
+    },
+    "status": {
+      "idea": "Idee",
+      "in_progress": "In Arbeit",
+      "completed": "Fertig",
+      "published": "Veröffentlicht"
+    },
+    "startWriting": "Schreiben starten",
+    "open": "Öffnen",
+    "markDone": "Fertig",
+    "reopen": "Wieder öffnen",
+    "statusUpdated": "Status aktualisiert",
+    "statusError": "Status konnte nicht aktualisiert werden",
+    "deleteSuccess": "Gelöscht",
+    "deleteError": "Löschen fehlgeschlagen",
+    "edit": "Bearbeiten",
+    "openError": "Buch konnte nicht geöffnet werden",
+    "reorderError": "Reihenfolge konnte nicht gespeichert werden",
+    "form": {
+      "createTitle": "Neue Idee",
+      "editTitle": "Idee bearbeiten",
+      "titleLabel": "Titel",
+      "titlePlaceholder": "Dein Buchtitel...",
+      "titleRequired": "Titel ist erforderlich",
+      "genreLabel": "Genre",
+      "genrePlaceholder": "z.B. Fantasy, Sci-Fi, Romanze...",
+      "audienceLabel": "Zielgruppe",
+      "audiencePlaceholder": "z.B. Kinder 6-10, Jugendliche...",
+      "descriptionLabel": "Kurzbeschreibung",
+      "descriptionPlaceholder": "Worum geht es in dieser Geschichte?",
+      "notesLabel": "Notizen",
+      "notesPlaceholder": "Weitere Ideen, Themen oder Notizen...",
+      "tagsLabel": "Tags",
+      "tagsPlaceholder": "Tag eingeben und Enter drücken...",
+      "tagsMax": "Maximal 10 Tags",
+      "tagExists": "Tag bereits vorhanden",
+      "creating": "Erstellen...",
+      "saving": "Speichern...",
+      "create": "Idee erstellen",
+      "save": "Änderungen speichern",
+      "createSuccess": "Idee erstellt",
+      "editSuccess": "Änderungen gespeichert",
+      "createError": "Idee konnte nicht erstellt werden",
+      "editError": "Änderungen konnten nicht gespeichert werden"
+    },
+    "workflow": {
+      "title": "Wie möchtest du starten?",
+      "bookCreator": "Buch-Ersteller",
+      "bookCreatorDesc": "Geführter Assistent: Genre, Charaktere, Handlung, Erzählung",
+      "whiteboard": "Whiteboard",
+      "whiteboardDesc": "Freie KI-Konversation und Brainstorming",
+      "error": "Start fehlgeschlagen"
+    },
+    "seoKeywords": {
+      "label": "SEO-Suchbegriffe",
+      "inputPlaceholder": "Thema tippen...",
+      "loading": "Lade Vorschläge...",
+      "noResults": "Keine Vorschläge gefunden.",
+      "removeKeyword": "Keyword entfernen",
+      "lowConfidenceHint": "Basis: nur 1 von 3 Datenquellen",
+      "helpFlat": "Wähle bis zu 5 Keywords die dein Thema beschreiben. Hover über ein Keyword für Details.",
+      "helpLimitReached": "Maximum erreicht (5 Keywords).",
+      "contentType": {
+        "label": "Content-Typ",
+        "video": "Video",
+        "audio": "Audio",
+        "book": "Buch"
+      },
+      "tooltip": {
+        "labelHigh": "Gute Chance",
+        "labelMid": "Mittel",
+        "labelLow": "Schwer",
+        "noData": "Keine Daten",
+        "confidence": "Basis: {{available}} von 3 Datenquellen",
+        "youtube": "YouTube",
+        "spotify": "Spotify",
+        "apple": "Apple",
+        "notInAutocomplete": "nicht in Autocomplete",
+        "ytRank": "Position #{{rank}}",
+        "zeroResults": "0 Treffer",
+        "spotifyCount": "{{count}} Hörbücher",
+        "withPopularity": "{{base}} · Top-Score {{popularity}}",
+        "itunesCounts": "{{b}} eBooks / {{a}} Hörbücher",
+        "lens": "Bewertet als"
+      }
+    }
+  }
+}

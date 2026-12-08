@@ -1,0 +1,11 @@
+node_modules
+.next
+backups
+logs
+playwright-report
+test-results
+tests
+docs
+output
+*.tsbuildinfo
+vertex-ai-service-account.json

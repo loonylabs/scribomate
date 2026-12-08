@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Button Color Strategy - 3 Varianten</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:wght@400;500;600;700&display=swap">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            // Custom colors from design tokens
+            mint: {
+              400: '#3eddc8',
+              500: '#2cc4b0',
+              600: '#1f9e8f',
+            },
+            warm: {
+              bg: '#f0ebe0',
+              surface: '#fdfbf7',
+              panel: '#f5f2eb',
+              card: '#faf8f4',
+              highlight: '#e8e3d8',
+              border: '#c9c2b5',
+            },
+            carbon: '#262626',
+            rosy: '#92828d',
+            pumpkin: '#ff8c42',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    .font-serif { font-family: 'Lora', serif; }
+    .variant-section { scroll-margin-top: 20px; }
+  </style>
+</head>
+<body class="bg-gray-100 min-h-screen">
+
+  <!-- Navigation -->
+  <nav class="fixed top-0 left-0 right-0 bg-white shadow-sm z-50 px-6 py-3">
+    <div class="max-w-7xl mx-auto flex items-center justify-between">
+      <h1 class="text-lg font-bold text-gray-900">Button Color Strategy - Mockup Vergleich</h1>
+      <div class="flex gap-2">
+        <a href="#variant-a" class="px-3 py-1.5 text-sm font-medium rounded-lg bg-violet-100 text-violet-700 hover:bg-violet-200">A: Aktuell (Violet)</a>
+        <a href="#variant-b" class="px-3 py-1.5 text-sm font-medium rounded-lg bg-emerald-100 text-emerald-700 hover:bg-emerald-200">B: Mint CTA</a>
+        <a href="#variant-c" class="px-3 py-1.5 text-sm font-medium rounded-lg bg-blue-100 text-blue-700 hover:bg-blue-200">C: Hybrid</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="pt-20 pb-12 px-6">
+    <div class="max-w-7xl mx-auto space-y-16">
+
+      <!-- ============================================================ -->
+      <!-- VARIANTE A: Aktuell (Violet CTA) -->
+      <!-- ============================================================ -->
+      <section id="variant-a" class="variant-section">
+        <div class="mb-4 p-4 bg-violet-50 rounded-xl border border-violet-200">
+          <h2 class="text-xl font-bold text-violet-900 mb-2">Variante A: Aktuell (Violet CTA)</h2>
+          <p class="text-sm text-violet-700">
+            <strong>CTA:</strong> Solid Violet (bg-violet-600) |
+            <strong>Primary:</strong> Semi-transparent Violet |
+            <strong>Export:</strong> Gradient Purple/Blue
+          </p>
+          <p class="text-xs text-violet-600 mt-1">So wie es aktuell in der App ist.</p>
+        </div>
+
+        <!-- Book Creator Layout -->
+        <div class="bg-warm-bg rounded-2xl overflow-hidden shadow-lg">
+          <!-- Header -->
+          <div class="bg-warm-panel px-6 py-3 border-b border-warm-border flex items-center justify-between">
+            <div class="flex items-center gap-4">
+              <span class="text-xs font-bold tracking-widest text-rosy uppercase">Buch-Wizard</span>
+              <span class="text-xs font-bold tracking-widest text-violet-600 uppercase">Wizard</span>
+            </div>
+            <span class="text-xs font-bold tracking-widest text-violet-600 uppercase">Import/Export</span>
+          </div>
+
+          <div class="flex">
+            <!-- Left Column: Step Content -->
+            <div class="flex-1 p-6 space-y-4">
+              <!-- Command Input -->
+              <div class="bg-warm-surface rounded-xl border border-warm-border p-4">
+                <p class="text-sm text-carbon leading-relaxed mb-4">
+                  Erstelle eine herzerwärmende Kindergeschichte im Genre zeitgenössische Fantasy mit starken Elementen des magischen Realismus...
+                </p>
+                <div class="flex items-center gap-2">
+                  <div class="flex-1 flex items-center gap-2 px-3 py-2 bg-white/80 rounded-xl border border-warm-border">
+                    <svg class="w-4 h-4 text-violet-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"/></svg>
+                    <span class="text-[10px] font-bold tracking-widest uppercase text-rosy">GEMINI-2.5-FLA...</span>
+                    <svg class="w-3 h-3 text-rosy" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                  </div>
+                  <!-- VIOLET SEND BUTTON -->
+                  <button class="flex items-center justify-center px-4 py-2.5 bg-violet-600 hover:bg-violet-700 text-white rounded-xl shadow-lg transition-all">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"/></svg>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Entity Cards -->
+              <div class="space-y-3">
+                <!-- Card 1: Selected - VIOLET BACKGROUND -->
+                <div class="bg-violet-50/70 rounded-xl border-2 border-violet-400 p-4 shadow-sm">
+                  <div class="flex items-start justify-between">
+                    <div class="flex-1">
+                      <div class="flex items-center gap-2 mb-2">
+                        <span class="w-6 h-6 rounded-full bg-violet-100 flex items-center justify-center">
+                          <svg class="w-3 h-3 text-violet-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                        </span>
+                        <h3 class="font-serif font-bold text-carbon">Mikrokosmos-Abenteuer</h3>
+                      </div>
+                      <p class="text-sm text-rosy mb-3">Eine fantastische Reise durch den Alltag, bei der die Welt aus der Ameisenperspektive neu entdeckt wird...</p>
+                      <div class="flex flex-wrap gap-1.5">
+                        <span class="px-2 py-0.5 text-xs bg-violet-100 rounded-full text-violet-700">Perspektivwechsel</span>
+                        <span class="px-2 py-0.5 text-xs bg-violet-100 rounded-full text-violet-700">Magisches Schrumpfen</span>
+                      </div>
+                    </div>
+                    <div class="flex items-center gap-2 ml-4">
+                      <div class="w-5 h-5 rounded-full border-2 border-emerald-500 bg-emerald-500 flex items-center justify-center">
+                        <svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                      </div>
+                      <!-- VIOLET ARROW BUTTON -->
+                      <button class="w-10 h-10 rounded-full bg-violet-600 hover:bg-violet-700 text-white flex items-center justify-center shadow-lg transition-all">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Card 2: Not Selected -->
+                <div class="bg-warm-card rounded-xl border border-warm-border p-4">
+                  <div class="flex items-start justify-between">
+                    <div class="flex-1">
+                      <div class="flex items-center gap-2 mb-2">
+                        <span class="w-6 h-6 rounded-full bg-violet-100 flex items-center justify-center">
+                          <svg class="w-3 h-3 text-violet-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                        </span>
+                        <h3 class="font-serif font-bold text-carbon">Slapstick-Gefühls-Fantasy</h3>
+                      </div>
+                      <p class="text-sm text-rosy mb-3">Eine herzerwärmende Mischung aus magischem Realismus und physischem Humor...</p>
+                      <div class="flex flex-wrap gap-1.5">
+                        <span class="px-2 py-0.5 text-xs bg-warm-highlight rounded-full text-carbon">Slapstick-Humor</span>
+                        <span class="px-2 py-0.5 text-xs bg-warm-highlight rounded-full text-carbon">Selbstwertgefühl</span>
+                      </div>
+                    </div>
+                    <div class="flex items-center gap-2 ml-4">
+                      <div class="w-5 h-5 rounded-full border-2 border-warm-border"></div>
+                      <!-- VIOLET ARROW BUTTON -->
+                      <button class="w-10 h-10 rounded-full bg-violet-600 hover:bg-violet-700 text-white flex items-center justify-center shadow-lg transition-all">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Column: Sidepanel (Export) -->
+            <div class="w-96 bg-warm-panel border-l border-warm-border p-6">
+              <h3 class="text-lg font-bold text-carbon mb-2">Exportieren & Veröffentlichung</h3>
+              <p class="text-sm text-rosy mb-4">Exportieren Sie Ihr Buch als PDF zum Teilen und Veröffentlichen</p>
+
+              <div class="space-y-3">
+                <!-- Book Management Button - GRADIENT PURPLE -->
+                <button class="w-full flex items-center justify-center gap-2 px-4 py-3 rounded-xl font-semibold text-white bg-gradient-to-r from-indigo-600 to-purple-600 hover:shadow-lg transition-all">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+                  <span>Bücher verwalten</span>
+                </button>
+
+                <!-- Info Box -->
+                <div class="flex items-start gap-2 p-3 bg-warm-surface border border-warm-border rounded-lg">
+                  <svg class="w-4 h-4 text-rosy flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                  <div class="text-sm">
+                    <p class="text-carbon font-medium">Zuletzt exportiert:</p>
+                    <p class="text-xs text-rosy">6.1.2026, 12:44:15</p>
+                  </div>
+                </div>
+
+                <!-- PDF Preview - GRADIENT BLUE -->
+                <div class="flex gap-2">
+                  <button class="flex-1 flex items-center justify-center gap-2 px-4 py-3 rounded-xl font-semibold text-white bg-gradient-to-r from-blue-600 to-cyan-600 hover:shadow-lg transition-all">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/></svg>
+                    <span>PDF Vorschau</span>
+                  </button>
+                  <button class="flex items-center justify-center px-4 py-3 rounded-xl text-rosy bg-warm-highlight hover:bg-warm-border transition-all">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                  </button>
+                </div>
+
+                <!-- Download - GRADIENT GREEN -->
+                <button class="w-full flex items-center justify-center gap-2 px-4 py-3 rounded-xl font-semibold text-white bg-gradient-to-r from-green-600 to-emerald-600 hover:shadow-lg transition-all">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+                  <span>PDF herunterladen</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================ -->
+      <!-- VARIANTE B: Mint CTA (Design System) -->
+      <!-- ============================================================ -->
+      <section id="variant-b" class="variant-section">
+        <div class="mb-4 p-4 bg-emerald-50 rounded-xl border border-emerald-200">
+          <h2 class="text-xl font-bold text-emerald-900 mb-2">Variante B: Mint CTA (Design System)</h2>
+          <p class="text-sm text-emerald-700">
+            <strong>CTA:</strong> Solid Mint (#3eddc8) |
+            <strong>Primary:</strong> Semi-transparent Violet |
+            <strong>Export:</strong> Gradient Mint/Cyan
+          </p>
+          <p class="text-xs text-emerald-600 mt-1">Entspricht dem definierten Design System (tokens.css). Mint = Hauptaktion.</p>
+        </div>
+
+        <!-- Book Creator Layout -->
+        <div class="bg-warm-bg rounded-2xl overflow-hidden shadow-lg">
+          <!-- Header -->
+          <div class="bg-warm-panel px-6 py-3 border-b border-warm-border flex items-center justify-between">
+            <div class="flex items-center gap-4">
+              <span class="text-xs font-bold tracking-widest text-rosy uppercase">Buch-Wizard</span>
+              <span class="text-xs font-bold tracking-widest text-violet-600 uppercase">Wizard</span>
+            </div>
+            <span class="text-xs font-bold tracking-widest text-mint-500 uppercase">Import/Export</span>
+          </div>
+
+          <div class="flex">
+            <!-- Left Column: Step Content -->
+            <div class="flex-1 p-6 space-y-4">
+              <!-- Command Input -->
+              <div class="bg-warm-surface rounded-xl border border-warm-border p-4">
+                <p class="text-sm text-carbon leading-relaxed mb-4">
+                  Erstelle eine herzerwärmende Kindergeschichte im Genre zeitgenössische Fantasy mit starken Elementen des magischen Realismus...
+                </p>
+                <div class="flex items-center gap-2">
+                  <div class="flex-1 flex items-center gap-2 px-3 py-2 bg-white/80 rounded-xl border border-warm-border">
+                    <svg class="w-4 h-4 text-violet-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"/></svg>
+                    <span class="text-[10px] font-bold tracking-widest uppercase text-rosy">GEMINI-2.5-FLA...</span>
+                    <svg class="w-3 h-3 text-rosy" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                  </div>
+                  <!-- MINT SEND BUTTON -->
+                  <button class="flex items-center justify-center px-4 py-2.5 bg-mint-400 hover:bg-mint-500 text-emerald-900 rounded-xl shadow-lg transition-all">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"/></svg>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Entity Cards -->
+              <div class="space-y-3">
+                <!-- Card 1: Selected - MINT BACKGROUND -->
+                <div class="bg-emerald-50/70 rounded-xl border-2 border-mint-400 p-4 shadow-sm">
+                  <div class="flex items-start justify-between">
+                    <div class="flex-1">
+                      <div class="flex items-center gap-2 mb-2">
+                        <span class="w-6 h-6 rounded-full bg-mint-400/20 flex items-center justify-center">
+                          <svg class="w-3 h-3 text-mint-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                        </span>
+                        <h3 class="font-serif font-bold text-carbon">Mikrokosmos-Abenteuer</h3>
+                      </div>
+                      <p class="text-sm text-rosy mb-3">Eine fantastische Reise durch den Alltag, bei der die Welt aus der Ameisenperspektive neu entdeckt wird...</p>
+                      <div class="flex flex-wrap gap-1.5">
+                        <span class="px-2 py-0.5 text-xs bg-emerald-100 rounded-full text-emerald-700">Perspektivwechsel</span>
+                        <span class="px-2 py-0.5 text-xs bg-emerald-100 rounded-full text-emerald-700">Magisches Schrumpfen</span>
+                      </div>
+                    </div>
+                    <div class="flex items-center gap-2 ml-4">
+                      <div class="w-5 h-5 rounded-full border-2 border-mint-400 bg-mint-400 flex items-center justify-center">
+                        <svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                      </div>
+                      <!-- MINT ARROW BUTTON -->
+                      <button class="w-10 h-10 rounded-full bg-mint-400 hover:bg-mint-500 text-emerald-900 flex items-center justify-center shadow-lg transition-all">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Card 2: Not Selected -->
+                <div class="bg-warm-card rounded-xl border border-warm-border p-4">
+                  <div class="flex items-start justify-between">
+                    <div class="flex-1">
+                      <div class="flex items-center gap-2 mb-2">
+                        <span class="w-6 h-6 rounded-full bg-violet-100 flex items-center justify-center">
+                          <svg class="w-3 h-3 text-violet-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                        </span>
+                        <h3 class="font-serif font-bold text-carbon">Slapstick-Gefühls-Fantasy</h3>
+                      </div>
+                      <p class="text-sm text-rosy mb-3">Eine herzerwärmende Mischung aus magischem Realismus und physischem Humor...</p>
+                      <div class="flex flex-wrap gap-1.5">
+                        <span class="px-2 py-0.5 text-xs bg-warm-highlight rounded-full text-carbon">Slapstick-Humor</span>
+                        <span class="px-2 py-0.5 text-xs bg-warm-highlight rounded-full text-carbon">Selbstwertgefühl</span>
+                      </div>
+                    </div>
+                    <div class="flex items-center gap-2 ml-4">
+                      <div class="w-5 h-5 rounded-full border-2 border-warm-border"></div>
+                      <!-- MINT ARROW BUTTON -->
+                      <button class="w-10 h-10 rounded-full bg-mint-400 hover:bg-mint-500 text-emerald-900 flex items-center justify-center shadow-lg transition-all">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Column: Sidepanel (Export) -->
+            <div class="w-96 bg-warm-panel border-l border-warm-border p-6">
+              <h3 class="text-lg font-bold text-carbon mb-2">Exportieren & Veröffentlichung</h3>
+              <p class="text-sm text-rosy mb-4">Exportieren Sie Ihr Buch als PDF zum Teilen und Veröffentlichen</p>
+
+              <div class="space-y-3">
+                <!-- Book Management Button - VIOLET (secondary action) -->
+                <button class="w-full flex items-center justify-center gap-2 px-4 py-3 rounded-xl font-semibold text-white bg-violet-600 hover:bg-violet-700 hover:shadow-lg transition-all">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+                  <span>Bücher verwalten</span>
+                </button>
+
+                <!-- Info Box -->
+                <div class="flex items-start gap-2 p-3 bg-warm-surface border border-warm-border rounded-lg">
+                  <svg class="w-4 h-4 text-rosy flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                  <div class="text-sm">
+                    <p class="text-carbon font-medium">Zuletzt exportiert:</p>
+                    <p class="text-xs text-rosy">6.1.2026, 12:44:15</p>
+                  </div>
+                </div>
+
+                <!-- PDF Preview - MINT/CYAN GRADIENT -->
+                <div class="flex gap-2">
+                  <button class="flex-1 flex items-center justify-center gap-2 px-4 py-3 rounded-xl font-semibold text-emerald-900 bg-gradient-to-r from-mint-400 to-cyan-400 hover:shadow-lg transition-all">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/></svg>
+                    <span>PDF Vorschau</span>
+                  </button>
+                  <button class="flex items-center justify-center px-4 py-3 rounded-xl text-rosy bg-warm-highlight hover:bg-warm-border transition-all">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                  </button>
+                </div>
+
+                <!-- Download - MINT SOLID (primary CTA) -->
+                <button class="w-full flex items-center justify-center gap-2 px-4 py-3 rounded-xl font-semibold text-emerald-900 bg-mint-400 hover:bg-mint-500 hover:shadow-lg transition-all">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+                  <span>PDF herunterladen</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================ -->
+      <!-- VARIANTE C: Hybrid (Mint CTA + Violet Navigation + Orange Accent) -->
+      <!-- ============================================================ -->
+      <section id="variant-c" class="variant-section">
+        <div class="mb-4 p-4 bg-blue-50 rounded-xl border border-blue-200">
+          <h2 class="text-xl font-bold text-blue-900 mb-2">Variante C: Hybrid (Semantische Trennung)</h2>
+          <p class="text-sm text-blue-700">
+            <strong>CTA (Hauptaktion):</strong> Mint |
+            <strong>Navigation/Brand:</strong> Violet |
+            <strong>Accent/Attention:</strong> Orange |
+            <strong>Success:</strong> Green
+          </p>
+          <p class="text-xs text-blue-600 mt-1">Klare semantische Trennung: Mint = "Tu es jetzt", Violet = "Geh dorthin", Orange = "Schau hier", Green = "Erfolgreich".</p>
+        </div>
+
+        <!-- Book Creator Layout -->
+        <div class="bg-warm-bg rounded-2xl overflow-hidden shadow-lg">
+          <!-- Header -->
+          <div class="bg-warm-panel px-6 py-3 border-b border-warm-border flex items-center justify-between">
+            <div class="flex items-center gap-4">
+              <span class="text-xs font-bold tracking-widest text-rosy uppercase">Buch-Wizard</span>
+              <!-- Navigation uses VIOLET -->
+              <span class="text-xs font-bold tracking-widest text-violet-600 uppercase">Wizard</span>
+            </div>
+            <!-- Navigation uses VIOLET -->
+            <span class="text-xs font-bold tracking-widest text-violet-600 uppercase">Import/Export</span>
+          </div>
+
+          <div class="flex">
+            <!-- Left Column: Step Content -->
+            <div class="flex-1 p-6 space-y-4">
+              <!-- Command Input -->
+              <div class="bg-warm-surface rounded-xl border border-warm-border p-4">
+                <p class="text-sm text-carbon leading-relaxed mb-4">
+                  Erstelle eine herzerwärmende Kindergeschichte im Genre zeitgenössische Fantasy mit starken Elementen des magischen Realismus...
+                </p>
+                <div class="flex items-center gap-2">
+                  <div class="flex-1 flex items-center gap-2 px-3 py-2 bg-white/80 rounded-xl border border-warm-border">
+                    <svg class="w-4 h-4 text-violet-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"/></svg>
+                    <span class="text-[10px] font-bold tracking-widest uppercase text-rosy">GEMINI-2.5-FLA...</span>
+                    <svg class="w-3 h-3 text-rosy" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                  </div>
+                  <!-- MINT SEND BUTTON (Primary Action = "Tu es jetzt") -->
+                  <button class="flex items-center justify-center px-4 py-2.5 bg-mint-400 hover:bg-mint-500 text-emerald-900 rounded-xl shadow-lg transition-all">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"/></svg>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Entity Cards -->
+              <div class="space-y-3">
+                <!-- Card 1: Selected - MINT BACKGROUND (selection = action context) -->
+                <div class="bg-emerald-50/70 rounded-xl border-2 border-mint-400 p-4 shadow-sm">
+                  <div class="flex items-start justify-between">
+                    <div class="flex-1">
+                      <div class="flex items-center gap-2 mb-2">
+                        <!-- Entity icon uses VIOLET (brand) -->
+                        <span class="w-6 h-6 rounded-full bg-violet-100 flex items-center justify-center">
+                          <svg class="w-3 h-3 text-violet-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                        </span>
+                        <h3 class="font-serif font-bold text-carbon">Mikrokosmos-Abenteuer</h3>
+                      </div>
+                      <p class="text-sm text-rosy mb-3">Eine fantastische Reise durch den Alltag, bei der die Welt aus der Ameisenperspektive neu entdeckt wird...</p>
+                      <div class="flex flex-wrap gap-1.5">
+                        <span class="px-2 py-0.5 text-xs bg-emerald-100 rounded-full text-emerald-700">Perspektivwechsel</span>
+                        <span class="px-2 py-0.5 text-xs bg-emerald-100 rounded-full text-emerald-700">Magisches Schrumpfen</span>
+                      </div>
+                    </div>
+                    <div class="flex items-center gap-2 ml-4">
+                      <!-- Checkmark uses GREEN (success) -->
+                      <div class="w-5 h-5 rounded-full border-2 border-emerald-500 bg-emerald-500 flex items-center justify-center">
+                        <svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                      </div>
+                      <!-- Arrow (Navigation) uses VIOLET -->
+                      <button class="w-10 h-10 rounded-full bg-violet-600 hover:bg-violet-700 text-white flex items-center justify-center shadow-lg transition-all">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Card 2: Not Selected -->
+                <div class="bg-warm-card rounded-xl border border-warm-border p-4">
+                  <div class="flex items-start justify-between">
+                    <div class="flex-1">
+                      <div class="flex items-center gap-2 mb-2">
+                        <span class="w-6 h-6 rounded-full bg-violet-100 flex items-center justify-center">
+                          <svg class="w-3 h-3 text-violet-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                        </span>
+                        <h3 class="font-serif font-bold text-carbon">Slapstick-Gefühls-Fantasy</h3>
+                      </div>
+                      <p class="text-sm text-rosy mb-3">Eine herzerwärmende Mischung aus magischem Realismus und physischem Humor...</p>
+                      <div class="flex flex-wrap gap-1.5">
+                        <span class="px-2 py-0.5 text-xs bg-warm-highlight rounded-full text-carbon">Slapstick-Humor</span>
+                        <span class="px-2 py-0.5 text-xs bg-warm-highlight rounded-full text-carbon">Selbstwertgefühl</span>
+                      </div>
+                    </div>
+                    <div class="flex items-center gap-2 ml-4">
+                      <div class="w-5 h-5 rounded-full border-2 border-warm-border"></div>
+                      <!-- Arrow (Navigation) uses VIOLET -->
+                      <button class="w-10 h-10 rounded-full bg-violet-600 hover:bg-violet-700 text-white flex items-center justify-center shadow-lg transition-all">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Card 3: With Orange Attention Badge -->
+                <div class="bg-warm-card rounded-xl border border-warm-border p-4 relative">
+                  <!-- ORANGE attention badge -->
+                  <div class="absolute -top-2 -right-2 px-2 py-0.5 text-[10px] font-bold tracking-wider uppercase bg-pumpkin text-white rounded-full shadow">
+                    NEU
+                  </div>
+                  <div class="flex items-start justify-between">
+                    <div class="flex-1">
+                      <div class="flex items-center gap-2 mb-2">
+                        <span class="w-6 h-6 rounded-full bg-violet-100 flex items-center justify-center">
+                          <svg class="w-3 h-3 text-violet-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                        </span>
+                        <h3 class="font-serif font-bold text-carbon">Geborgenheits-Miniaturismus</h3>
+                      </div>
+                      <p class="text-sm text-rosy mb-3">Zeitgenössische Fantasy, die den familiären Zusammenhalt stärkt...</p>
+                      <div class="flex flex-wrap gap-1.5">
+                        <span class="px-2 py-0.5 text-xs bg-warm-highlight rounded-full text-carbon">Familiärer Zusammenhalt</span>
+                      </div>
+                    </div>
+                    <div class="flex items-center gap-2 ml-4">
+                      <div class="w-5 h-5 rounded-full border-2 border-warm-border"></div>
+                      <button class="w-10 h-10 rounded-full bg-violet-600 hover:bg-violet-700 text-white flex items-center justify-center shadow-lg transition-all">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Column: Sidepanel (Export) -->
+            <div class="w-96 bg-warm-panel border-l border-warm-border p-6">
+              <h3 class="text-lg font-bold text-carbon mb-2">Exportieren & Veröffentlichung</h3>
+              <p class="text-sm text-rosy mb-4">Exportieren Sie Ihr Buch als PDF zum Teilen und Veröffentlichen</p>
+
+              <div class="space-y-3">
+                <!-- Book Management - VIOLET (Navigation = "Geh dorthin") -->
+                <button class="w-full flex items-center justify-center gap-2 px-4 py-3 rounded-xl font-semibold text-white bg-violet-600 hover:bg-violet-700 hover:shadow-lg transition-all">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+                  <span>Bücher verwalten</span>
+                </button>
+
+                <!-- Info Box -->
+                <div class="flex items-start gap-2 p-3 bg-warm-surface border border-warm-border rounded-lg">
+                  <svg class="w-4 h-4 text-emerald-500 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                  <div class="text-sm">
+                    <p class="text-carbon font-medium">Zuletzt exportiert:</p>
+                    <p class="text-xs text-rosy">6.1.2026, 12:44:15</p>
+                  </div>
+                </div>
+
+                <!-- PDF Preview - VIOLET/CYAN (Secondary Action) -->
+                <div class="flex gap-2">
+                  <button class="flex-1 flex items-center justify-center gap-2 px-4 py-3 rounded-xl font-semibold text-white bg-gradient-to-r from-violet-600 to-cyan-500 hover:shadow-lg transition-all">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/></svg>
+                    <span>PDF Vorschau</span>
+                  </button>
+                  <button class="flex items-center justify-center px-4 py-3 rounded-xl text-rosy bg-warm-highlight hover:bg-warm-border transition-all">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                  </button>
+                </div>
+
+                <!-- Download - MINT (Primary CTA = "Tu es jetzt") -->
+                <button class="w-full flex items-center justify-center gap-2 px-4 py-3 rounded-xl font-semibold text-emerald-900 bg-mint-400 hover:bg-mint-500 hover:shadow-lg transition-all">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+                  <span>PDF herunterladen</span>
+                </button>
+
+                <!-- Orange Accent Example -->
+                <div class="p-3 bg-pumpkin/10 border border-pumpkin/30 rounded-lg">
+                  <div class="flex items-center gap-2 text-pumpkin">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                    <span class="text-sm font-medium">Tipp: Neue Exportoptionen verfügbar!</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================ -->
+      <!-- Zusammenfassung -->
+      <!-- ============================================================ -->
+      <section class="p-6 bg-white rounded-2xl shadow-lg">
+        <h2 class="text-xl font-bold text-gray-900 mb-4">Zusammenfassung der Varianten</h2>
+
+        <div class="overflow-x-auto">
+          <table class="w-full text-sm">
+            <thead>
+              <tr class="border-b border-gray-200">
+                <th class="text-left py-3 px-4 font-semibold text-gray-700">Element</th>
+                <th class="text-left py-3 px-4 font-semibold text-violet-700">A: Aktuell</th>
+                <th class="text-left py-3 px-4 font-semibold text-emerald-700">B: Mint CTA</th>
+                <th class="text-left py-3 px-4 font-semibold text-blue-700">C: Hybrid</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-gray-100">
+              <tr>
+                <td class="py-3 px-4 font-medium text-gray-900">Send Button</td>
+                <td class="py-3 px-4"><span class="px-2 py-1 bg-violet-600 text-white text-xs rounded">Violet</span></td>
+                <td class="py-3 px-4"><span class="px-2 py-1 bg-mint-400 text-emerald-900 text-xs rounded">Mint</span></td>
+                <td class="py-3 px-4"><span class="px-2 py-1 bg-mint-400 text-emerald-900 text-xs rounded">Mint</span></td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-medium text-gray-900">Arrow (Next) Button</td>
+                <td class="py-3 px-4"><span class="px-2 py-1 bg-violet-600 text-white text-xs rounded">Violet</span></td>
+                <td class="py-3 px-4"><span class="px-2 py-1 bg-mint-400 text-emerald-900 text-xs rounded">Mint</span></td>
+                <td class="py-3 px-4"><span class="px-2 py-1 bg-violet-600 text-white text-xs rounded">Violet</span> (Navigation)</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-medium text-gray-900">PDF Download</td>
+                <td class="py-3 px-4"><span class="px-2 py-1 bg-gradient-to-r from-green-600 to-emerald-600 text-white text-xs rounded">Green Gradient</span></td>
+                <td class="py-3 px-4"><span class="px-2 py-1 bg-mint-400 text-emerald-900 text-xs rounded">Mint</span></td>
+                <td class="py-3 px-4"><span class="px-2 py-1 bg-mint-400 text-emerald-900 text-xs rounded">Mint</span></td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-medium text-gray-900">PDF Vorschau</td>
+                <td class="py-3 px-4"><span class="px-2 py-1 bg-gradient-to-r from-blue-600 to-cyan-600 text-white text-xs rounded">Blue Gradient</span></td>
+                <td class="py-3 px-4"><span class="px-2 py-1 bg-gradient-to-r from-mint-400 to-cyan-400 text-emerald-900 text-xs rounded">Mint/Cyan</span></td>
+                <td class="py-3 px-4"><span class="px-2 py-1 bg-gradient-to-r from-violet-600 to-cyan-500 text-white text-xs rounded">Violet/Cyan</span></td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-medium text-gray-900">Bücher verwalten</td>
+                <td class="py-3 px-4"><span class="px-2 py-1 bg-gradient-to-r from-indigo-600 to-purple-600 text-white text-xs rounded">Purple Gradient</span></td>
+                <td class="py-3 px-4"><span class="px-2 py-1 bg-violet-600 text-white text-xs rounded">Violet</span></td>
+                <td class="py-3 px-4"><span class="px-2 py-1 bg-violet-600 text-white text-xs rounded">Violet</span> (Navigation)</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-medium text-gray-900">Selection Border</td>
+                <td class="py-3 px-4"><span class="px-2 py-1 border-2 border-violet-400 text-violet-600 text-xs rounded">Violet</span></td>
+                <td class="py-3 px-4"><span class="px-2 py-1 border-2 border-mint-400 text-mint-600 text-xs rounded">Mint</span></td>
+                <td class="py-3 px-4"><span class="px-2 py-1 border-2 border-mint-400 text-mint-600 text-xs rounded">Mint</span></td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-medium text-gray-900">Attention Badge</td>
+                <td class="py-3 px-4"><span class="text-xs text-gray-400">-</span></td>
+                <td class="py-3 px-4"><span class="text-xs text-gray-400">-</span></td>
+                <td class="py-3 px-4"><span class="px-2 py-1 bg-pumpkin text-white text-xs rounded">Orange</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="mt-6 grid grid-cols-3 gap-4">
+          <div class="p-4 bg-violet-50 rounded-xl">
+            <h3 class="font-bold text-violet-900 mb-2">A: Aktuell</h3>
+            <ul class="text-sm text-violet-700 space-y-1">
+              <li>+ Konsistent (alles Violet)</li>
+              <li>+ Keine Migration nötig</li>
+              <li>- Ignoriert Design System</li>
+              <li>- Keine semantische Trennung</li>
+            </ul>
+          </div>
+          <div class="p-4 bg-emerald-50 rounded-xl">
+            <h3 class="font-bold text-emerald-900 mb-2">B: Mint CTA</h3>
+            <ul class="text-sm text-emerald-700 space-y-1">
+              <li>+ Entspricht Design System</li>
+              <li>+ Frisch, modern</li>
+              <li>- Alles ist Mint (keine Hierarchie)</li>
+              <li>- Migration aufwändig</li>
+            </ul>
+          </div>
+          <div class="p-4 bg-blue-50 rounded-xl">
+            <h3 class="font-bold text-blue-900 mb-2">C: Hybrid</h3>
+            <ul class="text-sm text-blue-700 space-y-1">
+              <li>+ Klare semantische Trennung</li>
+              <li>+ Mint = Action, Violet = Nav</li>
+              <li>+ Orange für Attention</li>
+              <li>- Komplexere Regeln</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </div>
+
+</body>
+</html>

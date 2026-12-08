@@ -1,0 +1,152 @@
+{
+  "ju1-lebhaft-w": {
+    "voiceId": "8af5uzf6OVEY4m46D2Iq",
+    "name": "JU1 lebhaft (w)",
+    "gender": "female"
+  },
+  "ju1-lebhaft-m": {
+    "voiceId": "j6jr05keFIBdNsVXJkoI",
+    "name": "JU1 lebhaft (m)",
+    "gender": "male"
+  },
+  "ju2-sanft-w": {
+    "voiceId": "NYRPRF4HXRf3pUf2As9a",
+    "name": "JU2 sanft (w)",
+    "gender": "female"
+  },
+  "ju2-sanft-m": {
+    "voiceId": "1y5jz3CjRTfwVIVuILOl",
+    "name": "JU2 sanft (m)",
+    "gender": "male"
+  },
+  "ju3-frech-w": {
+    "voiceId": "dKNj2GNVYFREEQ0Sl1hk",
+    "name": "JU3 frech (w)",
+    "gender": "female"
+  },
+  "ju3-frech-m": {
+    "voiceId": "qiioqdejmAnODuatWXgv",
+    "name": "JU3 frech (m)",
+    "gender": "male"
+  },
+  "e1-warm-w": {
+    "voiceId": "L1UMquuFaXsWxefZQ2tk",
+    "name": "E1 warm (w)",
+    "gender": "female"
+  },
+  "e1-warm-m": {
+    "voiceId": "M9Kk6nBfW12jfhCQMd6h",
+    "name": "E1 warm (m)",
+    "gender": "male"
+  },
+  "e2-edel-w": {
+    "voiceId": "KQlu9Up7kC677RNoDeUt",
+    "name": "E2 edel (w)",
+    "gender": "female"
+  },
+  "e2-edel-m": {
+    "voiceId": "xCHTC5srbN77bcovA7Az",
+    "name": "E2 edel (m)",
+    "gender": "male"
+  },
+  "e3-markant-w": {
+    "voiceId": "eZweJRMR5iiRQfwLPD9D",
+    "name": "E3 markant (w)",
+    "gender": "female"
+  },
+  "narr-markant-m": {
+    "voiceId": "BuQkdzsinXOLUGcCA7r4",
+    "name": "narr-markant-m",
+    "gender": "male"
+  },
+  "e3-markant-m": {
+    "voiceId": "P7d4psdCrvoycO6PbF2I",
+    "name": "E3 markant (m)",
+    "gender": "male"
+  },
+  "e4-spritzig-w": {
+    "voiceId": "ZAtpxNiWKxkFrBDbvvEt",
+    "name": "E4 spritzig (w)",
+    "gender": "female"
+  },
+  "e4-spritzig-m": {
+    "voiceId": "wtOJKiv4cTX76sM6aDhv",
+    "name": "E4 spritzig (m)",
+    "gender": "male"
+  },
+  "o1-weise-w": {
+    "voiceId": "6rbMluYJV4358AMTu8VG",
+    "name": "O1 weise (w)",
+    "gender": "female"
+  },
+  "o1-weise-m": {
+    "voiceId": "FOcPZLJT61CnHlzaJ2IO",
+    "name": "O1 weise (m)",
+    "gender": "male"
+  },
+  "o2-liebevoll-w": {
+    "voiceId": "NXVO1iB85BidfPONCPlO",
+    "name": "O2 liebevoll (w)",
+    "gender": "female"
+  },
+  "o2-liebevoll-m": {
+    "voiceId": "C2CAuuUZKeUEG1HMLZCM",
+    "name": "O2 liebevoll (m)",
+    "gender": "male"
+  },
+  "s1-winzig-w": {
+    "voiceId": "GpoJ8VjJ2mdv6FpuUGP1",
+    "name": "S1 winzig (w)",
+    "gender": "female"
+  },
+  "s1-winzig-m": {
+    "voiceId": "DOvgGWfe3ICkLe7G6tKD",
+    "name": "S1 winzig (m)",
+    "gender": "male"
+  },
+  "h1-jung-w": {
+    "voiceId": "pMm75acixcxt19FBs9Pl",
+    "name": "H1 hochnäsig jung (w)",
+    "gender": "female"
+  },
+  "h1-jung-m": {
+    "voiceId": "UBbZejkT14KsHf3NtIXs",
+    "name": "H1 hochnäsig jung (m)",
+    "gender": "male"
+  },
+  "h1-erw-w": {
+    "voiceId": "ZHuTmvLL09FjW1YQr54F",
+    "name": "H1 hochnäsig erw (w)",
+    "gender": "female"
+  },
+  "h1-erw-m": {
+    "voiceId": "0DytlbHfKl4Q1uEqfFaR",
+    "name": "H1 hochnäsig erw (m)",
+    "gender": "male"
+  },
+  "h2-jung-w": {
+    "voiceId": "4FInpBAnvrvcracnYL37",
+    "name": "H2 verträumt jung (w)",
+    "gender": "female"
+  },
+  "h2-jung-m": {
+    "voiceId": "XePvKlN1D3laDOm4eUzU",
+    "name": "H2 verträumt jung (m)",
+    "gender": "male"
+  },
+  "narr-warm-markant-w-40a": {
+    "voiceId": "g06wu8jXpJviM87qSpjb",
+    "name": "narr-warm-markant-w-40a",
+    "gender": "female"
+  },
+  "narr-warm-markant-w-40b": {
+    "voiceId": "hYTKvMlAZ9Ff2yuZNJWF",
+    "name": "narr-warm-markant-w-40b",
+    "gender": "female"
+  },
+  "narr-warm-markant-w-30": {
+    "voiceId": "zaWVppmszfZgBlsOhQ2k",
+    "name": "narr-warm-markant-w-30",
+    "gender": "female"
+  }
+}

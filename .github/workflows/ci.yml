@@ -1,0 +1,101 @@
+name: CI
+
+# Checks that need no secrets and no services: typecheck, lint, unit tests, API route tests
+# (Supabase and models are mocked). Database, security, live-model and end-to-end suites need a
+# local Supabase, a dev server or a billed Google Cloud project and do not run here.
+#
+# Serially the checks took about 15 minutes on an 8-core machine (2026-12-07: lint 93 s, tsc 68 s,
+# unit 569 s, API 198 s), so they run as parallel jobs and the unit suite is split into two shards.
+# After the test setup was sped up (node as the default Vitest environment, jsdom per file) the
+# suites were measured again on 2026-12-08: unit 159 s (5940 tests), API 36 s (975 tests). Lint and
+# tsc were not re-measured. The job split above predates that and has not been re-evaluated.
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  # cancel superseded pull-request runs; let every push run finish
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+env:
+  # The puppeteer devDependency downloads Chrome for Testing in its postinstall; no check here
+  # starts a browser. (The ffmpeg-static and supabase CLI binaries are still downloaded.)
+  PUPPETEER_SKIP_DOWNLOAD: 'true'
+  NEXT_TELEMETRY_DISABLED: '1'
+
+jobs:
+  static:
+    name: Typecheck and lint
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: scribomate-nextjs
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@v6
+        with:
+          node-version-file: scribomate-nextjs/.node-version
+          cache: npm
+          cache-dependency-path: scribomate-nextjs/package-lock.json
+
+      - name: Install dependencies
+        id: install
+        run: npm ci
+
+      - name: Typecheck
+        run: npx tsc --noEmit
+        env:
+          # tsc used 3.6 GiB of heap on this code base, close to Node's default limit (4.2 GiB
+          # measured on a 32 GB machine, 2026-12-07; the runner's default is not measured).
+          NODE_OPTIONS: --max-old-space-size=6144
+
+      # Runs even when the typecheck failed, so one red step does not hide the other.
+      - name: Lint (known-debt rules reported as warnings, see eslint.ci.config.mjs)
+        if: ${{ !cancelled() && steps.install.outcome == 'success' }}
+        run: npx eslint --config eslint.ci.config.mjs
+
+  test:
+    name: Tests (${{ matrix.name }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: unit 1/2
+            script: test:unit
+            args: --shard=1/2
+          - name: unit 2/2
+            script: test:unit
+            args: --shard=2/2
+          - name: API routes
+            script: test:api
+            args: ''
+    defaults:
+      run:
+        working-directory: scribomate-nextjs
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@v6
+        with:
+          node-version-file: scribomate-nextjs/.node-version
+          cache: npm
+          cache-dependency-path: scribomate-nextjs/package-lock.json
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Run ${{ matrix.name }} tests
+        run: npm run ${{ matrix.script }} -- ${{ matrix.args }}

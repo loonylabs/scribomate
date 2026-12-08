@@ -1,0 +1,445 @@
+/* Tailwind CSS v4 - Import all layers */
+@import "tailwindcss";
+
+/* Reference the Tailwind config file */
+@config "../../tailwind.config.ts";
+
+/* Typography plugin for prose/blog content rendering */
+@plugin "@tailwindcss/typography";
+
+/* Import design tokens as CSS variables */
+@import "../design-system/tokens.css";
+
+/* Import beacon animations for Judy assistant */
+@import "../design-system/beacons.css";
+
+/* Atelier animations (Mira Cards envelope wobble, builder slot juice, etc.)
+   Kept inline here because Tailwind v4 / Lightning CSS doesn't reliably
+   surface @keyframes when they live in a nested @import. */
+@keyframes miraWobble {
+  0%, 100% { transform: rotate(-2deg); }
+  50%      { transform: rotate(2deg); }
+}
+
+@keyframes miraDustDrift {
+  0%   { transform: translateY(0px); opacity: 0.55; }
+  50%  { transform: translateY(-4px); opacity: 0.85; }
+  100% { transform: translateY(0px); opacity: 0.55; }
+}
+
+/* Slot shake — fires when a card drops into a builder slot.
+   Pronounced ±5° + scale spike over 380ms so it actually reads. */
+@keyframes miraSlotShake {
+  0%   { transform: rotate(0deg) scale(1); }
+  12%  { transform: rotate(-5deg) scale(1.04); }
+  28%  { transform: rotate(4.5deg) scale(1.03); }
+  46%  { transform: rotate(-3deg) scale(1.02); }
+  64%  { transform: rotate(2deg) scale(1.01); }
+  82%  { transform: rotate(-0.8deg) scale(1); }
+  100% { transform: rotate(0deg) scale(1); }
+}
+
+/* Particle burst — gold sparkles that fly radially outward from centre.
+   Each particle reads --mira-particle-angle + --mira-particle-distance
+   from inline-style on the element. */
+@keyframes miraParticleBurst {
+  0% {
+    transform: translate(-50%, -50%) rotate(var(--mira-particle-angle, 0deg)) translateY(0) scale(0.4);
+    opacity: 0;
+  }
+  15% { opacity: 1; }
+  100% {
+    transform: translate(-50%, -50%) rotate(var(--mira-particle-angle, 0deg)) translateY(var(--mira-particle-distance, 40px)) scale(1);
+    opacity: 0;
+  }
+}
+
+/* ───── Mira Card Upgrade Effects ─────────────────────────────────────
+   Three stackable visual layers triggered by upgrade_level:
+     1 = gold (shimmer sweep + champagne frame)
+     2 = holo (iridescence shift + twinkle sparks)
+     3 = living (ken-burns image + breath glow on frame)
+   Each animation is GPU-accelerated (transform/opacity/filter only). */
+
+/* Diagonal light sweep across the whole card — single pass every ~5s,
+   re-enters from off-canvas. translateX uses px-fractions of viewport
+   width approximation. The element it animates is overlay-sized with
+   skew(-15deg) on a narrow gradient strip. */
+@keyframes miraShimmer {
+  0%   { transform: translateX(-160%) skewX(-18deg); opacity: 0; }
+  35%  { opacity: 0.85; }
+  65%  { opacity: 0.85; }
+  100% { transform: translateX(160%) skewX(-18deg); opacity: 0; }
+}
+
+/* Iridescent hue shift on the holo overlay — slowly cycles the
+   rainbow tint so it looks like the foil catches the light. */
+@keyframes miraHoloShift {
+  0%   { filter: hue-rotate(0deg); }
+  50%  { filter: hue-rotate(60deg); }
+  100% { filter: hue-rotate(0deg); }
+}
+
+/* Individual spark twinkle — six sprites share this with phase-offset
+   delays so the surface looks busy without syncing. */
+@keyframes miraTwinkle {
+  0%, 100% { opacity: 0; transform: scale(0.55); }
+  50%      { opacity: 1; transform: scale(1.1); }
+}
+
+/* Ken-Burns on the image element — only two keyframes (start + extreme)
+   so the timing-function applies to a single uninterrupted half-cycle.
+   animation-direction: alternate gives the reverse without a plateau —
+   the same ease-in-out curve is just played backwards through the
+   extreme, so deceleration → reversal → acceleration glide together. */
+@keyframes miraKenBurns {
+  0%   { transform: scale(1.05) translate(0%, 0%); }
+  100% { transform: scale(1.15) translate(2%, -3%); }
+}
+
+/* Frame breath — soft glow pulses around the card outer edge in the
+   rarity colour (set via --mira-breath-color CSS-var on the wrapper). */
+@keyframes miraBreath {
+  0%, 100% { box-shadow: 0 0 0 0 transparent, 0 6px 12px -4px rgba(60,40,20,.28); }
+  50%      { box-shadow: 0 0 18px 2px var(--mira-breath-color, rgba(202,161,74,.55)), 0 6px 12px -4px rgba(60,40,20,.28); }
+}
+
+/* Helper class applied to the card image element when upgrade level >= 3.
+   Pairs with miraKenBurns to give the artwork a slow breathing zoom. */
+.mira-ken-burns {
+  animation: miraKenBurns 7s ease-in-out infinite alternate;
+  transform-origin: center 38%;
+  will-change: transform;
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════
+   MIRA CARDS EFFECT KEYFRAMES
+   Prefixed `sandbox*` for historical reasons: they were first written in an
+   effect playground. Several are used by the production pack opening
+   (PackOpeningOverlay, MiraBuilderCardPicker); grep a name before removing it.
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+/* §3 V3 — slow radial breath on the outer aura layer. */
+@keyframes sandboxAuraBreath {
+  0%, 100% { opacity: 0.55; transform: scale(0.95); }
+  50%      { opacity: 0.9;  transform: scale(1.04); }
+}
+
+/* §3 V3 — sparks rising slowly from below the card, fade out at top. */
+@keyframes sandboxSparkRise {
+  0%   { opacity: 0; transform: translateY(0) scale(0.6); }
+  20%  { opacity: 1; }
+  80%  { opacity: 1; }
+  100% { opacity: 0; transform: translateY(-180px) scale(1.1); }
+}
+
+/* §4 V1 — endless diagonal shine sweep. The strip is positioned with
+   left:0, right:0, inset top/bottom -40%; we translate horizontally. */
+@keyframes sandboxShineAuto {
+  0%   { transform: translateX(-130%); opacity: 0; }
+  20%  { opacity: 1; }
+  60%  { opacity: 1; }
+  100% { transform: translateX(130%); opacity: 0; }
+}
+
+/* §4 V3 — single-shot snap sweep on hover-enter. cubic-bezier is set
+   inline on the element to keep the spring-like feel local to the trigger. */
+@keyframes sandboxShineSnap {
+  0%   { transform: translateX(-130%); }
+  100% { transform: translateX(130%); }
+}
+
+/* §5 V3+V4 — dropzone pulse while a draggable hovers over it. */
+@keyframes sandboxDropzonePulse {
+  0%, 100% { transform: scale(1);    opacity: 0.85; }
+  50%      { transform: scale(1.08); opacity: 1; }
+}
+
+/* §5 V3 — big radial flash bursting out from the card centre on drop. */
+@keyframes sandboxBigFlash {
+  0%   { transform: scale(0.4); opacity: 0; }
+  25%  { opacity: 1; }
+  100% { transform: scale(2.6); opacity: 0; }
+}
+
+/* §5 V3 — magical trail that flickers around the card edges while dragging.
+   The card itself doesn't move (handled by inline transform), this is just
+   the glow that pulses. */
+@keyframes sandboxTrailFlicker {
+  0%, 100% { opacity: 0.55; }
+  50%      { opacity: 1; }
+}
+
+/* §6 V2+V3 — glow builds up before the flip even starts, like the card is
+   charging energy. Plays once over ~0.5s; the flip starts after. */
+@keyframes sandboxFlipPreGlow {
+  0%   { transform: scale(0.5); opacity: 0; }
+  40%  { opacity: 0.6; }
+  100% { transform: scale(1.4); opacity: 1; }
+}
+
+/* §6 V3 — big white-core wuuush flash at the moment of reveal. Triggered
+   when the card hits 90° (edge-on) on its way around, so visually it
+   "explodes out of" the flip itself. */
+@keyframes sandboxWuuushFlash {
+  0%   { transform: scale(0.3); opacity: 0; }
+  20%  { opacity: 1; }
+  100% { transform: scale(3); opacity: 0; }
+}
+
+/* §7 reuses sandboxAuraBreath (defined for §3 V3 above) — the actual
+   wabbering comes from rAF mutating each turbulence's baseFrequency,
+   so all the keyframe adds is a slow opacity+scale breath underneath. */
+
+/* Golden glow: a slow sinusoidal opacity breath (pack-opening reveal). */
+@keyframes sandboxGoldenSmoothPulse {
+  0%, 100% { opacity: 0.55; }
+  50%      { opacity: 0.95; }
+}
+@keyframes sandboxGoldenSmoothBeamSpin {
+  0%   { transform: rotate(0deg);   opacity: 0.35; }
+  50%  {                            opacity: 0.5; }
+  100% { transform: rotate(360deg); opacity: 0.35; }
+}
+
+/* ───── §11 — Pack Opening sequence ────────────────────────────────────
+   Keyframes for the multi-stage pack-opening flow. Each stage has its own
+   animation. Numbers tuned to feel snappy but not rushed. */
+
+/* Envelope: top flap folds open by rotating BACK around its top edge.
+   transformOrigin must be `50% 0%` (top center). With rotateX(+180deg) the
+   flap's V-tip swings up + back over the top edge and ends visible ABOVE
+   the envelope, V now pointing up. (rotateX(-180) would swing it forward
+   through the viewer first — wrong direction for an envelope opening.) */
+@keyframes sandboxPackEnvelopeFlap {
+  0%   { transform: rotateX(0deg); }
+  100% { transform: rotateX(180deg); }
+}
+
+/* Envelope: whole envelope slides DOWN + fades out after the cards have
+   emerged. The cards have already exited the envelope's DOM by this stage
+   (rendered as siblings via EmergedCardsStanding) so they stay in place
+   while the envelope slides away below them. */
+@keyframes sandboxPackEnvelopeFlyDown {
+  0%   { transform: translateY(0)    scale(1);    opacity: 1; }
+  100% { transform: translateY(280px) scale(0.85); opacity: 0; }
+}
+
+/* Card emerge from envelope — RISE only. Cards translate up while
+   staying CLOSE TOGETHER (translateX ±20 = small overlap) at scale 0.4.
+   The horizontal spread + scale-up to full size happen later, in the Grow
+   keyframes during the envelope-flying stage. Sequencing the user sees:
+     1. Brief opens
+     2. Two small cards rise out, clustered (slight overlap)
+     3. Brief slides down + cards grow AND spread outward to final
+        resting positions. */
+@keyframes sandboxPackCardEmergeLeft {
+  0%   { transform: translate(-50%, -50%) translateY(40px)  translateX(0)    rotate(0deg)  scale(0.4); opacity: 0; }
+  20%  { opacity: 1; }
+  100% { transform: translate(-50%, -50%) translateY(-90px) translateX(-20px) rotate(-3deg) scale(0.4); opacity: 1; }
+}
+@keyframes sandboxPackCardEmergeRight {
+  0%   { transform: translate(-50%, -50%) translateY(40px)  translateX(0)    rotate(0deg)  scale(0.4); opacity: 0; }
+  20%  { opacity: 1; }
+  100% { transform: translate(-50%, -50%) translateY(-90px) translateX(20px)  rotate(3deg)  scale(0.4); opacity: 1; }
+}
+
+/* Card grow + spread — runs on EmergedCardsStanding during envelope-flying.
+   Cards spread outward (translateX ±20 → ±100) AND scale up (0.4 → 1) AND
+   rotate further (±3 → ±7) in one fluid motion. End matches CardsArena
+   natural rest pose so the handoff to waiting stage is seamless. */
+@keyframes sandboxPackCardGrowLeft {
+  0%   { transform: translate(-50%, -50%) translateY(-90px) translateX(-20px)  rotate(-3deg) scale(0.4); }
+  100% { transform: translate(-50%, -50%) translateY(-90px) translateX(-100px) rotate(-7deg) scale(1);   }
+}
+@keyframes sandboxPackCardGrowRight {
+  0%   { transform: translate(-50%, -50%) translateY(-90px) translateX(20px)   rotate(3deg)  scale(0.4); }
+  100% { transform: translate(-50%, -50%) translateY(-90px) translateX(100px)  rotate(7deg)  scale(1);   }
+}
+
+/* ───── PRODUCTION pack-opening (used by PackOpeningOverlay) ──────────
+   CSS-var-driven so the same keyframes work for 1-card AND 2-card draws.
+   Each card sets --x-near / --x-final / --rot-near / --rot-final inline
+   based on its position in the layout. */
+@keyframes packOpeningCardEmerge {
+  0%   { transform: translate(-50%, -50%) translateY(40px)  translateX(0)              rotate(0deg)                       scale(0.4); opacity: 0; }
+  20%  { opacity: 1; }
+  100% { transform: translate(-50%, -50%) translateY(-90px) translateX(var(--x-near, 0px))   rotate(var(--rot-near, 0deg))   scale(0.4); opacity: 1; }
+}
+@keyframes packOpeningCardGrow {
+  0%   { transform: translate(-50%, -50%) translateY(-90px) translateX(var(--x-near, 0px))   rotate(var(--rot-near, 0deg))   scale(0.4); }
+  100% { transform: translate(-50%, -50%) translateY(-90px) translateX(var(--x-final, 0px))  rotate(var(--rot-final, 0deg))  scale(1);   }
+}
+
+/* Wackel: gentle hover-like rotation so the user feels "I should tap this". */
+@keyframes sandboxPackCardWobble {
+  0%, 100% { transform: rotate(var(--rest-rotation, 0deg)) translateY(0); }
+  50%      { transform: rotate(calc(var(--rest-rotation, 0deg) + 2deg)) translateY(-3px); }
+}
+
+/* Card fly away — drop down and fade out as the user collects. Triggered
+   on the "Einsammeln" click. */
+@keyframes sandboxPackCardCollect {
+  0%   { transform: translateY(0)    scale(1)    rotate(var(--rest-rotation, 0deg)); opacity: 1; }
+  100% { transform: translateY(420px) scale(0.5)  rotate(var(--collect-rotation, 0deg)); opacity: 0; }
+}
+
+/* Base styles */
+body {
+  background: var(--color-background);
+  color: var(--color-text-primary);
+  font-family: var(--font-family-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════
+   BACKGROUND PATTERNS - Windsurf-inspired subtle patterns
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+/* Subtle diagonal lines pattern (Light Mode only) */
+.bg-pattern-lines {
+  background-image:
+    repeating-linear-gradient(
+      -45deg,
+      transparent,
+      transparent 40px,
+      rgba(146, 130, 141, 0.08) 40px,
+      rgba(146, 130, 141, 0.08) 41px
+    );
+}
+
+/* Apply pattern to body in light mode */
+:root body {
+  background-image:
+    repeating-linear-gradient(
+      -45deg,
+      transparent,
+      transparent 50px,
+      rgba(146, 130, 141, 0.06) 50px,
+      rgba(146, 130, 141, 0.06) 51px
+    );
+}
+
+/* Remove pattern in dark mode */
+.dark body {
+  background-image: none;
+}
+
+/* Card with inset border (Windsurf-style) */
+.card-inset {
+  box-shadow: inset 0 0 0 1px var(--color-border-inset);
+  transition: box-shadow 0.2s ease;
+}
+
+.card-inset:hover {
+  box-shadow: inset 0 0 0 1px var(--color-border);
+}
+
+/* Warm surface variant for panels */
+.surface-warm {
+  background: var(--color-panel);
+}
+
+/* Utility classes */
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .gradient-text {
+    background: linear-gradient(to right, #8b5cf6, #06b6d4);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .gradient-text-pink {
+    background: linear-gradient(to right, #8b5cf6, #ec4899);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  /* Legacy card-glow classes (fixed opacity) - for backwards compatibility */
+  .card-glow {
+    box-shadow: 0 0 20px rgba(139, 92, 246, 0.4);
+    transition: box-shadow 0.3s ease;
+  }
+
+  .card-glow:hover {
+    box-shadow: 0 0 20px rgba(139, 92, 246, 0.4), 0 10px 30px rgba(139, 92, 246, 0.2);
+  }
+
+  .card-glow-cyan {
+    box-shadow: 0 0 20px rgba(6, 182, 212, 0.4);
+    transition: box-shadow 0.3s ease;
+  }
+
+  .card-glow-cyan:hover {
+    box-shadow: 0 0 20px rgba(6, 182, 212, 0.4), 0 10px 30px rgba(6, 182, 212, 0.2);
+  }
+
+  .card-glow-pink {
+    box-shadow: 0 0 20px rgba(236, 72, 153, 0.4);
+    transition: box-shadow 0.3s ease;
+  }
+
+  .card-glow-pink:hover {
+    box-shadow: 0 0 20px rgba(236, 72, 153, 0.4), 0 10px 30px rgba(236, 72, 153, 0.2);
+  }
+
+  /* New glow classes for Mint and Orange */
+  .card-glow-mint {
+    box-shadow: 0 0 20px rgba(62, 221, 200, 0.4);
+    transition: box-shadow 0.3s ease;
+  }
+
+  .card-glow-mint:hover {
+    box-shadow: 0 0 20px rgba(62, 221, 200, 0.4), 0 10px 30px rgba(62, 221, 200, 0.2);
+  }
+
+  .card-glow-orange {
+    box-shadow: 0 0 20px rgba(255, 140, 66, 0.4);
+    transition: box-shadow 0.3s ease;
+  }
+
+  .card-glow-orange:hover {
+    box-shadow: 0 0 20px rgba(255, 140, 66, 0.4), 0 10px 30px rgba(255, 140, 66, 0.2);
+  }
+}
+
+/* Custom Scrollbar - Warm tones for Light Mode, Purple for Dark Mode */
+:root {
+  --scrollbar-thumb: #92828d;        /* Rosy Granite - warm muted */
+  --scrollbar-thumb-hover: #7c756a;  /* Warm gray darker */
+  --scrollbar-track: transparent;
+}
+
+.dark {
+  --scrollbar-thumb: #8B5CF6;        /* Violet for dark mode */
+  --scrollbar-thumb-hover: #7C3AED;
+}
+
+*::-webkit-scrollbar {
+  width: 4px;
+}
+
+*::-webkit-scrollbar-track {
+  background: var(--scrollbar-track);
+}
+
+*::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+  border-radius: 2px;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background: var(--scrollbar-thumb-hover);
+}
+
+/* Firefox scrollbar support */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+}

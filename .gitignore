@@ -1,0 +1,96 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Production builds (root-level only; the bare `build/` pattern once swallowed
+# the Adventure Mode build API route at scribomate-nextjs/src/app/api/adventure/build/)
+/dist/
+/build/
+
+# Environment files
+.env
+.env.*
+!.env.example
+!/.env.ci
+
+# Screenshots in the repository root
+/*.png
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Editor and tool files
+.vscode/
+.idea/
+.claude/settings.local.json
+*.swp
+*.swo
+*~
+
+# Logs
+logs
+*.log
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage
+coverage/
+*.lcov
+.nyc_output
+
+# Caches
+jspm_packages/
+.npm
+.eslintcache
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+.node_repl_history
+.yarn-integrity
+.cache
+.parcel-cache
+
+# Output of 'npm pack'
+*.tgz
+
+# Next.js build output
+.next
+
+# Nuxt.js build / generate output
+.nuxt
+
+# Storybook build outputs
+.out
+.storybook-out
+
+# Temporary folders
+tmp/
+temp/
+
+# Next.js app specific
+/scribomate-nextjs/output
+scribomate-nextjs/.next/
+scribomate-nextjs/node_modules/
+scribomate-nextjs/supabase/.temp/
+
+# Secrets and local data a fork must never commit
+*.pem
+*credentials*.json
+service-account*.json
+backups/
+
+# Vercel
+.vercel

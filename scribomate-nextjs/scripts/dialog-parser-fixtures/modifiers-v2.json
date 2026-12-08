@@ -1,0 +1,31 @@
+{
+  "$schema": "Optional override of MODIFIERS_DE / MODIFIERS_EN. When passed via --modifiers <file>, the lab uses this list instead of getStyleModifiers() from the repo. Adds 'leise rufend' as a verb-anchored, adverb-colored option for tug-of-war volume conflicts (the prompt-v2 anchor case).",
+  "modifiers_de": [
+    { "label": "Erschrocken", "modifier": "erschrocken" },
+    { "label": "Aufgeregt", "modifier": "aufgeregt" },
+    { "label": "Wütend", "modifier": "wütend" },
+    { "label": "Traurig", "modifier": "traurig" },
+    { "label": "Flüsternd", "modifier": "flüsternd" },
+    { "label": "Schreiend", "modifier": "laut rufend" },
+    { "label": "Leise rufend", "modifier": "leise rufend" },
+    { "label": "Müde", "modifier": "müde, leise" },
+    { "label": "Begeistert", "modifier": "begeistert, lebhaft" },
+    { "label": "Verzweifelt", "modifier": "verzweifelt" },
+    { "label": "Belustigt", "modifier": "belustigt" },
+    { "label": "Zögerlich", "modifier": "zögerlich, leise" }
+  ],
+  "modifiers_en": [
+    { "label": "Startled", "modifier": "startled" },
+    { "label": "Excited", "modifier": "excited" },
+    { "label": "Angry", "modifier": "angry" },
+    { "label": "Sad", "modifier": "sad" },
+    { "label": "Whispering", "modifier": "whispering" },
+    { "label": "Shouting", "modifier": "shouting" },
+    { "label": "Quiet calling", "modifier": "calling quietly" },
+    { "label": "Tired", "modifier": "tired, quiet" },
+    { "label": "Thrilled", "modifier": "thrilled, lively" },
+    { "label": "Desperate", "modifier": "desperate" },
+    { "label": "Amused", "modifier": "amused" },
+    { "label": "Hesitant", "modifier": "hesitant, quiet" }
+  ]
+}

@@ -1,0 +1,1563 @@
+{
+  "schemaVersion": 1,
+  "beats": [
+    {
+      "id": 1,
+      "type": "HOOK",
+      "title": {
+        "de": "Der Ruf des Waldes"
+      },
+      "summary": {
+        "de": "Tom steht am Waldrand. Er muss seine Angst überwinden und den ersten Schritt in den dunklen Hügelwald wagen, um Bellos Spur zu finden."
+      },
+      "completionCriteria": "Tom hat den Wald betreten und erste Hinweise auf Bello gefunden.",
+      "completion": {
+        "kind": "all-of",
+        "triggers": [
+          {
+            "kind": "visited-location",
+            "locationIds": [
+              "waldrand_huegel"
+            ]
+          },
+          {
+            "kind": "has-knowledge",
+            "factIds": [
+              "bello_spur_entdeckt"
+            ]
+          }
+        ]
+      },
+      "requiredItems": []
+    },
+    {
+      "id": 2,
+      "type": "DISCOVERY",
+      "title": {
+        "de": "Die vergessene Lichtung"
+      },
+      "summary": {
+        "de": "Tom erinnert sich an Mamas Worte über Mut. Er sucht nach Bellos Lieblingsspielzeug, das der Hund unterwegs verloren haben muss, um sicherzugehen, dass er auf dem richtigen Weg ist."
+      },
+      "completionCriteria": "Tom hat Bellos Ball gefunden und sich an Mamas Mut-Rat erinnert.",
+      "completion": {
+        "kind": "all-of",
+        "triggers": [
+          {
+            "kind": "has-item",
+            "itemIds": [
+              "bellos_ball"
+            ]
+          },
+          {
+            "kind": "has-knowledge",
+            "factIds": [
+              "mamas_mut_spruch"
+            ]
+          }
+        ]
+      },
+      "requiredItems": [
+        "bellos_ball"
+      ]
+    },
+    {
+      "id": 3,
+      "type": "OBSTACLE",
+      "title": {
+        "de": "Das Dornendickicht"
+      },
+      "summary": {
+        "de": "Ein dichter Wall aus Brombeeren versperrt den Pfad zum Steinkreis. Tom muss entweder ein Werkzeug finden oder einen hilfreichen Waldbewohner überzeugen, ihm den Weg zu zeigen."
+      },
+      "completionCriteria": "Der Weg durch die Dornen ist frei (entweder durch die Schere oder Hilfe des Eichhörnchens).",
+      "completion": {
+        "kind": "any-of",
+        "triggers": [
+          {
+            "kind": "all-of",
+            "triggers": [
+              {
+                "kind": "has-item",
+                "itemIds": [
+                  "alte_gartenschere"
+                ]
+              },
+              {
+                "kind": "has-knowledge",
+                "factIds": [
+                  "dornen_schneiden_technik"
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "all-of",
+            "triggers": [
+              {
+                "kind": "npc-status",
+                "npcId": "eichhoernchen_fips",
+                "status": "friendly"
+              },
+              {
+                "kind": "has-item",
+                "itemIds": [
+                  "haselnuss_vorrat"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "requiredItems": [
+        "alte_gartenschere",
+        "haselnuss_vorrat"
+      ]
+    },
+    {
+      "id": 4,
+      "type": "COMBAT",
+      "title": {
+        "de": "Die Schatten am Steinkreis"
+      },
+      "summary": {
+        "de": "Am Steinkreis angekommen, versperrt ein großer, grimmiger Dachs den Zugang zur Spalte, in der Bello feststeckt. Tom muss seinen ganzen Mut zusammennehmen und den Dachs mit Rufen und Gesten vertreiben."
+      },
+      "completionCriteria": "Der Dachs wurde vertrieben und der Zugang zum Steinkreis ist frei.",
+      "completion": {
+        "kind": "combat-won",
+        "opponentNpcId": "grimmiger_dachs"
+      },
+      "requiredItems": [],
+      "opponentNpcId": "grimmiger_dachs",
+      "requiredSuccesses": 2,
+      "maxAttempts": 5,
+      "difficulty": "easy",
+      "combatMinigame": {
+        "kind": "simon-says",
+        "difficulty": "easy"
+      }
+    },
+    {
+      "id": 5,
+      "type": "RESOLUTION",
+      "title": {
+        "de": "Wieder vereint"
+      },
+      "summary": {
+        "de": "Tom befreit Bello aus der Felsspalte. Er erkennt, dass er mutiger ist, als er dachte, und macht sich stolz auf den Heimweg."
+      },
+      "completionCriteria": "Tom hat Bello befreit und ist zur sicheren Lichtung zurückgekehrt.",
+      "completion": {
+        "kind": "all-of",
+        "triggers": [
+          {
+            "kind": "npc-status",
+            "npcId": "hund_bello",
+            "status": "friendly"
+          },
+          {
+            "kind": "visited-location",
+            "locationIds": [
+              "sichere_lichtung"
+            ]
+          }
+        ]
+      },
+      "requiredItems": []
+    }
+  ],
+  "npcs": [
+    {
+      "id": "eichhoernchen_fips",
+      "name": {
+        "de": "Fips das Eichhörnchen"
+      },
+      "role": {
+        "de": "Der flinke Pfadfinder"
+      },
+      "dialogueHints": {
+        "de": "Spricht sehr schnell und aufgeregt, unterbricht sich oft selbst, wenn er eine Nuss sieht. Ist anfangs misstrauisch gegenüber Menschen."
+      },
+      "initialStatus": "neutral"
+    },
+    {
+      "id": "grimmiger_dachs",
+      "name": {
+        "de": "Der grimmige Dachs"
+      },
+      "role": {
+        "de": "Wächter des Steinkreises"
+      },
+      "dialogueHints": {
+        "de": "Brummige, tiefe Stimme. Er duldet keine Eindringlinge in seinem Revier und knurrt Drohungen hervor."
+      },
+      "initialStatus": "hostile"
+    },
+    {
+      "id": "hund_bello",
+      "name": {
+        "de": "Bello"
+      },
+      "role": {
+        "de": "Toms vermisster Hund"
+      },
+      "dialogueHints": {
+        "de": "Winselt ängstlich aus der Felsspalte. Er ist froh, Tom zu sehen, aber zu verängstigt, um sich sofort zu bewegen."
+      },
+      "initialStatus": "neutral"
+    },
+    {
+      "id": "elster_erika",
+      "name": {
+        "de": "Erika die Elster"
+      },
+      "role": {
+        "de": "Die diebische Informantin"
+      },
+      "dialogueHints": {
+        "de": "Krächzt spöttisch und liebt alles, was glänzt. Sie gibt Informationen nur gegen einen 'glitzernden' Preis preis."
+      },
+      "initialStatus": "neutral"
+    },
+    {
+      "id": "schattenwesen",
+      "name": {
+        "de": "Die Waldschatten"
+      },
+      "role": {
+        "de": "Manifestationen der Angst"
+      },
+      "dialogueHints": {
+        "de": "Flüstern unverständliche Worte und zischen, wenn man sich dem Steinkreis nähert."
+      },
+      "initialStatus": "hostile"
+    },
+    {
+      "id": "alte_eiche",
+      "name": {
+        "de": "Die alte Eiche"
+      },
+      "role": {
+        "de": "Geist des Waldes"
+      },
+      "dialogueHints": {
+        "de": "Spricht langsam und bedächtig mit einem Knarren in der Stimme. Gibt weise Ratschläge, wie man das Dornendickicht überwindet."
+      },
+      "initialStatus": "friendly"
+    }
+  ],
+  "locations": [
+    {
+      "id": "waldrand_huegel",
+      "name": {
+        "de": "Am Waldrand des Hügels"
+      },
+      "description": {
+        "de": "Hier beginnt der Pfad in die Ungewissheit. Die Sonne scheint noch hell auf das Gras, doch die Schatten der ersten Bäume wirken bereits lang und tief."
+      },
+      "npcIds": [],
+      "connectionIds": [
+        "loc_geisterhafter_pfad"
+      ],
+      "interactables": [
+        {
+          "id": "ix_waldrand_spur",
+          "name": {
+            "de": "Abgetretenes Gras"
+          },
+          "look": {
+            "text": {
+              "de": "Hier im hohen Gras sind deutliche Pfotenabdrücke zu sehen. Sie führen tiefer in den Wald hinein."
+            }
+          },
+          "useCombinations": {
+            "item_knorriger_wanderstab": {
+              "narration": {
+                "de": "Du schiebst mit dem [[item_knorriger_wanderstab|Wanderstab]] das dichte Gras beiseite und erkennst, dass die Fährte eindeutig von [[hund_bello|Bello]] stammt."
+              },
+              "events": [
+                {
+                  "type": "knowledgeGained",
+                  "factId": "bello_spur_entdeckt",
+                  "summary": {
+                    "de": "Du hast Bellos Spur im hohen Gras gefunden."
+                  }
+                },
+                {
+                  "type": "moodChange",
+                  "mood": "mysterious"
+                }
+              ]
+            }
+          },
+          "removeAfterUse": true,
+          "tier": "chain",
+          "defaultGateMessage": {
+            "de": "Du starrst auf den Boden, aber ohne Hilfsmittel erkennst du im Dickicht nicht mehr."
+          },
+          "dare": {
+            "kind": "minigame",
+            "minigame": {
+              "kind": "simon-says",
+              "difficulty": "easy",
+              "narrativeHook": {
+                "de": "Tom kniet sich in das [[ix_waldrand_spur|Abgetretene Gras]] und versucht, die Richtung der Abdrücke im Gedächtnis zu behalten."
+              }
+            },
+            "onSuccess": {
+              "narration": {
+                "de": "Präzise folgt Tom der Fährte. Es besteht kein Zweifel: Das sind Bellos Pfotenabdrücke! Er erinnert sich auch an [[alte_eiche|Mamas]] Worte: 'Mut fängt im Kopf an, nicht in den Muskeln.'"
+              },
+              "events": [
+                {
+                  "type": "knowledgeGained",
+                  "factId": "bello_spur_entdeckt",
+                  "summary": {
+                    "de": "Tom hat Bellos Fährte zweifelsfrei im Gras identifiziert."
+                  }
+                },
+                {
+                  "type": "knowledgeGained",
+                  "factId": "mamas_mut_spruch",
+                  "summary": {
+                    "de": "Tom erinnert sich an Mamas weisen Rat über Mut."
+                  }
+                },
+                {
+                  "type": "moodChange",
+                  "mood": "mysterious"
+                },
+                {
+                  "type": "sfx",
+                  "key": "success"
+                }
+              ]
+            },
+            "onPartial": {
+              "narration": {
+                "de": "Tom erkennt die Richtung, ist sich aber unsicher, wie alt die Spur ist."
+              },
+              "events": []
+            },
+            "onFail": {
+              "narration": {
+                "de": "Das Gras ist zu zertrampelt. Tom verliert den Fokus und muss kurz verschnaufen."
+              },
+              "events": [
+                {
+                  "type": "sfx",
+                  "key": "failure"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "ix_waldrand_schuppen",
+          "name": {
+            "de": "Alter Gartenschuppen"
+          },
+          "look": {
+            "text": {
+              "de": "Ein kleiner, windschiefer Schuppen steht am Rand des Hügels. Die Tür klemmt gewaltig."
+            }
+          },
+          "useCombinations": {
+            "item_knorriger_wanderstab": {
+              "narration": {
+                "de": "Mit dem [[item_knorriger_wanderstab|Wanderstab]] hebelst du die morsche Tür auf. Drinnen findest du ein nützliches Werkzeug."
+              },
+              "events": [
+                {
+                  "type": "inventoryAdd",
+                  "itemId": "alte_gartenschere"
+                },
+                {
+                  "type": "sfx",
+                  "key": "door_open"
+                }
+              ]
+            }
+          },
+          "removeAfterUse": true,
+          "tier": "chain",
+          "defaultGateMessage": {
+            "de": "Der Schuppen rührt sich nicht. Du brauchst einen Hebel."
+          }
+        },
+        {
+          "id": "ix_waldrand_wegweiser",
+          "name": {
+            "de": "Verwitterter Wegweiser"
+          },
+          "look": {
+            "text": {
+              "de": "Das Holz ist grau und gesplittert. Man kann kaum noch lesen, wohin die Pfade führen."
+            }
+          },
+          "useCombinations": {
+            "item_silberne_feder": {
+              "narration": {
+                "de": "Du kratzt mit der Spitze der [[item_silberne_feder|silbernen Feder]] das Moos von den Buchstaben. 'Zum Gipfel' steht dort geschrieben."
+              },
+              "events": [
+                {
+                  "type": "sfx",
+                  "key": "success"
+                }
+              ]
+            }
+          },
+          "removeAfterUse": false,
+          "tier": "chain",
+          "defaultGateMessage": {
+            "de": "Der Wegweiser bleibt stumm und unleserlich."
+          }
+        },
+        {
+          "id": "ix_waldrand_panorama",
+          "name": {
+            "de": "Blick ins Tal"
+          },
+          "look": {
+            "text": {
+              "de": "Von hier oben wirkt das Dorf winzig klein. Die Sonne wirft lange Schatten über die Felder."
+            }
+          },
+          "tier": "flavor",
+          "defaultGateMessage": {
+            "de": "Die Aussicht ist schön, hilft dir aber bei der Suche nach [[hund_bello|Bello]] nicht weiter."
+          }
+        }
+      ],
+      "biome": "forest"
+    },
+    {
+      "id": "loc_geisterhafter_pfad",
+      "name": {
+        "de": "Geisterhafter Pfad"
+      },
+      "description": {
+        "de": "Ein schmaler Weg windet sich zwischen knorrigen Stämmen hindurch. Überall raschelt es im Gebüsch, und glänzende Augen beobachten jeden Schritt."
+      },
+      "npcIds": [
+        "eichhoernchen_fips"
+      ],
+      "connectionIds": [
+        "waldrand_huegel",
+        "loc_dornendickicht",
+        "sichere_lichtung"
+      ],
+      "interactables": [
+        {
+          "id": "ix_pfad_gebuesch",
+          "name": {
+            "de": "Raschelndes Gebüsch"
+          },
+          "look": {
+            "text": {
+              "de": "Etwas Rundes glänzt tief im Inneren des Brombeerstrauchs."
+            }
+          },
+          "useCombinations": {
+            "item_knorriger_wanderstab": {
+              "narration": {
+                "de": "Vorsichtig angelst du mit dem [[item_knorriger_wanderstab|Wanderstab]] das Objekt aus den Dornen. Es ist [[bellos_ball|Bellos Ball]]!"
+              },
+              "events": [
+                {
+                  "type": "inventoryAdd",
+                  "itemId": "bellos_ball"
+                },
+                {
+                  "type": "sfx",
+                  "key": "item_pickup"
+                }
+              ]
+            }
+          },
+          "removeAfterUse": true,
+          "tier": "chain",
+          "defaultGateMessage": {
+            "de": "Du stichst dir nur die Finger, wenn du einfach so hineingreifst."
+          },
+          "dare": {
+            "kind": "minigame",
+            "minigame": {
+              "kind": "simon-says",
+              "difficulty": "easy",
+              "narrativeHook": {
+                "de": "Etwas huscht durch das [[ix_pfad_gebuesch|Raschelnde Gebüsch]]. Tom versucht, die Bewegungen der Zweige genau nachzuahmen, um das Wesen nicht zu erschrecken."
+              }
+            },
+            "onSuccess": {
+              "narration": {
+                "de": "[[eichhoernchen_fips|Fips das Eichhörnchen]] lugt hervor. Er sieht, dass Tom keine Gefahr darstellt und wird zutraulich. Er flüstert Tom zu, wie man die Dornen am besten schneidet."
+              },
+              "events": [
+                {
+                  "type": "npcStatusChange",
+                  "npcId": "eichhoernchen_fips",
+                  "status": "friendly"
+                },
+                {
+                  "type": "knowledgeGained",
+                  "factId": "dornen_schneiden_technik",
+                  "summary": {
+                    "de": "Fips hat Tom erklärt, an welcher Stelle die Dornen am schwächsten sind."
+                  }
+                },
+                {
+                  "type": "sfx",
+                  "key": "success"
+                }
+              ]
+            },
+            "onPartial": {
+              "narration": {
+                "de": "Das Eichhörnchen bleibt im Gebüsch, wirft aber eine kleine Nuss nach Tom."
+              },
+              "events": []
+            },
+            "onFail": {
+              "narration": {
+                "de": "Ein lautes Knacken! [[eichhoernchen_fips|Fips]] erschrickt und flieht tiefer in den Wald."
+              },
+              "events": [
+                {
+                  "type": "sfx",
+                  "key": "failure"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "ix_pfad_felsen",
+          "name": {
+            "de": "Moosiger Felsbrocken"
+          },
+          "look": {
+            "text": {
+              "de": "Ein großer Stein, der aussieht wie ein schlafendes Tier. Darunter scheint ein Hohlraum zu sein."
+            }
+          },
+          "useCombinations": {
+            "bellos_ball": {
+              "narration": {
+                "de": "Du rollst [[bellos_ball|Bellos Ball]] versuchsweise in den Hohlraum. Ein hohles Echo verrät dir, dass der Pfad darunter weiterführt."
+              },
+              "events": [
+                {
+                  "type": "sfx",
+                  "key": "footsteps"
+                }
+              ]
+            }
+          },
+          "removeAfterUse": false,
+          "tier": "chain",
+          "defaultGateMessage": {
+            "de": "Der Fels bewegt sich keinen Millimeter."
+          }
+        },
+        {
+          "id": "ix_pfad_nebel",
+          "name": {
+            "de": "Wallender Nebel"
+          },
+          "look": {
+            "text": {
+              "de": "Dichte Nebelschwaden ziehen über den Boden und lassen die Baumwurzeln wie Schlangen aussehen."
+            }
+          },
+          "useCombinations": {
+            "knowledge:mamas_mut_spruch": {
+              "narration": {
+                "de": "Du flüsterst Mamas Mut-Rat vor dich hin. Plötzlich wirkt der Nebel gar nicht mehr so bedrohlich."
+              },
+              "events": [
+                {
+                  "type": "moodChange",
+                  "mood": "peaceful"
+                }
+              ]
+            }
+          },
+          "removeAfterUse": false,
+          "tier": "chain",
+          "defaultGateMessage": {
+            "de": "Der Nebel ist kalt und feucht auf deiner Haut."
+          }
+        },
+        {
+          "id": "ix_pfad_eule",
+          "name": {
+            "de": "Hölzerne Eule"
+          },
+          "look": {
+            "text": {
+              "de": "In einen Baumstamm wurde eine Eule geschnitzt. Ihre Augen sind leer."
+            }
+          },
+          "tier": "flavor",
+          "defaultGateMessage": {
+            "de": "Die Eule starrt dich ausdruckslos an."
+          }
+        }
+      ],
+      "biome": "forest"
+    },
+    {
+      "id": "sichere_lichtung",
+      "name": {
+        "de": "Die vergessene Lichtung"
+      },
+      "description": {
+        "de": "Ein Ort der Ruhe, an dem das Moos besonders weich ist und das Licht golden durch die Blätter bricht. Hier scheint die Angst keine Macht zu haben."
+      },
+      "npcIds": [
+        "alte_eiche"
+      ],
+      "connectionIds": [
+        "loc_geisterhafter_pfad"
+      ],
+      "interactables": [
+        {
+          "id": "ix_lichtung_wurzeln",
+          "name": {
+            "de": "Uralte Wurzeln"
+          },
+          "look": {
+            "text": {
+              "de": "Die Wurzeln der [[alte_eiche|alten Eiche]] graben sich tief in die Erde. Zwischen ihnen liegt etwas Verstecktes."
+            }
+          },
+          "useCombinations": {
+            "item_knorriger_wanderstab": {
+              "narration": {
+                "de": "Du hebelst eine lockere Wurzel hoch und entdeckst einen [[haselnuss_vorrat|Vorrat an Haselnüssen]]."
+              },
+              "events": [
+                {
+                  "type": "inventoryAdd",
+                  "itemId": "haselnuss_vorrat"
+                },
+                {
+                  "type": "sfx",
+                  "key": "item_pickup"
+                }
+              ]
+            }
+          },
+          "removeAfterUse": true,
+          "tier": "chain",
+          "defaultGateMessage": {
+            "de": "Die Wurzeln sitzen fest im Boden."
+          }
+        },
+        {
+          "id": "ix_lichtung_windspiel",
+          "name": {
+            "de": "Hängendes Windspiel"
+          },
+          "look": {
+            "text": {
+              "de": "Ein Windspiel aus Knochen und Holz hängt an der [[alte_eiche|alten Eiche]]. Es klingt wie ein leises Wispern."
+            }
+          },
+          "useCombinations": {
+            "item_silberne_feder": {
+              "narration": {
+                "de": "Als du die [[item_silberne_feder|silberne Feder]] an das Spiel hängst, beginnt die [[alte_eiche|alte Eiche]] zu sprechen und verrät dir Mamas geheimen Mut-Spruch."
+              },
+              "events": [
+                {
+                  "type": "knowledgeGained",
+                  "factId": "mamas_mut_spruch",
+                  "summary": {
+                    "de": "Die Eiche hat dir den Mut-Spruch deiner Mutter verraten."
+                  }
+                },
+                {
+                  "type": "sfx",
+                  "key": "magic"
+                }
+              ]
+            }
+          },
+          "removeAfterUse": true,
+          "tier": "chain",
+          "defaultGateMessage": {
+            "de": "Das Windspiel klappert leise im Wind."
+          }
+        },
+        {
+          "id": "ix_lichtung_quelle",
+          "name": {
+            "de": "Kleine Waldquelle"
+          },
+          "look": {
+            "text": {
+              "de": "Klares Wasser sprudelt aus dem Boden. Es sieht sehr erfrischend aus."
+            }
+          },
+          "useCombinations": {
+            "bellos_ball": {
+              "narration": {
+                "de": "Du wäschst [[bellos_ball|Bellos Ball]] im Wasser. Jetzt glänzt er wieder wie neu."
+              },
+              "events": [
+                {
+                  "type": "sfx",
+                  "key": "success"
+                }
+              ]
+            }
+          },
+          "removeAfterUse": false,
+          "tier": "chain",
+          "defaultGateMessage": {
+            "de": "Das Wasser ist eiskalt."
+          }
+        },
+        {
+          "id": "ix_lichtung_blumen",
+          "name": {
+            "de": "Leuchtende Blumen"
+          },
+          "look": {
+            "text": {
+              "de": "Diese blauen Blumen scheinen im Schatten der [[alte_eiche|alten Eiche]] fast von selbst zu leuchten."
+            }
+          },
+          "tier": "flavor",
+          "defaultGateMessage": {
+            "de": "Du lässt die schönen Blumen lieber stehen."
+          }
+        }
+      ],
+      "biome": "forest"
+    },
+    {
+      "id": "loc_dornendickicht",
+      "name": {
+        "de": "Das undurchdringliche Dornendickicht"
+      },
+      "description": {
+        "de": "Scharfe Dornenranken versperren den Weg nach oben. Nur wer flink ist oder Hilfe findet, kann dieses Hindernis überwinden."
+      },
+      "npcIds": [
+        "elster_erika"
+      ],
+      "connectionIds": [
+        "loc_geisterhafter_pfad",
+        "loc_hinterm_gestruepp"
+      ],
+      "interactables": [
+        {
+          "id": "ix_dickicht_dornenwand",
+          "name": {
+            "de": "Wand aus Dornen"
+          },
+          "look": {
+            "text": {
+              "de": "Die Dornen sind so dicht verwoben, dass kein Durchkommen ist. Sie wirken fast wie eine absichtlich errichtete Barriere."
+            }
+          },
+          "useCombinations": {
+            "alte_gartenschere": {
+              "narration": {
+                "de": "Mit der [[alte_gartenschere|rostigen Gartenschere]] schneidest du mühsam ein Loch in das Gestrüpp. Dabei lernst du, wie man diese zähen Ranken am besten bändigt."
+              },
+              "events": [
+                {
+                  "type": "knowledgeGained",
+                  "factId": "dornen_schneiden_technik",
+                  "summary": {
+                    "de": "Du weißt nun, wie man sich einen Weg durch die Dornen bahnt."
+                  }
+                },
+                {
+                  "type": "sfx",
+                  "key": "success"
+                }
+              ]
+            }
+          },
+          "removeAfterUse": true,
+          "tier": "chain",
+          "defaultGateMessage": {
+            "de": "Ohne Werkzeug oder Hilfe kommst du hier nicht durch."
+          }
+        },
+        {
+          "id": "ix_dickicht_nest",
+          "name": {
+            "de": "Verlassenes Vogelnest"
+          },
+          "look": {
+            "text": {
+              "de": "Hoch oben in den Dornen klebt ein Nest. Etwas Glitzerndes ragt heraus."
+            }
+          },
+          "useCombinations": {
+            "item_knorriger_wanderstab": {
+              "narration": {
+                "de": "Du stippst mit dem [[item_knorriger_wanderstab|Wanderstab]] vorsichtig ins Nest. Eine [[item_silberne_feder|silberne Feder]] schwebt herab."
+              },
+              "events": [
+                {
+                  "type": "inventoryAdd",
+                  "itemId": "item_silberne_feder"
+                },
+                {
+                  "type": "sfx",
+                  "key": "item_pickup"
+                }
+              ]
+            }
+          },
+          "removeAfterUse": true,
+          "tier": "chain",
+          "defaultGateMessage": {
+            "de": "Das Nest ist viel zu hoch für deine Hände."
+          }
+        },
+        {
+          "id": "ix_dickicht_pfosten",
+          "name": {
+            "de": "Alter Zaunpfosten"
+          },
+          "look": {
+            "text": {
+              "de": "Ein einsamer Pfosten, der wohl mal zu einer Weide gehörte. Er ist völlig von Ranken umschlungen."
+            }
+          },
+          "useCombinations": {
+            "alte_gartenschere": {
+              "narration": {
+                "de": "Du befreist den Pfosten von den Dornen. Darunter kommen alte Kerben zum Vorschein, die den Weg zum Gipfel markieren."
+              },
+              "events": [
+                {
+                  "type": "sfx",
+                  "key": "success"
+                }
+              ]
+            }
+          },
+          "removeAfterUse": false,
+          "tier": "chain",
+          "defaultGateMessage": {
+            "de": "Das Holz unter den Dornen ist noch recht stabil."
+          }
+        },
+        {
+          "id": "ix_dickicht_kaefer",
+          "name": {
+            "de": "Schillernder Käfer"
+          },
+          "look": {
+            "text": {
+              "de": "Ein kleiner Hirschkäfer krabbelt mühsam über ein Blatt."
+            }
+          },
+          "tier": "flavor",
+          "defaultGateMessage": {
+            "de": "Der Käfer hat es eilig und ignoriert dich."
+          }
+        }
+      ],
+      "biome": "forest"
+    },
+    {
+      "id": "loc_hinterm_gestruepp",
+      "name": {
+        "de": "Pfad zum Gipfel"
+      },
+      "description": {
+        "de": "Hinter den Dornen wird der Wald lichter, aber die Luft wird kühler. Der Boden ist hier felsig und steil."
+      },
+      "npcIds": [],
+      "connectionIds": [
+        "loc_dornendickicht",
+        "steinkreis_gipfel"
+      ],
+      "interactables": [
+        {
+          "id": "ix_gipfelpfad_steinhaufen",
+          "name": {
+            "de": "Steinhaufen"
+          },
+          "look": {
+            "text": {
+              "de": "Wanderer haben hier Steine aufgetürmt. Einer der Steine sieht ungewöhnlich aus."
+            }
+          },
+          "useCombinations": {
+            "item_knorriger_wanderstab": {
+              "narration": {
+                "de": "Du stößt den obersten Stein mit dem [[item_knorriger_wanderstab|Wanderstab]] beiseite. Ein [[item_glitzerstein|Bergkristall]] kommt zum Vorschein."
+              },
+              "events": [
+                {
+                  "type": "inventoryAdd",
+                  "itemId": "item_glitzerstein"
+                },
+                {
+                  "type": "sfx",
+                  "key": "item_pickup"
+                }
+              ]
+            }
+          },
+          "removeAfterUse": true,
+          "tier": "chain",
+          "defaultGateMessage": {
+            "de": "Die Steine liegen fest aufeinander."
+          }
+        },
+        {
+          "id": "ix_gipfelpfad_kiefer",
+          "name": {
+            "de": "Verkrüppelte Kiefer"
+          },
+          "look": {
+            "text": {
+              "de": "Der Wind hat diesen Baum in eine seltsame Form gebogen. Er sieht aus wie eine Hand, die zum Gipfel zeigt."
+            }
+          },
+          "useCombinations": {
+            "item_glitzerstein": {
+              "narration": {
+                "de": "Du legst den [[item_glitzerstein|Bergkristall]] in eine Astgabel. Das reflektierte Sonnenlicht beleuchtet einen geheimen Pfad zum Steinkreis."
+              },
+              "events": [
+                {
+                  "type": "sfx",
+                  "key": "magic"
+                }
+              ]
+            }
+          },
+          "removeAfterUse": false,
+          "tier": "chain",
+          "defaultGateMessage": {
+            "de": "Die Kiefer knarrt leise im Wind."
+          }
+        },
+        {
+          "id": "ix_gipfelpfad_loch",
+          "name": {
+            "de": "Erdloch"
+          },
+          "look": {
+            "text": {
+              "de": "Ein tiefes Loch gähnt am Wegrand. Man hört ein leises Scharren von unten."
+            }
+          },
+          "useCombinations": {
+            "haselnuss_vorrat": {
+              "narration": {
+                "de": "Du wirfst ein paar Nüsse aus dem [[haselnuss_vorrat|Haselnuss-Vorrat]] hinein. Ein Rascheln antwortet dir – vielleicht war das für später nützlich."
+              },
+              "events": [
+                {
+                  "type": "sfx",
+                  "key": "success"
+                }
+              ]
+            }
+          },
+          "removeAfterUse": false,
+          "tier": "chain",
+          "defaultGateMessage": {
+            "de": "Es ist zu dunkel, um etwas zu sehen."
+          }
+        },
+        {
+          "id": "ix_gipfelpfad_wolken",
+          "name": {
+            "de": "Ziehende Wolken"
+          },
+          "look": {
+            "text": {
+              "de": "Die Wolken jagen über den Himmel und verdecken immer wieder kurz die Sonne."
+            }
+          },
+          "tier": "flavor",
+          "defaultGateMessage": {
+            "de": "Du kannst das Wetter nicht beeinflussen."
+          }
+        }
+      ],
+      "biome": "mountain"
+    },
+    {
+      "id": "steinkreis_gipfel",
+      "name": {
+        "de": "Der uralte Steinkreis"
+      },
+      "description": {
+        "de": "Auf der Spitze des Hügels stehen mächtige, bemooste Steine in perfektem Rund. Ein mystischer Ort, an dem sich Licht und Schatten treffen."
+      },
+      "npcIds": [
+        "schattenwesen"
+      ],
+      "connectionIds": [
+        "loc_hinterm_gestruepp",
+        "loc_dachsbau"
+      ],
+      "interactables": [
+        {
+          "id": "ix_steinkreis_altar",
+          "name": {
+            "de": "Zentraler Altarstein"
+          },
+          "look": {
+            "text": {
+              "de": "Ein flacher, großer Stein in der Mitte des Kreises. Er ist mit Runen bedeckt, die schwach pulsieren."
+            }
+          },
+          "useCombinations": {
+            "item_mut_amulett": {
+              "narration": {
+                "de": "Du legst das [[item_mut_amulett|Amulett der Eiche]] auf den Stein. Ein helles Licht vertreibt die [[schattenwesen|Waldschatten]] endgültig."
+              },
+              "events": [
+                {
+                  "type": "moodChange",
+                  "mood": "peaceful"
+                },
+                {
+                  "type": "sfx",
+                  "key": "magic"
+                }
+              ]
+            }
+          },
+          "removeAfterUse": false,
+          "tier": "chain",
+          "defaultGateMessage": {
+            "de": "Der Stein fühlt sich seltsam warm an."
+          }
+        },
+        {
+          "id": "ix_steinkreis_monolith",
+          "name": {
+            "de": "Umgestürzter Monolith"
+          },
+          "look": {
+            "text": {
+              "de": "Einer der riesigen Steine ist umgefallen und versperrt eine kleine Nische."
+            }
+          },
+          "useCombinations": {
+            "item_knorriger_wanderstab": {
+              "narration": {
+                "de": "Du versuchst den Stein mit dem [[item_knorriger_wanderstab|Wanderstab]] zu bewegen. Er rührt sich kaum, aber du entdeckst darunter ein altes Symbol."
+              },
+              "events": [
+                {
+                  "type": "sfx",
+                  "key": "dice"
+                }
+              ]
+            }
+          },
+          "removeAfterUse": false,
+          "tier": "chain",
+          "defaultGateMessage": {
+            "de": "Der Stein ist viel zu schwer für dich allein."
+          }
+        },
+        {
+          "id": "ix_steinkreis_schatten",
+          "name": {
+            "de": "Tanzende Schatten"
+          },
+          "look": {
+            "text": {
+              "de": "Die Schatten zwischen den Steinen scheinen ein Eigenleben zu führen."
+            }
+          },
+          "useCombinations": {
+            "item_glitzerstein": {
+              "narration": {
+                "de": "Das Licht des [[item_glitzerstein|Bergkristalls]] lässt die [[schattenwesen|Schatten]] zurückweichen."
+              },
+              "events": [
+                {
+                  "type": "sfx",
+                  "key": "success"
+                }
+              ]
+            }
+          },
+          "removeAfterUse": false,
+          "tier": "chain",
+          "defaultGateMessage": {
+            "de": "Die Schatten flüstern wirre Worte."
+          }
+        },
+        {
+          "id": "ix_steinkreis_rabe",
+          "name": {
+            "de": "Schwarzer Rabe"
+          },
+          "look": {
+            "text": {
+              "de": "Ein Rabe sitzt auf einem der Steine und beobachtet dich mit klugen Augen."
+            }
+          },
+          "useCombinations": {
+            "haselnuss_vorrat": {
+              "narration": {
+                "de": "Der Rabe schnappt sich eine Nuss aus deinem [[haselnuss_vorrat|Vorrat]] und krächzt dankbar, bevor er davonfliegt."
+              },
+              "events": [
+                {
+                  "type": "inventoryRemove",
+                  "itemId": "haselnuss_vorrat"
+                }
+              ]
+            }
+          },
+          "removeAfterUse": true,
+          "tier": "easter-egg",
+          "defaultGateMessage": {
+            "de": "Der Rabe neigt den Kopf, bleibt aber stumm."
+          }
+        }
+      ],
+      "biome": "mountain"
+    },
+    {
+      "id": "loc_dachsbau",
+      "name": {
+        "de": "Der verborgene Bau"
+      },
+      "description": {
+        "de": "Unter den Wurzeln einer mächtigen Tanne direkt hinter dem Steinkreis befindet sich ein gut versteckter Eingang. Hier wartet das Ende der Suche."
+      },
+      "npcIds": [
+        "grimmiger_dachs",
+        "hund_bello"
+      ],
+      "connectionIds": [
+        "steinkreis_gipfel"
+      ],
+      "interactables": [
+        {
+          "id": "ix_dachsbau_eingang",
+          "name": {
+            "de": "Enger Höhleneingang"
+          },
+          "look": {
+            "text": {
+              "de": "Der Eingang zum Bau ist von Wurzeln gesäumt. Drinnen ist es stockfinster."
+            }
+          },
+          "useCombinations": {
+            "bellos_ball": {
+              "narration": {
+                "de": "Du wirfst [[bellos_ball|Bellos Ball]] tief in den Bau. Ein freudiges Bellen ertönt, und [[hund_bello|Bello]] fasst endlich Vertrauen."
+              },
+              "events": [
+                {
+                  "type": "npcStatusChange",
+                  "npcId": "hund_bello",
+                  "status": "friendly"
+                },
+                {
+                  "type": "sfx",
+                  "key": "success"
+                }
+              ]
+            }
+          },
+          "removeAfterUse": true,
+          "tier": "chain",
+          "defaultGateMessage": {
+            "de": "Es ist zu dunkel und gefährlich, um einfach hineinzukriechen."
+          },
+          "dare": {
+            "kind": "dice",
+            "difficulty": "easy",
+            "onSuccess": {
+              "narration": {
+                "de": "Mit einem mutigen Satz springt Tom vor den [[ix_dachsbau_eingang|Engen Höhleneingang]]. Der [[grimmiger_dachs|grimmige Dachs]] ist so überrascht von Toms Entschlossenheit, dass er brummend das Feld räumt. [[hund_bello|Bello]] winselt vor Freude!"
+              },
+              "events": [
+                {
+                  "type": "npcStatusChange",
+                  "npcId": "hund_bello",
+                  "status": "friendly"
+                },
+                {
+                  "type": "moodChange",
+                  "mood": "peaceful"
+                },
+                {
+                  "type": "sfx",
+                  "key": "dice"
+                },
+                {
+                  "type": "sfx",
+                  "key": "success"
+                }
+              ]
+            },
+            "onPartial": {
+              "narration": {
+                "de": "Der Dachs weicht ein Stück zurück, aber er bewacht den Eingang immer noch argwöhnisch."
+              },
+              "events": []
+            },
+            "onFail": {
+              "narration": {
+                "de": "Der [[grimmiger_dachs|Dachs]] fletscht die Zähne und macht einen Ausfallschritt. Tom muss zurückweichen und nach einer anderen Lösung suchen."
+              },
+              "events": [
+                {
+                  "type": "sfx",
+                  "key": "failure"
+                }
+              ]
+            },
+            "recoveryOnFail": {
+              "activatesInteractableIds": [
+                "ix_dachsbau_felsspalte",
+                "ix_dachsbau_beeren"
+              ]
+            }
+          }
+        },
+        {
+          "id": "ix_dachsbau_felsspalte",
+          "name": {
+            "de": "Schmale Felsspalte"
+          },
+          "look": {
+            "text": {
+              "de": "Durch diese Spalte dringt ein wenig Licht ins Innere. Man kann [[hund_bello|Bellos]] Pfote sehen."
+            }
+          },
+          "useCombinations": {
+            "item_knorriger_wanderstab": {
+              "narration": {
+                "de": "Du schiebst den [[item_knorriger_wanderstab|Wanderstab]] durch die Spalte, damit [[hund_bello|Bello]] daran knabbern kann und sich beruhigt."
+              },
+              "events": [
+                {
+                  "type": "sfx",
+                  "key": "success"
+                }
+              ]
+            }
+          },
+          "removeAfterUse": false,
+          "tier": "chain",
+          "defaultGateMessage": {
+            "de": "Du hörst ein ängstliches Winseln von drinnen."
+          }
+        },
+        {
+          "id": "ix_dachsbau_beeren",
+          "name": {
+            "de": "Giftige Beeren"
+          },
+          "look": {
+            "text": {
+              "de": "Vor dem Bau wachsen dunkle Beeren. Der [[grimmiger_dachs|Dachs]] scheint sie zu meiden."
+            }
+          },
+          "useCombinations": {
+            "alte_gartenschere": {
+              "narration": {
+                "de": "Du schneidest die Beeren mit der [[alte_gartenschere|Gartenschere]] ab, um den Weg zum Bau sicherer zu machen."
+              },
+              "events": [
+                {
+                  "type": "sfx",
+                  "key": "success"
+                }
+              ]
+            }
+          },
+          "removeAfterUse": true,
+          "tier": "chain",
+          "defaultGateMessage": {
+            "de": "Fass die Beeren lieber nicht mit bloßen Händen an."
+          }
+        },
+        {
+          "id": "ix_dachsbau_geruch",
+          "name": {
+            "de": "Strenger Geruch"
+          },
+          "look": {
+            "text": {
+              "de": "Es riecht hier stark nach feuchter Erde und wildem Tier."
+            }
+          },
+          "tier": "flavor",
+          "defaultGateMessage": {
+            "de": "Der Geruch steigt dir unangenehm in die Nase."
+          }
+        }
+      ],
+      "biome": "forest",
+      "requiredBeatId": 5
+    }
+  ],
+  "items": [
+    {
+      "id": "bellos_ball",
+      "name": {
+        "de": "Bellos zerbissener Ball"
+      },
+      "description": {
+        "de": "Ein abgenutzter roter Gummiball, der Tom zeigt, dass Bello hier war. Er riecht noch ein bisschen nach Hundesabber und Abenteuer."
+      },
+      "purpose": "critical",
+      "requiredForBeat": 2,
+      "pickupable": true,
+      "initialLocation": "loc_geisterhafter_pfad"
+    },
+    {
+      "id": "alte_gartenschere",
+      "name": {
+        "de": "Rostige Gartenschere"
+      },
+      "description": {
+        "de": "Ein rostiges, aber nützliches Werkzeug, um Zweige beiseite zu schieben. Sie quietscht protestierend, aber die Klingen sind noch scharf genug für widerspenstige Dornen."
+      },
+      "purpose": "critical",
+      "requiredForBeat": 3,
+      "pickupable": true,
+      "initialLocation": "waldrand_huegel"
+    },
+    {
+      "id": "haselnuss_vorrat",
+      "name": {
+        "de": "Handvoll glänzender Haselnüsse"
+      },
+      "description": {
+        "de": "Ein paar glänzende Haselnüsse, perfekt als Bestechung für kleine Waldbewohner. Sie fühlen sich glatt und schwer in der Tasche an."
+      },
+      "purpose": "critical",
+      "requiredForBeat": 3,
+      "pickupable": true,
+      "initialLocation": "sichere_lichtung"
+    },
+    {
+      "id": "item_silberne_feder",
+      "name": {
+        "de": "Schimmernde Elsternfeder"
+      },
+      "description": {
+        "de": "Eine Feder, die im fahlen Waldlicht metallisch blau und grün glänzt. Elster Erika muss sie wohl verloren haben."
+      },
+      "purpose": "optional",
+      "pickupable": true,
+      "initialLocation": "loc_dornendickicht"
+    },
+    {
+      "id": "item_knorriger_wanderstab",
+      "name": {
+        "de": "Knorriger Wanderstab"
+      },
+      "description": {
+        "de": "Ein Wanderstab aus Eschenholz, älter als jeder Baum hier. Er gibt Tom ein Gefühl von Sicherheit, während er über rutschige Wurzeln steigt."
+      },
+      "purpose": "optional",
+      "pickupable": true,
+      "initialLocation": "waldrand_huegel"
+    },
+    {
+      "id": "item_mut_amulett",
+      "name": {
+        "de": "Das Amulett der Eiche"
+      },
+      "description": {
+        "de": "Ein kleines Stück Rinde, das wie ein Herz geformt ist. Ein Zeichen der Dankbarkeit für einen mutigen Retter."
+      },
+      "purpose": "reward",
+      "pickupable": true,
+      "initialLocation": "npc:alte_eiche"
+    },
+    {
+      "id": "item_glitzerstein",
+      "name": {
+        "de": "Funkelnder Bergkristall"
+      },
+      "description": {
+        "de": "Ein kleiner Stein, der das Licht einfängt und in alle Richtungen verteilt. Ein wahrer Schatz für jemanden, der gerne glänzende Dinge sammelt."
+      },
+      "purpose": "optional",
+      "pickupable": true,
+      "initialLocation": "steinkreis_gipfel"
+    }
+  ],
+  "startBeatId": 1,
+  "startLocationId": "waldrand_huegel",
+  "winCondition": {
+    "de": "Tom hat Bello am Steinkreis gefunden und seine Angst vor der Dunkelheit des Waldes überwunden."
+  },
+  "failCondition": {
+    "de": "Tom verliert den Mut und kehrt um, ohne Bello zu finden."
+  },
+  "themes": [
+    "Mut",
+    "Selbstvertrauen",
+    "Freundschaft"
+  ],
+  "playerSelf": {
+    "name": {
+      "de": "Tom"
+    },
+    "archetype": {
+      "de": "Ein scheuer Junge, der heimlich nach Mut sucht."
+    },
+    "look": {
+      "text": {
+        "de": "Du atmest tief durch und streichst deine zerzausten Haare glatt. Deine Hände zittern ein wenig, aber in deinen Augen funkelt eine neue Entschlossenheit."
+      }
+    },
+    "useCombinations": {
+      "knowledge:mamas_mut_spruch": {
+        "narration": {
+          "de": "Du sagst dir Mamas Spruch immer wieder auf. Es ist wie ein unsichtbarer Schutzschild gegen die Dunkelheit."
+        },
+        "events": [
+          {
+            "type": "moodChange",
+            "mood": "peaceful"
+          }
+        ]
+      },
+      "knowledge:dornen_schneiden_technik": {
+        "narration": {
+          "de": "Du erinnerst dich genau: Man muss die [[ix_dickicht_dornenwand|Dornen]] an der Wurzel packen. Jetzt weißt du, wie du die [[alte_gartenschere|Gartenschere]] einsetzen musst."
+        },
+        "events": [
+          {
+            "type": "sfx",
+            "key": "magic"
+          }
+        ]
+      },
+      "bellos_ball": {
+        "narration": {
+          "de": "Du drückst [[bellos_ball|den Ball]] fest an dich. Der vertraute Geruch nach [[hund_bello|Bello]] gibt dir den Mut, den nächsten Schritt zu wagen."
+        },
+        "events": [
+          {
+            "type": "moodChange",
+            "mood": "tense"
+          }
+        ]
+      }
+    },
+    "dares": [
+      {
+        "kind": "minigame",
+        "id": "dare_selbstvertrauen_stärken",
+        "triggerCondition": {
+          "currentBeatId": 2
+        },
+        "minigame": {
+          "kind": "simon-says",
+          "difficulty": "easy"
+        },
+        "onSuccess": {
+          "narration": {
+            "de": "Du schließt die Augen, konzentrierst dich auf [[bellos_ball|Bellos zerbissenen Ball]] und spürst, wie die Angst kleiner wird. Du bist bereit!"
+          },
+          "events": [
+            {
+              "type": "knowledgeGained",
+              "factId": "mamas_mut_spruch",
+              "summary": {
+                "de": "Tom hat gelernt, seine Angst zu kontrollieren."
+              }
+            },
+            {
+              "type": "sfx",
+              "key": "success"
+            }
+          ]
+        },
+        "onPartial": {
+          "narration": {
+            "de": "Du hältst [[bellos_ball|den Ball]] fest umklammert. Dein Herz klopft noch immer wild, aber du läufst nicht weg."
+          },
+          "events": []
+        },
+        "onFail": {
+          "narration": {
+            "de": "Ein Knacken im Unterholz lässt dich zusammenfahren. Du starrst auf [[bellos_ball|den Ball]], aber die Dunkelheit des Waldes wirkt gerade viel zu mächtig."
+          },
+          "events": [
+            {
+              "type": "sfx",
+              "key": "failure"
+            }
+          ]
+        }
+      }
+    ],
+    "talkSeeds": [
+      {
+        "id": "seed_mamas_mut_spruch",
+        "triggerCondition": {
+          "currentBeatId": 1
+        },
+        "response": {
+          "de": "Du flüsterst leise vor dich hin: 'Mut ist nicht die Abwesenheit von Angst, sondern das Handeln trotz ihr.' Mamas Stimme in deinem Kopf gibt dir Kraft."
+        },
+        "revealsKnowledge": {
+          "id": "mamas_mut_spruch",
+          "summary": {
+            "de": "Tom erinnert sich an Mamas Worte über wahren Mut."
+          }
+        }
+      },
+      {
+        "id": "seed_bello_versprechen",
+        "triggerCondition": {
+          "currentBeatId": 2,
+          "requiredKnowledge": [
+            "bello_spur_entdeckt"
+          ]
+        },
+        "response": {
+          "de": "Ich werde dich finden, [[hund_bello|Bello]]. Ich hab es versprochen und ich kehre nicht ohne dich um."
+        }
+      }
+    ]
+  },
+  "bookLore": {
+    "themes": [
+      "Mut",
+      "Selbstvertrauen",
+      "Freundschaft"
+    ],
+    "characters": [],
+    "sectionContexts": []
+  },
+  "intro": {
+    "opening": {
+      "de": "Die Sonne taucht das hohe Gras am Hügel in ein warmes, goldenes Licht, doch direkt vor dir beginnt das Reich der Schatten. Die mächtigen Eichen und Buchen strecken ihre Äste wie knöcherne Finger in den tiefblauen Abendhimmel, und die Luft riecht hier am Waldrand plötzlich ganz anders – nach feuchtem Moos, kühler Erde und altem, modrigem Holz. Ein leises Rauschen geht durch die Wipfel, als würde der Wald tief Luft holen und auf jemanden warten. Jeder Schritt, den du dich von der hellen Wiese entfernst, lässt die vertrauten Geräusche des Dorfes ein Stück weiter hinter dir verblassen."
+    },
+    "playerStanza": {
+      "de": "Tom, du stehst ganz still da und spürst, wie dein Herz gegen deine Rippen klopft wie ein gefangener Vogel. Du warst schon immer derjenige, der lieber im Hintergrund bleibt und Gefahren aus dem Weg geht, doch heute gibt es kein Ausweichen. Die Sorge um Bello, den verspielten Hund deines Bruders, wiegt schwerer als deine Furcht. Du klammerst dich an den Klang von Mamas Stimme in deinem Kopf, die dir immer wieder zuflüstert, dass du viel stärker bist, als du selbst glaubst."
+    },
+    "situation": {
+      "de": "Irgendwo dort drin, zwischen den dichten Farnen und den unheimlichen grauen Felsen, muss Bello verschwunden sein. Du starrst auf den schmalen Pfad, der sich wie eine dunkle Schlange zwischen den Stämmen hindurchwindet und im dichten Unterholz verliert. Die Zeit drängt, denn die Schatten werden mit jeder Minute länger und die Kühle des Waldes kriecht bereits unter deine Jacke. Bist du bereit, deine Angst am Lichtrand zurückzulassen und den ersten, entscheidenden Schritt in die Ungewissheit des Hügelwaldes zu tun?"
+    }
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "book": {
+    "bookType": "childrens_book",
+    "language": "de",
+    "sparkSeed": {
+      "mode": "cards",
+      "cards": {
+        "cardIds": [
+          "virtue-generosity",
+          "setting-frost-river",
+          "object-paper-boat"
+        ]
+      },
+      "classic": null,
+      "tonight": null,
+      "childAge": 7,
+      "seededAt": "2026-01-01T00:00:00.000Z",
+      "childName": "Malu",
+      "bookLanguage": "de",
+      "derivedPitch": "Malu lebt auf einem eingefrorenen Hausboot, auf dem ein angeberischer Kupferkessel spricht, sobald er kocht, und will mit ihm einen Teestand auf dem Eismarkt eröffnen, während ein Holzhändler das Dorf frieren lässt."
+    },
+    "creationMode": "spark",
+    "targetAgeGroup": "7-8",
+    "whiteboardStoryConfig": {
+      "concept": {
+        "plot": {
+          "premise": "Die vorlaute Malu wohnt mit ihrem Vater auf dem Hausboot Kringel, das im Frostfluss festfriert. Ihr Kupferkessel, der Pfeifer, redet und prahlt, solange er heiß ist. Als der Holzhändler Knauserich vor dem Eismarkt alles Brennholz hortet, entdeckt Malu sein verstecktes Lager, rettet ihn aus einem Eisloch und bringt ihn dazu, das Holz zu verschenken.",
+          "keyMoments": [
+            "Das Hausboot Kringel ist über Nacht im Frostfluss festgefroren",
+            "Der Kupferkessel Pfeifer erwacht pfeifend, sobald sein Wasser kocht",
+            "Malu beschließt, mit dem Pfeifer einen Teestand auf dem Eismarkt aufzumachen",
+            "Im Dorf Weidenfurt gibt es kein Brennholz mehr zu kaufen",
+            "Herr Knauserich verlangt fünf Taler für ein Bündel Holz",
+            "Malu entdeckt eine Schlittenspur, die zur Schilfinsel führt",
+            "Am Seil gehen Malu und Papa Ansgar über das Eis, der Pfeifer warnt vor dunklen Stellen",
+            "Auf der Schilfinsel liegt Knauserichs riesiges verstecktes Holzlager",
+            "Knauserichs Schlitten bricht im dunklen Eis ein",
+            "Malu robbt flach übers Eis und wirft Knauserich eine Seilschlaufe zu",
+            "Mit Knauserichs Erlaubnis macht Malu Feuer und kocht ihm Tee",
+            "Bolle bringt am Markttag geschenktes Holz zu jedem Haus",
+            "Am Teestand auf dem Eismarkt bekommt jeder einen Becher, auch Knauserich"
+          ]
+        },
+        "genre": {
+          "name": "Winterabenteuer mit Humor",
+          "description": "Eine warmherzige Abenteuergeschichte auf dem Eis, in der ein sprechender Haushaltsgegenstand für Witz sorgt und Teilen größer macht als Horten."
+        },
+        "title": "Malu und der Tee für den Eismarkt",
+        "setting": {
+          "name": "Das Hausboot Kringel auf dem Frostfluss",
+          "atmosphere": "Klirrende Kälte draußen, Ofenwärme drinnen – ein Dorf vor seinem Wintermarkt.",
+          "description": "Ein kleines Hausboot, das im zugefrorenen Fluss vor dem Dorf Weidenfurt feststeckt, dazu eine Schilfinsel flussabwärts und der Markt auf dem Eis.",
+          "visualAesthetic": "Raureif an Weidenzweigen, glänzendes Kupfer, dampfende Becher, bunte Buden auf weißem Eis."
+        },
+        "sections": [
+          {
+            "index": 1,
+            "title": "Der Kessel auf dem Hausboot",
+            "outline": "Malu entdeckt das festgefrorene Hausboot, weckt den Pfeifer mit kochendem Wasser und fasst den Plan für einen Teestand."
+          },
+          {
+            "index": 2,
+            "title": "Kein Holz im Dorf",
+            "outline": "Im Dorf ist das Brennholz knapp, Herr Knauserich verlangt Wucherpreise, und Malu bemerkt eine Schlittenspur zur Schilfinsel."
+          },
+          {
+            "index": 3,
+            "title": "Spuren zur Schilfinsel",
+            "outline": "Am Seil folgen Malu und ihr Vater der Spur, finden das versteckte Holzlager und sehen Knauserichs Schlitten aufs dunkle Eis zufahren."
+          },
+          {
+            "index": 4,
+            "title": "Der Schlitten im Eis",
+            "outline": "Malu rettet Knauserich mit dem Bootstau aus dem Eisloch und kocht ihm mit seinem eigenen Holz Tee."
+          },
+          {
+            "index": 5,
+            "title": "Tee für den ganzen Eismarkt",
+            "outline": "Knauserich verschenkt sein Holz, und an Malus Teestand bekommt das ganze Dorf einen Becher."
+          }
+        ],
+        "narrativeStyle": {
+          "tone": "Fröhlich, frech und spannend, mit viel Situationskomik.",
+          "tense": "Präteritum",
+          "perspective": "Personaler Erzähler aus der Sicht von Malu.",
+          "linguisticStyle": "Lebendig und bildhaft, nah am Erleben einer Siebenjährigen; viele Kälte-, Wärme- und Geräuschbilder.",
+          "temporalStructure": "Chronologisch über zwei Tage, vom Zufrieren bis zum Eismarkt.",
+          "narrativeTechnique": "Linear erzählt, mit Dialogwitz zwischen Malu und dem Kessel.",
+          "sentenceComplexity": "Kurze, schnelle Sätze in der Rettungsszene, gemütlichere Sätze am Ofen."
+        },
+        "writingGuidance": {
+          "avoidances": "Keine Bestrafung als Lösung, kein Moralisieren, keine Gefahr ohne Hinweis auf sicheres Verhalten auf dem Eis.",
+          "descriptionDensity": "Dicht an Wärme- und Kältebildern, knapp in der Action."
+        }
+      },
+      "generatedAt": "2026-01-01T00:00:04.000Z",
+      "sectionDensity": "compact",
+      "sourceSessionId": "agent-00000000-0000-4000-8000-000000000001",
+      "conversationRounds": 8
+    }
+  },
+  "_meta": {
+    "version": "3.0",
+    "saveTime": "2026-01-01T00:00:06.000Z",
+    "saveCount": 4,
+    "currentMode": "book"
+  },
+  "_agent": {
+    "concept": "Malu lebt auf einem eingefrorenen Hausboot, auf dem ein angeberischer Kupferkessel spricht, sobald er kocht, und will mit ihm einen Teestand auf dem Eismarkt eröffnen, während ein Holzhändler das Dorf frieren lässt.",
+    "generated": true
+  }
+}

@@ -1,0 +1,490 @@
+{
+  "whiteboard": {
+    "loading": "Preparing whiteboard...",
+    "conversation": {
+      "inputTitle": "Your Turn",
+      "inputDescription": "Share your thoughts, ideas, or questions. Use the quick options below or type your own message.",
+      "placeholder": "Type your message...",
+      "empty": "Start the conversation by typing a message or selecting an option above.",
+      "historyTitle": "Conversation"
+    },
+    "smartOptions": {
+      "label": "Quick responses",
+      "topicSwitchHint": "Amber option explores a new direction"
+    },
+    "thinking": "Thinking...",
+    "extractButton": "Extract Ideas",
+    "extracting": "Extracting...",
+    "tabs": {
+      "context": "Chat",
+      "story": "Story",
+      "export": "Export"
+    },
+    "viewToggle": {
+      "reader": "Read story",
+      "chat": "Chat"
+    },
+    "readiness": {
+      "title": "Create Book",
+      "subtitle": "Generate prompts for the Book Creator",
+      "excellent": "Excellent! Ready to generate prompts",
+      "low": "Keep brainstorming... explore more ideas",
+      "medium": "You can extract now, or continue exploring",
+      "good": "Good material! Consider extracting soon"
+    },
+    "delete": {
+      "title": "Delete Conversation?",
+      "message": "This will permanently delete your conversation history. Extracted prompts and your entry strategy will be preserved. This action cannot be undone.",
+      "confirm": "Delete",
+      "button": "Delete Conversation"
+    },
+    "startOver": {
+      "button": "Start Over",
+      "confirm": "Confirm",
+      "message": "This will reset the whiteboard. All progress will be lost.",
+      "title": "Start Over?"
+    },
+    "privacy": {
+      "deleteHint": "Remove conversation history while keeping extracted prompts",
+      "helper": "Manage your conversation data"
+    },
+    "confidence": "Confidence",
+    "floatingMenu": {
+      "phase1": "Phase 1: Ideation"
+    },
+    "leftPanel": {
+      "title": "Ideation"
+    },
+    "you": "You",
+    "ai": "AI",
+    "editMessage": "Edit message",
+    "nextMessage": {
+      "button": "Next message"
+    },
+    "strategies": {
+      "dialog": "Dialog Entry",
+      "decomposition": "Decomposition",
+      "wild_ideas": "Wild Ideas",
+      "wildideas": "Wild Ideas"
+    },
+    "story": {
+      "sectionTitle": "Create Story",
+      "subtitle": "Create a complete Whiteboard Story",
+      "generateButton": "Create Whiteboard Story",
+      "selectLength": "Choose Story Length",
+      "length": {
+        "veryShort": "Very Short",
+        "short": "Short",
+        "medium": "Medium",
+        "long": "Long",
+        "epic": "Epic"
+      },
+      "density": {
+        "nano": "Nano",
+        "nano.description": "Tiny sections (~150 words)",
+        "micro": "Micro",
+        "micro.description": "Ultra-short sections (~200 words)",
+        "minimal": "Minimal",
+        "minimal.description": "Very short sections (~250 words)",
+        "compact": "Compact",
+        "compact.description": "Short, punchy sections (~350 words)",
+        "standard": "Standard",
+        "standard.description": "Balanced sections (~500 words)",
+        "detailed": "Detailed",
+        "detailed.description": "Rich, detailed sections (~700 words)",
+        "rich": "Rich",
+        "rich.description": "Very detailed, immersive sections (~800 words)"
+      },
+      "sectionDensity": "Text Density",
+      "sectionDensity.tooltip": "Controls how many words are written per section.",
+      "estimate": {
+        "wordsPerSection": "Words/Section",
+        "totalWords": "Total",
+        "readingTime": "Reading Time",
+        "readingTimeSuffix": "reading time"
+      },
+      "generateConcept": "Create Concept",
+      "conceptPreview": "Concept Preview",
+      "regenerate": "Regenerate",
+      "generateStory": "Generate Story",
+      "generating": "Generating story...",
+      "generatingSection": "Writing section {{current}} of {{total}}...",
+      "subtitleAfterDialog": "Your brainstorming is ready. Create a story now or start a new dialog.",
+      "createStory": "Create story",
+      "restartFull": "Restart",
+      "generateNew": "Create New Story",
+      "regenerateWarning": {
+        "title": "Replace Story?",
+        "description": "Creating a new story will permanently replace the current story.",
+        "confirm": "Create New Story"
+      },
+      "error": {
+        "title": "Generation Error"
+      },
+      "sections": "Sections",
+      "words": "Words",
+      "protagonist": "Protagonist",
+      "noSections": "No sections available.",
+      "completeDescription": "Your story is complete! Export it as PDF or add illustrations.",
+      "goToExport": "Export & Publish",
+      "regenerateStory": "Regenerate Story",
+      "viewConcept": "View Story Concept",
+      "viewAndEditConcept": "View & Edit Story Concept",
+      "concept": {
+        "premise": "Premise",
+        "bookTitle": "Book Title",
+        "mainCharacter": "Main Character",
+        "supportingCharacters": "Supporting Characters",
+        "setting": "Setting",
+        "tone": "Tone & Mood",
+        "sections": "Chapter Overview",
+        "genre": "Genre",
+        "plotKeyMoments": "Required Plot Elements",
+        "narrativeStyle": "Narrative Style",
+        "narrativeStyleTone": "Tone",
+        "narrativeStylePerspective": "Perspective",
+        "narrativeStyleTechnique": "Narrative Technique",
+        "narrativeStyleTemporal": "Temporal Structure",
+        "narrativeStyleTense": "Tense",
+        "narrativeStyleLinguistic": "Linguistic Style",
+        "narrativeStyleComplexity": "Sentence Structure",
+        "writingGuidance": "Writing Guidance",
+        "writingGuidanceDensity": "Description Density",
+        "writingGuidanceAvoidances": "Avoidances",
+        "speakingStyle": "Speaking Style"
+      },
+      "rename": {
+        "title": "Rename {{label}}",
+        "warning": "The name will be replaced consistently across the concept and all chapters of the main language. Translations and audio narration will remain unchanged.",
+        "oldNameLabel": "Current Name",
+        "newNameLabel": "New Name",
+        "submit": "Rename",
+        "editTitle": "Rename title",
+        "editMainCharacter": "Rename main character",
+        "editSupportingCharacter": "Rename supporting character",
+        "editSetting": "Rename setting"
+      },
+      "testDialog": "Test Dialog",
+      "fullPipeline": "Full Story",
+      "startAIConversation": "Create Story Automatically",
+      "subtitleInitial": "Write your idea in the chat — or let the AI brainstorm and write a story for you.",
+      "subtitleConversationTooLow": "Not enough material yet – tell me more about your idea so the AI can bring it to life.",
+      "subtitleConversationLow": "Not much material yet – you can start now, but the more you share, the more your idea will shape the story.",
+      "subtitleConversationMedium": "Good foundation! A bit more brainstorming and the AI will follow your idea very closely — or just go for it.",
+      "subtitleConversationHigh": "Your idea is solidly developed — the AI will follow it closely now. Good time to start."
+    },
+    "progress": {
+      "title": "Progress",
+      "conversation": "AI Conversation",
+      "concept": "Concept",
+      "sections": "Sections"
+    },
+    "pipeline": {
+      "phaseNames": {
+        "init": "Initialization",
+        "story": "Story Concept",
+        "section-writing": "Writing Sections",
+        "done": "Completed"
+      },
+      "failed": {
+        "title": "Story generation failed",
+        "atPhase": "At phase: {{phase}}",
+        "retrySections": "Rewrite sections",
+        "restart": "Start over",
+        "noInputConfig": "Previous pipeline configuration missing — please start over completely.",
+        "retryStarted": "Section generation restarted"
+      }
+    },
+    "locked": {
+      "storyComplete": "You have already created a Whiteboard Story. Use the Export Studio."
+    },
+    "export": {
+      "noBook": "No book available for export. Generate a story first."
+    },
+    "decomposition_entry": {
+      "title": "What stories",
+      "accent": "inspire you?",
+      "extracting": "Extracting…",
+      "subtitle": "Enter titles of books, movies, or shows you love. We'll extract their creative DNA.",
+      "book_type_context": "Book type: {{type}}",
+      "placeholder": "Enter a title (e.g., \"The Hobbit\")",
+      "add_button": "Add",
+      "extract_button": "Extract DNA",
+      "tags_title": "Select themes that resonate with you",
+      "tags_title_pre": "Choose the",
+      "tags_title_accent": "matching aspects.",
+      "select_hint": "Tap aspects.",
+      "selected_hint_one": "{{count}} selected",
+      "selected_hint_other": "{{count}} selected",
+      "generate_button": "Generate Seed Idea",
+      "error": {
+        "extract_dna_failed": "Failed to extract DNA tags. Please try again."
+      },
+      "dnaExtracted": "DNA extracted successfully",
+      "seedGenerated": "Seed idea generated"
+    },
+    "dialog_entry": {
+      "title": "How clear is your idea?",
+      "subtitle": "Help us adapt the conversation to your creative starting point",
+      "book_type_context": "Book type: {{type}}",
+      "no_idea": {
+        "label": "No Idea",
+        "description": "I'm starting from zero - inspire me!",
+        "welcome": "Hi! Let's discover ideas together. What genre or theme excites you?"
+      },
+      "vague_idea": {
+        "label": "Vague Idea",
+        "description": "I have a rough concept - help me shape it",
+        "welcome": "Tell me about your idea, even if it's still rough. What's the spark?"
+      },
+      "clear_idea": {
+        "label": "Clear Idea",
+        "description": "I have a clear vision - help me develop it",
+        "welcome": "Great! Describe your vision. What's the core of your story?"
+      }
+    },
+    "wild_ideas_entry": {
+      "title": "Fresh",
+      "accent": "Ideas.",
+      "loading": "Loading Wild Ideas...",
+      "subtitle": "Ten completely different story ideas — pick the one you want to run with.",
+      "book_type_context": "Book type: {{type}}",
+      "no_book_type": "No book type selected. Please go back and select a book type.",
+      "constraint_label": "Optional frame — theme, setting, mood",
+      "constraint_placeholder": "e.g. \"Theme: Time travel\" or \"Setting: Medieval\"",
+      "generate_button": "Find Ideas",
+      "generating": "Searching …",
+      "loglines_title": "Pick your favorite idea",
+      "continue_button": "Continue with This Idea",
+      "error": "Failed to generate wild ideas. Please try again.",
+      "save_error": "Failed to save selected logline. Please try again.",
+      "ideasGenerated": "Ideas generated successfully"
+    },
+    "chat": {
+      "created": "Response generated"
+    },
+    "agent": {
+      "started": "AI Auto-Pilot started",
+      "startedDialog": "AI Dialog started",
+      "startedStory": "Story creation started",
+      "completed": "AI Auto-Pilot completed"
+    },
+    "nudge": {
+      "message": "Your story ideas are taking shape",
+      "action": "Open Story Panel"
+    },
+    "extractionError": {
+      "title": "Extraction Failed",
+      "retry": "Retry Extraction"
+    },
+    "modeCard": {
+      "title": "Whiteboard Ideation",
+      "description": "Brainstorm with AI to develop your idea. Perfect for vague ideas."
+    },
+    "initialOptions": {
+      "vague": "I have a vague idea...",
+      "surprise": "Surprise me!",
+      "no_idea": [
+        "I don't have an idea yet - inspire me!",
+        "Tell me about different genres",
+        "Surprise me with a book idea"
+      ],
+      "vague_idea": [
+        "I want to develop my idea further",
+        "Help me make my vision more concrete",
+        "Let's talk about the core elements"
+      ],
+      "clear_idea": [
+        "I want to deepen the details of my story",
+        "Let's develop the characters",
+        "Help me with the plot structure"
+      ]
+    },
+    "phases": {
+      "welcome": "Welcome",
+      "welcome_message": "Welcome! I am your creative partner. Let's brainstorm your next book idea together. Do you have a starting point?",
+      "genre_discovery": "Genre Discovery",
+      "story_essence": "Story Essence",
+      "tone_style": "Tone & Style",
+      "audience": "Target Audience",
+      "characters": "Characters",
+      "setting": "Setting",
+      "plot_structure": "Plot Structure",
+      "ready_to_generate": "Ready to Generate"
+    },
+    "phase0": {
+      "title": "Three paths to",
+      "accent": "brainstorming.",
+      "subtitle": "Sharpen in dialogue, learn from a model, or let yourself be surprised.",
+      "dialog": {
+        "title": "Dialogue",
+        "badge": "RECOMMENDED",
+        "desc": "Sharpen the idea question by question while brainstorming.",
+        "feature1": "Conversation",
+        "feature2": "iterative"
+      },
+      "decomposition": {
+        "title": "Inspired by a Model",
+        "desc": "Extract the DNA of existing stories — setting, characters, voice.",
+        "feature1": "Analysis",
+        "feature2": "8 aspects",
+        "feature3": "from a template"
+      },
+      "wildideas": {
+        "title": "Wild Ideas",
+        "badge": "NEW",
+        "desc": "Six wild ideas at once — pick your favorite.",
+        "feature1": "Six ideas",
+        "feature2": "bold",
+        "feature3": "surprising"
+      },
+      "ageGroup": {
+        "label": "Who is this story for?",
+        "hint": "Please select a target age group first",
+        "disabledTooltip": "Use the \"Young Adult\" book type for this age group"
+      }
+    },
+    "sidepanel": {
+      "bookType": "Book Type",
+      "userType": "User Type",
+      "privacy": "Privacy"
+    },
+    "bookType": {
+      "notSelected": "No book type selected",
+      "notSelectedHint": "Select a book type in Book Creator"
+    },
+    "userType": {
+      "no_idea": "No Idea",
+      "no_idea_desc": "Idea Generator mode: No concrete idea, open to inspiration",
+      "vague_idea": "Vague Idea",
+      "vague_idea_desc": "Have a rough concept - helping you shape it",
+      "clear_idea": "Clear Idea",
+      "clear_idea_desc": "Clear vision - helping you develop the details"
+    },
+    "context": {
+      "bookType": "Book Type"
+    },
+    "quickActions": {
+      "startOver": "Start Over"
+    },
+    "blurb": {
+      "title": "Blurb",
+      "description": "Generate a compelling back-cover blurb based on your story ideas.",
+      "generate": "Generate Blurb",
+      "regenerate": "Regenerate",
+      "retry": "Retry",
+      "suggestedTitle": "Working Title",
+      "showMore": "More",
+      "showLess": "Less",
+      "synthesizing": "Synthesizing Blurb..."
+    },
+    "drift": {
+      "title": "Creative Style Evolution Detected",
+      "description": "Your responses suggest you might benefit from a different conversation style.",
+      "current": "Current:",
+      "suggested": "Suggested:",
+      "confidence": "Confidence",
+      "switchTo": "Switch to {{type}}",
+      "stayWith": "Stay with {{type}}",
+      "dismiss": "Dismiss",
+      "switchSystemMessage": "[System: Switched to \"{{type}}\" mode. The conversation will continue in the new style.]"
+    },
+    "extraction": {
+      "navigating": "Loading...",
+      "navigationError": "Failed to navigate to BookCreator. Please try again.",
+      "navigationSuccess": "Prompts loaded into BookCreator!",
+      "backToConfig": "Back to Configuration",
+      "complete": "Extraction Complete",
+      "completeBadge": "Complete",
+      "completeSubtitle": "Your ideas have been extracted",
+      "configSubtitle": "Configure extraction settings",
+      "configTitle": "Extraction Configuration",
+      "error": "Extraction failed",
+      "extractingBadge": "Extracting",
+      "header": "Extract Ideas",
+      "infoMessage": "This will analyze your conversation and extract key ideas",
+      "maxRetries": "Maximum retries reached",
+      "modelHint": "Select the AI model for extraction",
+      "modelLabel": "AI Model",
+      "noSession": "No session found",
+      "progressMessage": "Extracting ideas from conversation...",
+      "prompts": "Generated Prompts",
+      "startBookCreator": "Continue to Book Creator",
+      "startButton": "Start Extraction",
+      "success": "Extraction successful",
+      "title": "Idea Extraction"
+    },
+    "refinement": {
+      "refineInChat": "Refine in Chat",
+      "refining": "Returning...",
+      "returnedToConversation": "Returned to conversation. You can refine your ideas and extract again.",
+      "transitionError": "Failed to return to conversation. Please try again."
+    },
+    "entry": {
+      "loading": "Loading...",
+      "loadingBook": "Loading book..."
+    },
+    "storyFlow": {
+      "conceptGenerated": "Story concept generated",
+      "conceptError": "Failed to generate concept: {{message}}",
+      "storyGenerated": "Story generated with {{count}} sections",
+      "sectionError": "Failed to generate story: {{message}}"
+    }
+  },
+  "contentDialog": {
+    "aiRewrite": "AI Rewrite",
+    "analyzing": "Analyzing...",
+    "editContent": "Edit Content",
+    "maximize": "Maximize",
+    "minimize": "Minimize",
+    "openEditor": "Open Editor",
+    "playTTS": "Play Text-to-Speech",
+    "readMode": "Read Mode",
+    "statsPanel": {
+      "allOptimal": "All sentences have optimal length",
+      "avgLength": "Average Length",
+      "fillerWords": "Filler Words",
+      "noFillerWords": "No filler words found",
+      "noRepetitions": "No repetitions found",
+      "noWeakVerbs": "No weak verbs found",
+      "sentenceLength": "Sentence Length",
+      "subtitle": "Text quality analysis",
+      "title": "Text Statistics",
+      "tooLong": "Too Long",
+      "tooShort": "Too Short",
+      "totalSentences": "Total Sentences",
+      "weakVerbs": "Weak Verbs",
+      "wordRepetitions": "Word Repetitions",
+      "words": "Words",
+      "dialogues": "Dialogues",
+      "dialogueShare": "dialogue",
+      "dialoguePassages": "passages",
+      "highlightDialogues": "Highlight Dialogues",
+      "hideDialogues": "Hide Highlighting",
+      "noDialogues": "No dialogues found"
+    },
+    "words": "words",
+    "stopTTS": "Stop Text-to-Speech",
+    "synonyms": {
+      "error": "Failed to load synonyms",
+      "generated": "Synonyms generated",
+      "hint": "Select a word to see synonyms",
+      "loaded": "Synonyms loaded",
+      "loading": "Loading synonyms...",
+      "noSuggestions": "No suggestions available",
+      "replaced": "Word replaced",
+      "suggest": "Suggest synonyms",
+      "title": "Synonyms"
+    },
+    "viewContent": "View Content",
+    "writeMode": "Write Mode",
+    "writePlaceholder": "Start writing...",
+    "analyse": "Analyse",
+    "textAnalysis": "Text Analysis"
+  },
+  "conversation": {
+    "comingSoon": "Coming Soon",
+    "empty": "No conversation yet",
+    "placeholder": "Type your message..."
+  }
+}

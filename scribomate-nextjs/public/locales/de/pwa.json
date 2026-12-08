@@ -1,0 +1,101 @@
+{
+  "pwa": {
+    "install": {
+      "banner": {
+        "title": "Scribomate installieren für offline Geschichten (lesen und hören)",
+        "action": "Installieren",
+        "dismiss": "Dismiss"
+      },
+      "settingsButton": {
+        "title": "App installieren",
+        "description": "Scribomate als App am Homescreen — offline Lesen + Hören.",
+        "alreadyInstalled": "Bereits installiert",
+        "notReady": "Der Browser zeigt das Install-Angebot erst nach etwas Nutzung. Du kannst die App auch über das Browser-Menü installieren.",
+        "notSupported": "Auf diesem Browser nicht möglich (z.B. iOS Chrome — bitte Safari nutzen)"
+      },
+      "ios": {
+        "title": "Scribomate auf iOS installieren",
+        "intro": "Apple erlaubt das automatische Installieren leider nicht. Aber du kannst die App in 3 Schritten zum Home-Bildschirm hinzufügen:",
+        "step1": "Tippe unten in Safari auf das Teilen-Symbol (Quadrat mit Pfeil nach oben).",
+        "step2": "Wische in der Liste nach unten und wähle „Zum Home-Bildschirm hinzufügen“.",
+        "step3": "Tippe oben rechts auf „Hinzufügen“.",
+        "close": "Verstanden",
+        "browserHint": "Hinweis: Auf iOS funktioniert das nur in Safari, nicht in Chrome oder Firefox."
+      }
+    },
+    "offline": {
+      "banner": {
+        "title": "Du bist offline",
+        "description": "Manche Funktionen sind aktuell nicht verfügbar."
+      },
+      "toast": {
+        "mutationBlocked": "Diese Aktion benötigt eine Internetverbindung.",
+        "navigationBlocked": "Diese Seite braucht eine Internetverbindung."
+      },
+      "reconnected": {
+        "title": "Verbindung wiederhergestellt"
+      },
+      "aiButtonTooltip": "Internetverbindung erforderlich",
+      "disabled": {
+        "navigation": "Offline nicht verfügbar — Internetverbindung erforderlich",
+        "mutation": "Aktion nicht verfügbar — Internetverbindung erforderlich",
+        "bookNotDownloaded": "Buch zuerst herunterladen, um es offline zu nutzen",
+        "bookNotCached": "Buch einmal online öffnen, dann ist es offline lesbar",
+        "cardNotCached": "Karte einmal online öffnen, dann ist sie offline verfügbar",
+        "pricingUnavailable": "Preise sind offline nicht verfügbar"
+      },
+      "read": {
+        "available": "Offline lesbar",
+        "notAvailable": "Online öffnen, dann offline lesbar",
+        "cacheHint": "Bücher die du online geöffnet hast — werden im Hintergrund frisch gehalten.",
+        "updatedBanner": {
+          "title": "Buch wurde aktualisiert",
+          "action": "Neu laden"
+        }
+      },
+      "fallback": {
+        "title": "Offline nicht verfügbar",
+        "body": "Diese Seite braucht eine Internetverbindung. Sobald du wieder online bist, kannst du sie öffnen.",
+        "back": "Zurück"
+      }
+    },
+    "update": {
+      "banner": {
+        "title": "Neue Version verfügbar",
+        "action": "Aktualisieren"
+      },
+      "modal": {
+        "title": "Update erforderlich",
+        "description": "Eine neue Version von Scribomate ist verfügbar. Bitte lade die App neu, um fortzufahren.",
+        "cta": "Jetzt neu laden"
+      }
+    },
+    "download": {
+      "idle": "Offline verfügbar machen",
+      "downloading": "Lade {{current}}/{{total}}…",
+      "done": "Offline verfügbar",
+      "failed": "Download fehlgeschlagen — erneut versuchen?",
+      "removeConfirm": {
+        "title": "Download entfernen?",
+        "description": "Du gibst ~{{size}} frei.",
+        "confirm": "Entfernen",
+        "cancel": "Abbrechen"
+      },
+      "notSupported": "Offline-Download auf iOS nicht verfügbar.",
+      "notAvailableOffline": {
+        "title": "Nicht offline verfügbar",
+        "description": "Dieses Buch wurde nicht zum Offline-Hören heruntergeladen."
+      }
+    },
+    "settings": {
+      "title": "Offline-Bücher",
+      "subtitle": "Bücher die du heruntergeladen hast für Offline-Wiedergabe.",
+      "empty": "Du hast noch keine Bücher offline verfügbar gemacht.",
+      "totalSize": "Gesamt: {{size}} von ~{{quota}} verfügbar",
+      "quotaWarning": "Dein Offline-Speicher ist fast voll. Lösche alte Bücher um Platz zu schaffen.",
+      "bookSize": "{{size}}",
+      "remove": "Löschen",
+      "addedAt": "Heruntergeladen am {{date}}"
+    }
+  }
+}

@@ -1,0 +1,537 @@
+/**
+ * Design Tokens CSS Variables
+ *
+ * This file defines all design tokens as CSS custom properties.
+ * These are used throughout the application for consistent theming.
+ *
+ * Structure:
+ * - Color tokens (primitives and semantic)
+ * - Typography tokens
+ * - Spacing tokens
+ * - Border radius tokens
+ * - Shadow tokens
+ * - Animation tokens
+ */
+
+/* ============================================================================
+   LIGHT MODE - Root Variables
+   ============================================================================ */
+
+:root {
+  /* Primitive Colors - Violet (Brand Purple) */
+  --color-violet-50: #f3e8ff;
+  --color-violet-100: #ede9fe;
+  --color-violet-200: #ddd6fe;
+  --color-violet-300: #c4b5fd;
+  --color-violet-400: #a78bfa;
+  --color-violet-500: #a855f7;
+  --color-violet-600: #9333ea;
+  --color-violet-700: #8b5cf6;
+  --color-violet-800: #7c3aed;
+  --color-violet-900: #6d28d9;
+
+  /* Primitive Colors - Mint (Windsurf-inspired CTA) */
+  --color-mint-50: #edfcf9;
+  --color-mint-100: #d1f7f0;
+  --color-mint-200: #a7efe3;
+  --color-mint-300: #6fe3d2;
+  --color-mint-400: #3eddc8;
+  --color-mint-500: #2cc4b0;
+  --color-mint-600: #1f9e8f;
+  --color-mint-700: #1d7f74;
+  --color-mint-800: #1c655e;
+  --color-mint-900: #1a534e;
+
+  /* Primitive Colors - Orange (Pumpkin Spice Accent) */
+  --color-orange-50: #fff7ed;
+  --color-orange-100: #ffedd5;
+  --color-orange-200: #fed7aa;
+  --color-orange-300: #fdba74;
+  --color-orange-400: #ff8c42;
+  --color-orange-500: #f97316;
+  --color-orange-600: #ea580c;
+  --color-orange-700: #c2410c;
+  --color-orange-800: #9a3412;
+  --color-orange-900: #7c2d12;
+
+  /* Primitive Colors - Cyan */
+  --color-cyan-50: #ecf9fe;
+  --color-cyan-100: #cef3fe;
+  --color-cyan-200: #a3e8fc;
+  --color-cyan-300: #68ddf9;
+  --color-cyan-400: #06b6d4;
+  --color-cyan-500: #0891b2;
+  --color-cyan-600: #0e7490;
+  --color-cyan-700: #155e75;
+  --color-cyan-800: #164e63;
+  --color-cyan-900: #083344;
+
+  /* Primitive Colors - Pink */
+  --color-pink-50: #fdf2f8;
+  --color-pink-100: #fce7f3;
+  --color-pink-200: #fbcfe8;
+  --color-pink-300: #f8b4d8;
+  --color-pink-400: #f472b6;
+  --color-pink-500: #ec4899;
+  --color-pink-600: #db2777;
+  --color-pink-700: #be185d;
+  --color-pink-800: #9d174d;
+  --color-pink-900: #831843;
+
+  /* Primitive Colors - Emerald */
+  --color-emerald-50: #f0fdf4;
+  --color-emerald-100: #dcfce7;
+  --color-emerald-200: #bbf7d0;
+  --color-emerald-300: #86efac;
+  --color-emerald-400: #4ade80;
+  --color-emerald-500: #22c55e;
+  --color-emerald-600: #16a34a;
+  --color-emerald-700: #15803d;
+  --color-emerald-800: #166534;
+  --color-emerald-900: #145231;
+
+  /* Primitive Colors - Red */
+  --color-red-50: #fef2f2;
+  --color-red-100: #fee2e2;
+  --color-red-200: #fecaca;
+  --color-red-300: #fca5a5;
+  --color-red-400: #f87171;
+  --color-red-500: #ef4444;
+  --color-red-600: #dc2626;
+  --color-red-700: #b91c1c;
+  --color-red-800: #991b1b;
+  --color-red-900: #7f1d1d;
+
+  /* Primitive Colors - Amber */
+  --color-amber-50: #fffbeb;
+  --color-amber-100: #fef3c7;
+  --color-amber-200: #fde68a;
+  --color-amber-300: #fcd34d;
+  --color-amber-400: #fbbf24;
+  --color-amber-500: #f59e0b;
+  --color-amber-600: #d97706;
+  --color-amber-700: #b45309;
+  --color-amber-800: #92400e;
+  --color-amber-900: #78350f;
+
+  /* Primitive Colors - Warm Gray (for Light Mode) */
+  --color-warm-50: #faf9f7;
+  --color-warm-100: #f5f3ef;
+  --color-warm-200: #e8e4dc;
+  --color-warm-300: #d4cfc4;
+  --color-warm-400: #a8a193;
+  --color-warm-500: #7c756a;
+  --color-warm-600: #5c564d;
+  --color-warm-700: #45403a;
+  --color-warm-800: #2e2a26;
+  --color-warm-900: #1a1815;
+
+  /* Primitive Colors - Gray (neutral fallback) */
+  --color-gray-50: #f9fafb;
+  --color-gray-100: #f3f4f6;
+  --color-gray-200: #e5e7eb;
+  --color-gray-300: #d1d5db;
+  --color-gray-400: #9ca3af;
+  --color-gray-500: #6b7280;
+  --color-gray-600: #4b5563;
+  --color-gray-700: #374151;
+  --color-gray-800: #1f2937;
+  --color-gray-900: #111827;
+
+  /* Primitive Colors - Slate (Dark) */
+  --color-slate-50: #f8fafc;
+  --color-slate-100: #f1f5f9;
+  --color-slate-200: #e2e8f0;
+  --color-slate-300: #cbd5e1;
+  --color-slate-400: #94a3b8;
+  --color-slate-500: #64748b;
+  --color-slate-600: #475569;
+  --color-slate-700: #334155;
+  --color-slate-800: #1e293b;
+  --color-slate-900: #0f172a;
+  --color-slate-950: #020617;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+     SEMANTIC COLORS - LIGHT MODE (Warm Author's Workspace)
+     ═══════════════════════════════════════════════════════════════════════════ */
+
+  /* Backgrounds - Warm Beige Base */
+  --color-background: #f0ebe0;      /* Warm beige - main page background */
+  --color-surface: #fdfbf7;          /* Warm cream - cards, inputs (NOT pure white!) */
+  --color-panel: #f5f2eb;            /* Warm ivory - sidepanels, elevated areas */
+  --color-card: #faf8f4;             /* Warm white - elevated cards with visible contrast */
+  --color-highlight: #e8e3d8;        /* Warm highlight for hover states */
+  --color-highlight-hover: #ddd6c7;  /* Darker warm highlight */
+  --color-header: #ebe7dd;           /* Slightly darker than background - header/footer */
+  --color-glass: rgba(255, 255, 255, 0.5);  /* Glass effect for AI containers */
+
+  /* Text - Carbon-based warm tones */
+  --color-text-primary: #262626;     /* Carbon Black - main text */
+  --color-text-secondary: #4a4542;   /* Warm dark gray - secondary */
+  --color-text-muted: #92828d;       /* Rosy Granite - muted/placeholder */
+  --color-text-inverse: #ffffff;     /* White - on dark backgrounds */
+  --color-text-on-primary: #ffffff;  /* White - on primary buttons */
+  --color-text-on-cta: #1a534e;      /* Dark mint - on CTA buttons */
+
+  /* Brand Colors - The Trio */
+  --color-primary: #8b5cf6;          /* Violet - Brand/Navigation */
+  --color-primary-hover: #7c3aed;    /* Violet darker - hover state */
+  --color-cta: #3eddc8;              /* Mint - Call-to-Action buttons */
+  --color-cta-hover: #2cc4b0;        /* Mint darker - hover state */
+  --color-secondary: #06b6d4;        /* Cyan - Info/Links */
+  --color-secondary-hover: #0891b2;  /* Cyan darker - hover state */
+  --color-accent: #ff8c42;           /* Orange - Highlights/Attention */
+  --color-accent-hover: #f97316;     /* Orange darker - hover state */
+
+  /* Status Colors */
+  --color-success: #16a34a;
+  --color-danger: #dc2626;
+  --color-warning: #f59e0b;
+  --color-info: #0891b2;
+
+  /* Borders - Warm tones with more contrast */
+  --color-border: #c9c2b5;           /* More visible warm border */
+  --color-border-subtle: #d9d3c8;    /* Subtle warm border */
+  --color-border-inset: #d4cfc4;     /* For inset card borders */
+
+  /* Atelier tokens — ink accents for the dashboard & book management */
+  --color-violet-ink: var(--color-violet-900);   /* #4c1d95 - border, links, ACTIVE marker */
+  --color-mint-dark: var(--color-mint-900);      /* #1a534e - stamp surface */
+  --color-burgundy: #b54e2b;                     /* wax burgundy - discard action */
+
+  /* Glow Effects - Light Mode (subtle, warm-tinted) */
+  --glow-primary: rgba(139, 92, 246, 0.15);
+  --glow-cta: rgba(62, 221, 200, 0.2);
+  --glow-secondary: rgba(6, 182, 212, 0.15);
+  --glow-accent: rgba(255, 140, 66, 0.2);
+
+  /* Typography */
+  --font-family-sans: var(--font-inter), system-ui, -apple-system, sans-serif;
+  --font-family-serif: var(--font-lora), serif;
+
+  --font-size-xs: 12px;
+  --font-size-sm: 14px;
+  --font-size-base: 16px;
+  --font-size-lg: 18px;
+  --font-size-xl: 20px;
+  --font-size-2xl: 24px;
+  --font-size-3xl: 30px;
+  --font-size-4xl: 36px;
+
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* Line Heights */
+  --line-height-xs: 16px;
+  --line-height-sm: 20px;
+  --line-height-base: 24px;
+  --line-height-lg: 28px;
+  --line-height-xl: 28px;
+  --line-height-2xl: 32px;
+  --line-height-3xl: 36px;
+  --line-height-4xl: 40px;
+
+  /* Spacing */
+  --spacing-0: 0px;
+  --spacing-1: 4px;
+  --spacing-2: 8px;
+  --spacing-3: 12px;
+  --spacing-4: 16px;
+  --spacing-5: 20px;
+  --spacing-6: 24px;
+  --spacing-8: 32px;
+  --spacing-10: 40px;
+  --spacing-12: 48px;
+  --spacing-16: 64px;
+  --spacing-20: 80px;
+  --spacing-24: 96px;
+
+  /* Page Layout Spacing - Compact (for sub-pages/workflow steps) */
+  --spacing-page-compact-y: 32px;      /* py-8: vertical padding for compact pages */
+  --spacing-section-compact: 40px;     /* mb-10: margin between major sections */
+  --spacing-header-compact: 32px;      /* mb-8: margin below compact headers */
+
+  /* Border Radius */
+  --border-radius-none: 0px;
+  --border-radius-sm: 4px;
+  --border-radius-md: 6px;
+  --border-radius-lg: 8px;
+  --border-radius-xl: 12px;
+  --border-radius-2xl: 16px;
+  --border-radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-none: none;
+  --shadow-xs: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-sm: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+
+  /* Animations */
+  --animation-duration-fast: 100ms;
+  --animation-duration-base: 200ms;
+  --animation-duration-slow: 300ms;
+  --animation-duration-slower: 500ms;
+
+  --animation-timing-linear: linear;
+  --animation-timing-in: cubic-bezier(0.4, 0, 1, 1);
+  --animation-timing-out: cubic-bezier(0, 0, 0.2, 1);
+  --animation-timing-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ============================================================================
+   DARK MODE - Override Variables
+   ============================================================================ */
+
+.dark {
+  /* ═══════════════════════════════════════════════════════════════════════════
+     SEMANTIC COLORS - DARK MODE (True Dark)
+     ═══════════════════════════════════════════════════════════════════════════ */
+
+  /* Backgrounds */
+  --color-background: #050505;
+  --color-surface: #121212;
+  --color-panel: #0A0A0A;
+  --color-card: #121212;
+  --color-highlight: #18181b;
+  --color-highlight-hover: rgba(255, 255, 255, 0.05);
+  --color-header: #0A0A0A;           /* Same as panel for dark mode */
+  --color-glass: rgba(255, 255, 255, 0.05);  /* Glass effect for AI containers (dark) */
+
+  /* Text */
+  --color-text-primary: #f3f4f6;
+  --color-text-secondary: #9ca3af;
+  --color-text-muted: #6b7280;
+  --color-text-inverse: #050505;
+  --color-text-on-primary: #ffffff;
+  --color-text-on-cta: #0a2520;      /* Very dark mint for contrast */
+
+  /* Brand Colors - The Trio (slightly adjusted for dark) */
+  --color-primary: #a78bfa;          /* Lighter violet for dark mode */
+  --color-primary-hover: #8b5cf6;    /* Slightly darker on hover */
+  --color-cta: #3eddc8;              /* Mint stays vibrant */
+  --color-cta-hover: #2cc4b0;        /* Slightly darker on hover */
+  --color-secondary: #22d3ee;        /* Brighter cyan */
+  --color-secondary-hover: #06b6d4;  /* Slightly darker on hover */
+  --color-accent: #ff9f5a;           /* Slightly lighter orange */
+  --color-accent-hover: #ff8c42;     /* Slightly darker on hover */
+
+  /* Status Colors */
+  --color-success: #10b981;
+  --color-danger: #ef4444;
+  --color-warning: #f59e0b;
+  --color-info: #06b6d4;
+
+  /* Borders */
+  --color-border: #27272A;
+  --color-border-subtle: rgba(39, 39, 42, 0.5);
+  --color-border-inset: rgba(255, 255, 255, 0.05);
+
+  /* Atelier tokens — ink accents (dark mode: lightened for legibility) */
+  --color-violet-ink: var(--color-violet-400);   /* #a78bfa - lighter violet on a dark background */
+  --color-mint-dark: var(--color-mint-700);      /* #1d7f74 - lightened stamp */
+  --color-burgundy: #d97755;                     /* lighter burgundy for discard */
+
+  /* Glow Effects - Dark Mode (more vibrant) */
+  --glow-primary: rgba(167, 139, 250, 0.4);
+  --glow-cta: rgba(62, 221, 200, 0.35);
+  --glow-secondary: rgba(34, 211, 238, 0.4);
+  --glow-accent: rgba(255, 159, 90, 0.35);
+
+  /* Shadows - Dark Mode */
+  --shadow-xs: 0 1px 2px 0 rgba(0, 0, 0, 0.2);
+  --shadow-sm: 0 1px 3px 0 rgba(0, 0, 0, 0.3), 0 1px 2px 0 rgba(0, 0, 0, 0.2);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.4), 0 2px 4px -1px rgba(0, 0, 0, 0.3);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.5), 0 4px 6px -2px rgba(0, 0, 0, 0.3);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.5), 0 10px 10px -5px rgba(0, 0, 0, 0.3);
+}
+
+/* ============================================================================
+   UTILITY LAYER - CSS Classes for Common Patterns
+   ============================================================================ */
+
+@layer utilities {
+  /* Glow Effects */
+  .glow-primary {
+    box-shadow: 0 0 20px var(--glow-primary);
+    transition: box-shadow var(--animation-duration-base) var(--animation-timing-out);
+  }
+
+  .glow-primary:hover {
+    box-shadow: 0 0 20px var(--glow-primary), 0 10px 30px var(--glow-primary);
+  }
+
+  .glow-secondary {
+    box-shadow: 0 0 20px var(--glow-secondary);
+    transition: box-shadow var(--animation-duration-base) var(--animation-timing-out);
+  }
+
+  .glow-secondary:hover {
+    box-shadow: 0 0 20px var(--glow-secondary), 0 10px 30px var(--glow-secondary);
+  }
+
+  .glow-accent {
+    box-shadow: 0 0 20px var(--glow-accent);
+    transition: box-shadow var(--animation-duration-base) var(--animation-timing-out);
+  }
+
+  .glow-accent:hover {
+    box-shadow: 0 0 20px var(--glow-accent), 0 10px 30px var(--glow-accent);
+  }
+
+  .glow-cta {
+    box-shadow: 0 0 20px var(--glow-cta);
+    transition: box-shadow var(--animation-duration-base) var(--animation-timing-out);
+  }
+
+  .glow-cta:hover {
+    box-shadow: 0 0 20px var(--glow-cta), 0 10px 30px var(--glow-cta);
+  }
+
+  /* Text Utilities */
+  .text-primary {
+    color: var(--color-text-primary);
+  }
+
+  .text-secondary {
+    color: var(--color-text-secondary);
+  }
+
+  .text-muted {
+    color: var(--color-text-muted);
+  }
+
+  /* Background Utilities */
+  .bg-primary {
+    background-color: var(--color-primary);
+  }
+
+  .bg-surface {
+    background-color: var(--color-surface);
+  }
+
+  .bg-card {
+    background-color: var(--color-card);
+  }
+
+  /* Authors-Workspace diagonal stripe pattern — subtle parchment-like texture */
+  .bg-paper-pattern {
+    background-image: repeating-linear-gradient(
+      -45deg,
+      transparent 0 50px,
+      rgba(146, 130, 141, 0.05) 50px 51px
+    );
+  }
+
+  /* Border Utilities */
+  .border-primary {
+    border-color: var(--color-border);
+  }
+
+  /* Status Colors */
+  .text-success {
+    color: var(--color-success);
+  }
+
+  .text-danger {
+    color: var(--color-danger);
+  }
+
+  .text-warning {
+    color: var(--color-warning);
+  }
+
+  .bg-success {
+    background-color: var(--color-success);
+  }
+
+  .bg-danger {
+    background-color: var(--color-danger);
+  }
+
+  .bg-warning {
+    background-color: var(--color-warning);
+  }
+}
+
+/* ============================================================================
+   COMPONENT LAYER - Common Component Styles
+   ============================================================================ */
+
+@layer components {
+  /* Button Components */
+  .btn-primary {
+    padding: var(--spacing-3) var(--spacing-4);
+    background-color: var(--color-primary);
+    color: white;
+    border-radius: var(--border-radius-lg);
+    font-weight: var(--font-weight-semibold);
+    transition: all var(--animation-duration-base) var(--animation-timing-out);
+    cursor: pointer;
+    border: 1px solid transparent;
+  }
+
+  .btn-primary:hover {
+    opacity: 0.9;
+    box-shadow: var(--shadow-md);
+  }
+
+  .btn-primary:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+
+  .btn-secondary {
+    padding: var(--spacing-3) var(--spacing-4);
+    background-color: var(--color-surface);
+    color: var(--color-text-primary);
+    border: 1px solid var(--color-border);
+    border-radius: var(--border-radius-lg);
+    font-weight: var(--font-weight-semibold);
+    transition: all var(--animation-duration-base) var(--animation-timing-out);
+    cursor: pointer;
+  }
+
+  .btn-secondary:hover {
+    background-color: var(--color-background);
+    box-shadow: var(--shadow-sm);
+  }
+
+  /* Input Components */
+  .input {
+    padding: var(--spacing-3) var(--spacing-4);
+    border: 1px solid var(--color-border);
+    border-radius: var(--border-radius-lg);
+    background-color: var(--color-background);
+    color: var(--color-text-primary);
+    font-size: var(--font-size-base);
+    font-family: var(--font-family-sans);
+    transition: all var(--animation-duration-base) var(--animation-timing-out);
+  }
+
+  .input:focus {
+    outline: none;
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.1);
+  }
+
+  .input::placeholder {
+    color: var(--color-text-muted);
+  }
+
+  /* Card Components */
+  .card {
+    background-color: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--border-radius-lg);
+    padding: var(--spacing-4);
+    transition: all var(--animation-duration-base) var(--animation-timing-out);
+  }
+
+  .card:hover {
+    box-shadow: var(--shadow-sm);
+  }
+}

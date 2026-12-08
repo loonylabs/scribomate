@@ -1,0 +1,57 @@
+{
+  "_meta": {
+    "source": "invented fixture reproducing the recorded regression shape",
+    "book": "Malu und der Tee für den Eismarkt",
+    "regression": "build-actions LLM materialized a phantom 'item_kessel_pfeifer' with purpose='critical' + requiredForBeat=1, colliding by display name with the NPC 'pfeifer' from build-cast. Player click on the kettle marker triggers the notInInventory gate at runtime ('Du hast Der Pfeifer nicht dabei').",
+    "manifestRequiredItems": [
+      "bootstau_der_kringel",
+      "schluessel_zum_holzschuppen"
+    ]
+  },
+  "items": [
+    {
+      "id": "bootstau_der_kringel",
+      "name": { "de": "Bootstau der Kringel" },
+      "description": { "de": "Ein langes, steifgefrorenes Tau, mit dem man sich gegenseitig über das Eis sichern kann." },
+      "purpose": "critical",
+      "requiredForBeat": 3,
+      "pickupable": true,
+      "initialLocation": "loc_malu_hausboot"
+    },
+    {
+      "id": "schluessel_zum_holzschuppen",
+      "name": { "de": "Schlüssel zum Holzschuppen" },
+      "description": { "de": "Ein schwerer Eisenschlüssel an einer Lederschlaufe, der nach Harz riecht." },
+      "purpose": "critical",
+      "requiredForBeat": 6,
+      "pickupable": true,
+      "initialLocation": "knauserichs_holzlager"
+    },
+    {
+      "id": "item_kessel_pfeifer",
+      "name": { "de": "Der Pfeifer" },
+      "description": { "de": "Ein verbeulter Kupferkessel mit drahtgeflicktem Henkel, der pfeift, sobald er kocht." },
+      "purpose": "critical",
+      "requiredForBeat": 1,
+      "pickupable": true,
+      "initialLocation": "loc_malu_hausboot"
+    },
+    {
+      "id": "item_waermflasche",
+      "name": { "de": "Papas Wärmflasche" },
+      "description": { "de": "Eine rote Gummiwärmflasche mit gestricktem Bezug." },
+      "purpose": "optional",
+      "pickupable": true,
+      "initialLocation": "loc_malu_hausboot"
+    }
+  ],
+  "npcsFromBuildCast": [
+    { "id": "malu", "name": { "de": "Malu" } },
+    { "id": "pfeifer", "name": { "de": "Der Pfeifer" } },
+    { "id": "herr_knauserich", "name": { "de": "Herr Knauserich" } },
+    { "id": "npc_bolle", "name": { "de": "Bolle (Schlittenhund)" } },
+    { "id": "npc_papa_ansgar", "name": { "de": "Papa Ansgar" } },
+    { "id": "npc_frau_ohlsen", "name": { "de": "Frau Ohlsen" } },
+    { "id": "npc_frau_selma", "name": { "de": "Frau Selma" } }
+  ]
+}

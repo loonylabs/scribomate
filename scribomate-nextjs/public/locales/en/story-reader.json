@@ -1,0 +1,47 @@
+{
+  "storyReader": {
+    "tabs": {
+      "info": "Info",
+      "export": "Export"
+    },
+    "topbar": {
+      "home": "Home",
+      "listen": "Listen"
+    },
+    "untitled": "Untitled",
+    "modeBadge": "Mira Cards",
+    "meta": {
+      "chapters": "Chapters",
+      "words": "Words",
+      "readingTime": "Reading time",
+      "ageGroup": "Age group",
+      "readingTimeUnit": "min"
+    },
+    "nav": {
+      "previous": "Previous",
+      "next": "Next"
+    },
+    "empty": {
+      "noChapters": "(No chapters yet.)",
+      "noContent": "(No content yet for this chapter.)"
+    },
+    "info": {
+      "seed": "The seed",
+      "protagonist": "Protagonist",
+      "regenerate": "Create a new story",
+      "regenerateConfirmTitle": "Create a new story?",
+      "regenerateConfirmMessage": "The current story is kept. You will return to the mode picker to start a new book.",
+      "regenerateConfirmAction": "New story"
+    },
+    "modeName": {
+      "classic": "Classic",
+      "tonight": "Tonight",
+      "cards": "Card ritual",
+      "builder": "Card builder"
+    },
+    "errors": {
+      "loadFailedTitle": "Could not load the story.",
+      "backToHome": "Back to start"
+    }
+  }
+}

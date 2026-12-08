@@ -1,0 +1,444 @@
+{
+  "miraCards": {
+    "judyFaq": {
+      "items": {
+        "whereCards": {
+          "question": "Wo sehe ich alle meine Karten?"
+        },
+        "howStory": {
+          "question": "Wie erstelle ich eine Geschichte?"
+        },
+        "tonightVsBuilder": {
+          "question": "Tonight oder Builder – was ist der Unterschied?",
+          "answer": "**Tonight** schlägt dir fertige Geschichten-Ideen vor – perfekt, wenn es schnell gehen soll. Im **Builder** stellst du Held, Ort und Konflikt selbst aus deinen Karten zusammen – für volle Kontrolle."
+        },
+        "whatDust": {
+          "question": "Was ist Zauberstaub?",
+          "answer": "Zauberstaub sammelst du, wenn du eine Karte doppelt ziehst. Damit machst du Karten hübscher – rein kosmetisch. Zauberstaub ist **nicht** käuflich, nur erspielbar."
+        },
+        "whenNewCards": {
+          "question": "Wann bekomme ich neue Karten?",
+          "answer": "Jeden Tag wartet ein neues Päckchen auf dich. Öffne es über das Siegel oben – manchmal stecken sogar zwei Karten drin!"
+        },
+        "whyLocked": {
+          "question": "Warum ist eine Geschichte gesperrt?",
+          "answer": "Jede Geschichte braucht drei bestimmte Karten (Held, Ort, Konflikt). Fehlt dir eine davon, ist sie gesperrt – die ✕-Markierungen zeigen, welche Karte noch fehlt."
+        },
+        "howUnlock": {
+          "question": "Wie schalte ich gesperrte Geschichten frei?",
+          "answer": "Sammle die fehlenden Karten über dein tägliches Päckchen. Sobald du alle drei besitzt, wird die Geschichte spielbar."
+        },
+        "reshuffle": {
+          "question": "Kann ich andere Vorschläge sehen?",
+          "answer": "Ja! Tippe auf **Mischen**, um neue Geschichten-Vorschläge zu bekommen."
+        },
+        "freetext": {
+          "question": "Wozu ist das Textfeld beim Erzählen?",
+          "answer": "Dort kannst du einen eigenen Wunsch ergänzen – zum Beispiel den Namen einer Figur oder ein Detail, das unbedingt vorkommen soll. Ganz optional."
+        },
+        "slotsMeaning": {
+          "question": "Was bedeuten Held, Ort und Konflikt?",
+          "answer": "Das sind die drei Bausteine jeder Geschichte: **Held** ist die Hauptfigur, **Ort** ist der Schauplatz, und **Konflikt** ist das Problem, das gelöst wird."
+        },
+        "whyCantTell": {
+          "question": "Warum kann ich noch nicht erzählen?",
+          "answer": "Du brauchst alle drei Pflicht-Karten (Held, Ort, Konflikt). Solange ein Feld leer ist, bleibt „Geschichte erzählen“ ausgegraut."
+        },
+        "rollAll": {
+          "question": "Was macht „Komplett würfeln“?"
+        },
+        "optionalSlots": {
+          "question": "Was sind die optionalen Karten?",
+          "answer": "Gegenstand und Tugend sind freiwillige Extras, die deiner Geschichte mehr Würze geben – du kannst sie weglassen oder hinzufügen."
+        }
+      }
+    },
+    "brand": {
+      "name": "Mira Cards",
+      "tagline": "Geschichten statt Zocken"
+    },
+    "pipeline": {
+      "phaseNames": {
+        "init": "Vorbereiten",
+        "story": "Konzept weben",
+        "section-writing": "Kapitel schreiben",
+        "done": "Fertig"
+      }
+    },
+    "hub": {
+      "title": "Dein Geschichten-Deck",
+      "packWaiting": "Heute wartet ein Päckchen",
+      "alreadyOpenedToday": "Heute schon geöffnet — bis morgen",
+      "openPack": "Päckchen öffnen ›",
+      "deckTeaser": "{{owned}} von {{total}} Karten",
+      "viewDeck": "Alle Karten ansehen ›",
+      "modes": {
+        "tonight": "Heute Abend",
+        "tonightBlurb": "Vier Geschichten zur Wahl",
+        "builder": "Mein Deck",
+        "builderBlurb": "Selbst zusammenstellen"
+      },
+      "waiting": {
+        "titleLead": "Dein Päckchen",
+        "titleAccent": "wartet.",
+        "subtitle": "Heute Nacht in deinen Atlas geschoben.",
+        "cta": "Siegel brechen"
+      },
+      "opened": {
+        "titleLead": "Heute bereits",
+        "titleAccent": "geöffnet.",
+        "subtitle_one": "Eine Karte ruht jetzt in deiner Sammlung.",
+        "subtitle_other": "{{count}} Karten ruhen jetzt in deiner Sammlung.",
+        "newSticker": "NEU"
+      },
+      "sections": {
+        "collection": "Sammlung",
+        "collectionView": "ansehen ›",
+        "dust": "Zauberstaub",
+        "dustUpgrade": "Aufwerten ›",
+        "dustFromDuplicates_one": "aus {{count}} Duplikat gewonnen",
+        "dustFromDuplicates_other": "aus {{count}} Duplikaten gewonnen",
+        "dustFromDuplicatesEmpty": "noch nicht gesammelt",
+        "makeStory": "Geschichte machen",
+        "footerView": "Sammlung ›"
+      },
+      "tonightTile": {
+        "eyebrow": "Tonight",
+        "title": "Vier",
+        "titleAccent": "Pitches",
+        "blurbWaiting": "kuratiert, sofort spielbar",
+        "blurbNewlyPlayable_one": "+{{count}} neu spielbar heute",
+        "blurbNewlyPlayable_other": "+{{count}} neu spielbar heute",
+        "open": "öffnen",
+        "playable_one": "{{count}} spielbar",
+        "playable_other": "{{count}} spielbar"
+      },
+      "builderTile": {
+        "eyebrow": "Mein Deck",
+        "title": "Drei",
+        "titleAccent": "Karten",
+        "blurb": "Held · Ort · Konflikt",
+        "build": "bauen",
+        "rollAll": "alle würfeln",
+        "slotHero": "HELD",
+        "slotSetting": "ORT",
+        "slotConflict": "KONFL."
+      }
+    },
+    "welcome": {
+      "eyebrow": "Willkommen bei Mira",
+      "title": "Hier ist dein Starter-Deck.",
+      "subtitle": "15 Karten zum Anfangen — 12 kuratiert, 3 zufällig.",
+      "cta": "Karten erhalten ›",
+      "granting": "Karten werden vorbereitet…"
+    },
+    "pack": {
+      "title": "Päckchen öffnen",
+      "tapToReveal": "Tippen zum Öffnen",
+      "stayAMoment": "Halt kurz inne.",
+      "whichCardWillCome": "Welche Karte mag heute zu dir kommen?",
+      "wonderDay": "Wundertag · 2 Karten",
+      "collect": "Einsammeln ›",
+      "alreadyOpened": "Du hast heute schon dein Päckchen geöffnet.",
+      "comeBackTomorrow": "Bis morgen — dein nächstes Päckchen wartet dann.",
+      "closed": {
+        "titleLead": "Mira hat etwas",
+        "titleAccent": "für dich.",
+        "whisper": "„Heute Nacht ist eines hineingeschlüpft — oder vielleicht zwei, falls es ein Wundertag ist.\"",
+        "cta": "Siegel brechen",
+        "tapHint": "tippen zum Öffnen",
+        "freeDaily": "Immer gratis · täglich",
+        "later": "später",
+        "ariaOpen": "Päckchen öffnen"
+      },
+      "reveal": {
+        "wonderDayEyebrow": "Wundertag · 2 Karten",
+        "title1": "Heute ist <accent>eine</accent> da.",
+        "title2": "Heute lagen <accent>zwei</accent> darin.",
+        "cardLabelNew": "Neu · {{rarity}}",
+        "cardLabelDuplicate": "Schon gesehen · {{rarity}}",
+        "collectionNow": "Sammlung jetzt {{owned}}/{{total}}",
+        "cta": "einsortieren ›"
+      },
+      "duplicate": {
+        "title": "Du kennst diese Karte schon",
+        "becomesDust": "Sie wird zu Zauberstaub.",
+        "dustAdded": "+{{amount}} Zauberstaub",
+        "eyebrow": "Schon gesehen",
+        "titleLead": "Diese kennst du — sie wird zu",
+        "titleAccent": "Zauberstaub.",
+        "plaqueLabel": "Zauberstaub",
+        "currentDustLabel": "Bestand jetzt",
+        "cta": "weiter ›"
+      },
+      "next": "Weiter",
+      "done": "Geschichte machen ›"
+    },
+    "deck": {
+      "title": "Mein Deck",
+      "countLabel": "{{owned}} / {{total}}",
+      "filterAll": "Alle {{count}}",
+      "filterHeroes": "Helden {{owned}}/{{total}}",
+      "filterSettings": "Orte {{owned}}/{{total}}",
+      "filterConflicts": "Konflikte {{owned}}/{{total}}",
+      "filterObjects": "Objekte {{owned}}/{{total}}",
+      "filterVirtues": "Tugenden {{owned}}/{{total}}",
+      "lockedCard": "?",
+      "archetypes": {
+        "hero": "Helden",
+        "setting": "Orte",
+        "conflict": "Konflikte",
+        "object": "Objekte",
+        "virtue": "Tugenden"
+      },
+      "specimenEyebrow": "Sammlung · Kartothek",
+      "totalLabel": "{{total}} Karten",
+      "collectedSuffix": "— {{owned}} gesammelt",
+      "filterAllShort": "Alle · {{count}}",
+      "filterArchetypeShort": "{{label}} · {{owned}}/{{total}}",
+      "sectionCount": "{{owned}}/{{total}}",
+      "subtitles": {
+        "hero": "wer die Geschichte trägt",
+        "setting": "wo sie spielt",
+        "conflict": "was sich ihnen entgegenstellt",
+        "object": "was sie tragen",
+        "virtue": "was sie führt"
+      },
+      "footerCta": "Geschichte ›"
+    },
+    "cardDetail": {
+      "playedTimes": "Mit dir {{count}}× erzählt",
+      "neverPlayed": "Noch nicht erzählt",
+      "acquiredOn": "Gesammelt am {{date}}",
+      "topbarEyebrow": "Kartothek · No. {{n}}/{{total}} {{label}}",
+      "rarityDistribution": "65 / 22 / 10 / 3 %",
+      "rarityLineSuffix": "{{percent}} %",
+      "rarityPercents": {
+        "common": "65",
+        "magic": "22",
+        "epic": "10",
+        "legendary": "3"
+      },
+      "crystalLegendEyebrow": "Brillant — Seltenheit beim Ziehen",
+      "rarityShort": {
+        "common": "Gewöhnl.",
+        "magic": "Magisch",
+        "epic": "Episch",
+        "legendary": "Legendär"
+      },
+      "persona": {
+        "strength": "Stärke",
+        "weakness": "Eigenheit",
+        "bio": "Geschichte"
+      },
+      "upgrades": {
+        "title": "Aufwertungen",
+        "balance": "Du hast <icon></icon>{{amount}} Zauberstaub",
+        "gold": "Goldrahmen",
+        "goldDesc": "Feiner Goldrahmen um die Karte",
+        "holo": "Glitzer-Holo",
+        "holoDesc": "Schimmernde Holo-Oberfläche",
+        "animated": "Lebendige Karte",
+        "animatedDesc": "Sanfter Pan & Zoom auf dem Bild",
+        "cost": "{{amount}} ✦",
+        "alreadyOwned": "Bereits freigeschaltet",
+        "insufficient": "Nicht genug Zauberstaub",
+        "buy": "Aufwerten ›",
+        "openShowcase": "aufwerten ›"
+      },
+      "upgradeStatus": {
+        "none": "Noch nicht aufgewertet — Zauberstaub freischalten.",
+        "active": "Aktiv: {{features}}"
+      }
+    },
+    "tonight": {
+      "title": "Heute Abend",
+      "subtitle": "Vier Vorschläge — manche brauchen noch eine Karte.",
+      "shuffle": "Neue Auswahl",
+      "play": "Erzählen ›",
+      "lockedSingular": "Sammle noch {{card}}, um zu spielen.",
+      "lockedPlural": "Sammle noch {{count}} Karten, um zu spielen.",
+      "noPitches": "Keine passenden Geschichten für dieses Alter — wähle ein anderes Alter.",
+      "kuratiertEyebrow": "Tonight · Kuratiert",
+      "titleLead": "Vier Geschichten für",
+      "titleAccent": "heute Abend.",
+      "subtitleAllPlayable": "alle vier sind heute spielbar",
+      "subtitleMixed": "{{playable}} sind heute spielbar — {{locked}} brauchen noch eine Karte",
+      "subtitleAllLocked": "noch keine spielbar — sammle weitere Karten",
+      "shuffleAction": "Neu mischen",
+      "statusPlayable": "Spielbar",
+      "statusLocked": "Gesperrt",
+      "lockedHintPrefix": "sammle noch",
+      "durationSuffix": "≈ {{count}} Min",
+      "ageRangeLabel": "{{min}}-{{max}} J.",
+      "moodFallback": "still",
+      "footerCta": "Mein Deck ›",
+      "playModal": {
+        "title": "Erzählen?",
+        "freetextLabel": "Heute besonders … (optional)",
+        "freetextPlaceholder": "z. B. „mit einem leisen Ende\"",
+        "playCta": "Erzählen ›",
+        "cancel": "Abbrechen"
+      }
+    },
+    "builder": {
+      "title": "Mein Deck",
+      "subtitle": "Drei Karten, eine Geschichte.",
+      "rollAll": "Komplett würfeln",
+      "rollSlot": "Würfeln",
+      "selectSlot": "Wählen",
+      "tellStory": "Geschichte erzählen ›",
+      "missingHero": "Wähle einen Helden",
+      "missingSetting": "Wähle einen Schauplatz",
+      "missingConflict": "Wähle einen Konflikt",
+      "incomplete": "Es fehlen noch Karten",
+      "optionalExtras": "Optional dazu",
+      "addObject": "Objekt hinzufügen",
+      "addVirtue": "Tugend hinzufügen",
+      "freeformPrompt": "Eigene Idee (optional)",
+      "freeformPlaceholder": "Hier kannst du eine zusätzliche Idee eintragen…",
+      "atelierEyebrow": "Story-Baukasten",
+      "titleLead": "Drei Karten, eine",
+      "titleAccent": "Geschichte.",
+      "subtitleAtelier": "würfelt nur aus deiner Sammlung",
+      "rollAllAction": "Komplett würfeln",
+      "slotEmpty": "noch leer",
+      "actionSelect": "wählen",
+      "actionSwap": "tauschen",
+      "actionRoll": "würfeln",
+      "slotHints": {
+        "hero": "wer die Geschichte trägt",
+        "setting": "wo sie spielt",
+        "conflict": "was sich entgegenstellt",
+        "object": "was sie tragen",
+        "virtue": "was sie führt"
+      },
+      "optionalEyebrow": "Optional",
+      "optionalHint": "ein Objekt · eine Tugend",
+      "addSlotLabel": {
+        "object": "+ Objekt",
+        "virtue": "+ Tugend"
+      },
+      "footerCta": "Geschichte erzählen ›",
+      "pickerModal": {
+        "title": {
+          "hero": "Wähle einen Helden",
+          "setting": "Wähle einen Schauplatz",
+          "conflict": "Wähle einen Konflikt",
+          "object": "Wähle ein Objekt",
+          "virtue": "Wähle eine Tugend"
+        },
+        "rowHint": "tippen oder ziehen",
+        "rollLabel": "Würfeln",
+        "clearLabel": "leeren",
+        "emptyDeck": "Du hast noch keine Karten dieser Art — sammle erst eine."
+      },
+      "confirmModal": {
+        "title": "Geschichte erzählen?",
+        "summaryEyebrow": "Deine Karten",
+        "freetextLabel": "Heute besonders … (optional)",
+        "freetextPlaceholder": "z. B. „mit einem leisen Ende\"",
+        "playCta": "Erzählen ›",
+        "cancel": "Abbrechen"
+      }
+    },
+    "kidChip": {
+      "prefix": "Für",
+      "years": "Jahre",
+      "edit": "ändern",
+      "missing": "Wer hört zu?",
+      "sheet": {
+        "title": "Für wen schreibt Mira heute?",
+        "name": "Name",
+        "namePlaceholder": "Vorname des Kindes",
+        "age": "Alter",
+        "save": "Übernehmen",
+        "cancel": "Abbrechen"
+      }
+    },
+    "celebration": {
+      "eyebrow": "Frisch aus der Werkstatt",
+      "ready": "Deine Geschichte ist bereit.",
+      "readNow": "Lesen ›",
+      "backToHub": "Zurück zu Mira"
+    },
+    "rarity": {
+      "common": "Gewöhnlich",
+      "magic": "Magisch",
+      "epic": "Episch",
+      "legendary": "Legendär"
+    },
+    "archetypeLabel": {
+      "hero": "Held",
+      "setting": "Ort",
+      "conflict": "Konflikt",
+      "object": "Objekt",
+      "virtue": "Tugend"
+    },
+    "dust": {
+      "label": "Zauberstaub",
+      "balance": "{{amount}} Zauberstaub",
+      "upgradeCards": "Karten aufwerten ›"
+    },
+    "dashboard": {
+      "eyebrow": "Heute · Mira",
+      "title": "Ein Päckchen wartet.",
+      "openLink": "Öffnen ›",
+      "firstVisit": {
+        "eyebrow": "Willkommen · Mira",
+        "title": "Dein Starter-Deck wartet.",
+        "subtitle": "15 Karten zum Anfangen — gratis.",
+        "cta": "Atelier öffnen ›",
+        "notation": "tippen, um deine Sammlung zu beginnen"
+      },
+      "waiting": {
+        "subtitle": "gestern Nacht zugestellt",
+        "notation": "ein neues Päckchen jeden Morgen"
+      },
+      "waitingOffline": {
+        "subtitle": "online gehen, um zu öffnen",
+        "notation": "Sammlung lässt sich offline stöbern"
+      },
+      "opened": {
+        "title": "Päckchen geöffnet.",
+        "subtitle_one": "+{{count}} Karte · heute Morgen, {{time}}",
+        "subtitle_other": "+{{count}} Karten · heute Morgen, {{time}}",
+        "notation": "nächstes Päckchen morgen früh",
+        "hubLink": "Hub ›"
+      }
+    },
+    "errors": {
+      "loadFailed": "Mira konnte nicht geladen werden.",
+      "tryAgain": "Erneut versuchen",
+      "pipelineFailed": "Die Geschichte konnte nicht erstellt werden.",
+      "insufficientDust": "Nicht genug Zauberstaub. Sammle weiter, um diese Karte aufzuwerten."
+    },
+    "modeSelection": {
+      "title": "Mira Cards",
+      "blurb": "Tägliches Karten-Ritual + Geschichten aus deinem Deck",
+      "feature1": "Karten sammeln",
+      "feature2": "Geschichten erzählen",
+      "feature3": "kostenlos"
+    },
+    "upgradePage": {
+      "eyebrow": "SCHAU-KASTEN",
+      "titleLead": "Drei Wege, eine Karte zu",
+      "titleAccent": "schmücken.",
+      "subtitle": "Seltenheit ist Schicksal — Glanz ist Wahl.",
+      "cellLabelNone": "OHNE",
+      "cellLabelGold": "GOLDRAHMEN",
+      "cellLabelHolo": "GLITZER-HOLO",
+      "cellLabelLiving": "LEBENDIGE KARTE",
+      "cellHintNone": "Ausgangszustand. Schon stark — aber stumm.",
+      "cellHintGold": "Ein Lichtstreif gleitet ab und zu schräg über den Rahmen.",
+      "cellHintHolo": "Sechs irisierende Funken twinkeln über dem Bild.",
+      "cellHintLiving": "Sanftes Ken-Burns im Bild, leises Atem-Glühen.",
+      "cellBaseState": "Ausgangs­zustand",
+      "cellAction": "freischalten",
+      "cellApplied": "angewendet",
+      "legendEyebrow": "SELTENHEIT — BEIM ZIEHEN BESTIMMT",
+      "legendDust": "✦ {{amount}} / Dup.",
+      "backToCard": "‹ Karte"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+# Issues are welcome (best effort). This repository is a published snapshot of a private
+# development repository; fixes land here with the next snapshot. See CONTRIBUTING.md.
+blank_issues_enabled: false
+contact_links:
+  - name: How this repository works
+    url: https://github.com/loonylabs/scribomate/blob/main/CONTRIBUTING.md#how-this-repository-works
+    about: A published snapshot of a private repository - issues are read, pull requests are not merged directly.
+  - name: Security vulnerability
+    url: https://github.com/loonylabs/scribomate/security/policy
+    about: Please report privately, as described in SECURITY.md.

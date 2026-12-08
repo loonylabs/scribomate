@@ -1,0 +1,46 @@
+{
+  "layout": {
+    "floatingMenu": {
+      "showRightPanel": "Show right panel",
+      "showLeftPanel": "Show left panel"
+    }
+  },
+  "beta": {
+    "waitlistTitle": "Welcome to Scribomate!",
+    "waitlistDesc": "Your account is on the waitlist. We will notify you as soon as you are granted beta access.",
+    "waitlistHint": "We onboard beta testers in small groups to ensure the best experience.",
+    "bannerGreeting": "Welcome, {{name}}!",
+    "bannerStatus": "Your account is on the waitlist. We will notify you as soon as beta access is available. Explore our content in the meantime!",
+    "exploreContent": "Explore our content while you wait:"
+  },
+  "storage": {
+    "audioLoading": "Loading audio",
+    "audioLoadFailed": "Failed to load audio",
+    "gdriveReconnectCompact": "Google Drive connection expired",
+    "gdriveReconnectTitle": "Google Drive connection missing or expired",
+    "gdriveReconnectBody": "We need brief access to your Google Drive again to show your files.",
+    "gdriveReconnectAction": "Reconnect",
+    "gdriveExportBlockTitle": "Connect Google Drive",
+    "gdriveExportBlockBody": "Your exports are saved to your Google Drive. Connect your Google account to start this export.",
+    "gdriveExportBlockCta": "Connect Google Drive",
+    "gdriveReconnectLater": "Later"
+  },
+  "about": {
+    "meta": {
+      "title": "About – Scribomate",
+      "description": "Placeholder – insert a description of the operator here."
+    },
+    "dateline": "[CITY] · [YEAR]",
+    "greeting": "Hi,",
+    "headline_before": "Your ",
+    "headline_highlight": "story",
+    "headline_after": " goes here.",
+    "photo_caption": "Scribomate",
+    "sender_label": "FROM",
+    "city": "[City, country]",
+    "signature": "— [Name]",
+    "body_1": "Placeholder – who runs this service?",
+    "body_2": "Placeholder – why does it exist?",
+    "body_3": "Placeholder – who is it for?"
+  }
+}

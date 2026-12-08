@@ -1,0 +1,490 @@
+{
+  "whiteboard": {
+    "loading": "Whiteboard wird vorbereitet...",
+    "conversation": {
+      "inputTitle": "Du bist dran",
+      "inputDescription": "Teile deine Gedanken, Ideen oder Fragen. Nutze die Schnellauswahl unten oder tippe deine eigene Nachricht.",
+      "placeholder": "Nachricht eingeben...",
+      "empty": "Starte das Gespräch, indem du eine Nachricht eingibst oder eine Option oben auswählst.",
+      "historyTitle": "Unterhaltung"
+    },
+    "smartOptions": {
+      "label": "Schnellantworten",
+      "topicSwitchHint": "Die orange Option erkundet eine neue Richtung"
+    },
+    "thinking": "Denke nach...",
+    "extractButton": "Ideen extrahieren",
+    "extracting": "Extrahiere...",
+    "tabs": {
+      "context": "Chat",
+      "story": "Story",
+      "export": "Export"
+    },
+    "viewToggle": {
+      "reader": "Story lesen",
+      "chat": "Chat"
+    },
+    "sidepanel": {
+      "bookType": "Buchtyp",
+      "userType": "Benutzertyp",
+      "privacy": "Datenschutz"
+    },
+    "bookType": {
+      "notSelected": "Kein Buchtyp gewählt",
+      "notSelectedHint": "Wähle einen Buchtyp im Book Creator"
+    },
+    "userType": {
+      "no_idea": "Keine Idee",
+      "no_idea_desc": "Ideengeber-Modus: Keine konkrete Idee, offen für Inspiration",
+      "vague_idea": "Lose Idee",
+      "vague_idea_desc": "Vage Vorstellung - hilft dir, sie zu formen",
+      "clear_idea": "Klare Idee",
+      "clear_idea_desc": "Klare Vision - hilft dir, sie zu vertiefen"
+    },
+    "entry": {
+      "loading": "Lädt deine Whiteboard-Sitzung...",
+      "loadingBook": "Buch wird geladen..."
+    },
+    "storyFlow": {
+      "conceptGenerated": "Story-Konzept generiert",
+      "conceptError": "Konzept-Generierung fehlgeschlagen: {{message}}",
+      "storyGenerated": "Story mit {{count}} Abschnitten generiert",
+      "sectionError": "Story-Generierung fehlgeschlagen: {{message}}"
+    },
+    "context": {
+      "bookType": "Buchtyp"
+    },
+    "readiness": {
+      "title": "Buch erstellen",
+      "subtitle": "Generiere Prompts für den Book Creator",
+      "excellent": "Ausgezeichnet! Bereit für Prompt-Generierung",
+      "low": "Brainstorme weiter... erkunde mehr Ideen",
+      "medium": "Du kannst jetzt extrahieren oder weiter erkunden",
+      "good": "Gutes Material! Erwäge bald zu extrahieren"
+    },
+    "delete": {
+      "title": "Gespräch löschen?",
+      "message": "Dadurch wird dein Gesprächsverlauf dauerhaft gelöscht. Extrahierte Prompts und deine Einstiegsstrategie bleiben erhalten. Diese Aktion kann nicht rückgängig gemacht werden.",
+      "confirm": "Löschen",
+      "button": "Gespräch löschen"
+    },
+    "startOver": {
+      "button": "Neu beginnen",
+      "confirm": "Bestätigen",
+      "message": "Dies setzt das Whiteboard zurück. Aller Fortschritt geht verloren.",
+      "title": "Neu beginnen?"
+    },
+    "privacy": {
+      "deleteHint": "Entferne Gesprächsverlauf, behalte extrahierte Prompts",
+      "helper": "Verwalte deine Gesprächsdaten"
+    },
+    "confidence": "Konfidenz",
+    "floatingMenu": {
+      "phase1": "Phase 1: Ideenfindung"
+    },
+    "leftPanel": {
+      "title": "Ideenfindung"
+    },
+    "you": "Du",
+    "ai": "KI",
+    "editMessage": "Nachricht bearbeiten",
+    "nextMessage": {
+      "button": "Nächste Nachricht"
+    },
+    "strategies": {
+      "dialog": "Dialog-Einstieg",
+      "decomposition": "Zerlegung",
+      "wild_ideas": "Wilde Ideen",
+      "wildideas": "Wilde Ideen"
+    },
+    "story": {
+      "sectionTitle": "Story erstellen",
+      "subtitle": "Erstelle eine vollständige Whiteboard Story",
+      "generateButton": "Whiteboard Story erstellen",
+      "selectLength": "Story-Länge wählen",
+      "length": {
+        "veryShort": "Sehr kurz",
+        "short": "Kurz",
+        "medium": "Mittel",
+        "long": "Lang",
+        "epic": "Episch"
+      },
+      "density": {
+        "nano": "Nano",
+        "nano.description": "Winzige Sections (~150 Wörter)",
+        "micro": "Mikro",
+        "micro.description": "Ultrakurze Sections (~200 Wörter)",
+        "minimal": "Minimal",
+        "minimal.description": "Sehr kurze Sections (~250 Wörter)",
+        "compact": "Kompakt",
+        "compact.description": "Kurze, knackige Sections (~350 Wörter)",
+        "standard": "Standard",
+        "standard.description": "Ausgewogene Sections (~500 Wörter)",
+        "detailed": "Detailliert",
+        "detailed.description": "Ausführliche Sections (~700 Wörter)",
+        "rich": "Ausführlich",
+        "rich.description": "Sehr detaillierte, immersive Sections (~800 Wörter)"
+      },
+      "sectionDensity": "Text-Dichte",
+      "sectionDensity.tooltip": "Steuert wie viele Wörter pro Section geschrieben werden.",
+      "estimate": {
+        "wordsPerSection": "Wörter/Section",
+        "totalWords": "Gesamt",
+        "readingTime": "Lesezeit",
+        "readingTimeSuffix": "Lesezeit"
+      },
+      "generateConcept": "Konzept erstellen",
+      "conceptPreview": "Konzept-Vorschau",
+      "regenerate": "Neu generieren",
+      "generateStory": "Story generieren",
+      "generating": "Story wird generiert...",
+      "generatingSection": "Section {{current}} von {{total}} wird geschrieben...",
+      "subtitleAfterDialog": "Dein Brainstorming ist bereit. Erstelle jetzt eine Story oder starte mit einem neuen Dialog.",
+      "createStory": "Story erstellen",
+      "restartFull": "Neu starten",
+      "generateNew": "Neue Story erstellen",
+      "regenerateWarning": {
+        "title": "Story überschreiben?",
+        "description": "Wenn du eine neue Story erstellst, wird die aktuelle Story unwiderruflich überschrieben.",
+        "confirm": "Neue Story erstellen"
+      },
+      "error": {
+        "title": "Fehler bei der Generierung"
+      },
+      "sections": "Abschnitte",
+      "words": "Wörter",
+      "protagonist": "Protagonist",
+      "noSections": "Keine Abschnitte verfügbar.",
+      "completeDescription": "Deine Geschichte ist fertig! Exportiere sie jetzt als PDF oder füge Illustrationen hinzu.",
+      "goToExport": "Exportieren & Veröffentlichen",
+      "regenerateStory": "Story neu erstellen",
+      "viewConcept": "Story-Konzept ansehen",
+      "viewAndEditConcept": "Story-Konzept ansehen & bearbeiten",
+      "concept": {
+        "premise": "Premise",
+        "bookTitle": "Buchtitel",
+        "mainCharacter": "Hauptfigur",
+        "supportingCharacters": "Nebenfiguren",
+        "setting": "Setting",
+        "tone": "Ton & Stimmung",
+        "sections": "Kapitel-Übersicht",
+        "genre": "Genre",
+        "plotKeyMoments": "Pflicht-Handlungselemente",
+        "narrativeStyle": "Erzählstil",
+        "narrativeStyleTone": "Ton",
+        "narrativeStylePerspective": "Perspektive",
+        "narrativeStyleTechnique": "Erzähltechnik",
+        "narrativeStyleTemporal": "Zeitliche Struktur",
+        "narrativeStyleTense": "Zeitform",
+        "narrativeStyleLinguistic": "Sprachgefühl",
+        "narrativeStyleComplexity": "Satzbau",
+        "writingGuidance": "Schreibrichtlinien",
+        "writingGuidanceDensity": "Beschreibungsdichte",
+        "writingGuidanceAvoidances": "Vermeiden",
+        "speakingStyle": "Sprechstil"
+      },
+      "rename": {
+        "title": "{{label}} umbenennen",
+        "warning": "Der Name wird in Konzept und allen Kapiteln der Hauptsprache konsistent ersetzt. Übersetzungen und Vertonungen bleiben unverändert.",
+        "oldNameLabel": "Aktueller Name",
+        "newNameLabel": "Neuer Name",
+        "submit": "Umbenennen",
+        "editTitle": "Titel umbenennen",
+        "editMainCharacter": "Hauptfigur umbenennen",
+        "editSupportingCharacter": "Nebenfigur umbenennen",
+        "editSetting": "Setting umbenennen"
+      },
+      "testDialog": "Dialog testen",
+      "fullPipeline": "Vollständige Story",
+      "startAIConversation": "Geschichte automatisch erstellen",
+      "subtitleInitial": "Schreib deine Buchidee in den Chat — oder lass die KI das Brainstorming übernehmen und eine Geschichte schreiben.",
+      "subtitleConversationTooLow": "Noch zu wenig Material – erzähl mehr von deiner Idee, damit die KI sie richtig umsetzen kann.",
+      "subtitleConversationLow": "Noch wenig Material – du kannst jetzt starten, aber je mehr du noch erzählst, desto konkreter setzt die KI deine Idee um.",
+      "subtitleConversationMedium": "Gute Grundlage! Noch etwas weiterbrainstormen und die KI setzt deine Idee sehr konkret um — oder direkt loslegen.",
+      "subtitleConversationHigh": "Deine Idee ist solide ausgearbeitet — die KI setzt sie jetzt eng um. Guter Zeitpunkt zum Starten."
+    },
+    "progress": {
+      "title": "Fortschritt",
+      "conversation": "KI-Gespräch",
+      "concept": "Konzept",
+      "sections": "Abschnitte"
+    },
+    "pipeline": {
+      "phaseNames": {
+        "init": "Initialisierung",
+        "story": "Story-Konzept",
+        "section-writing": "Abschnitte schreiben",
+        "done": "Abgeschlossen"
+      },
+      "failed": {
+        "title": "Story-Erstellung fehlgeschlagen",
+        "atPhase": "Bei Phase: {{phase}}",
+        "retrySections": "Abschnitte erneut erstellen",
+        "restart": "Von vorne beginnen",
+        "noInputConfig": "Konfiguration der vorherigen Pipeline fehlt — bitte komplett neu starten.",
+        "retryStarted": "Abschnitt-Erstellung neu gestartet"
+      }
+    },
+    "locked": {
+      "storyComplete": "Du hast bereits eine Whiteboard Story erstellt. Nutze das Export Studio."
+    },
+    "export": {
+      "noBook": "Kein Buch zum Exportieren verfügbar. Erstelle zuerst eine Story."
+    },
+    "decomposition_entry": {
+      "title": "Welche Geschichten",
+      "accent": "inspirieren dich?",
+      "extracting": "Wird gelesen …",
+      "subtitle": "Gib Titel von Büchern, Filmen oder Serien ein, die du liebst. Wir extrahieren ihre kreative DNA.",
+      "book_type_context": "Buchtyp: {{type}}",
+      "placeholder": "Einen Titel eingeben (z.B. \"Der Hobbit\")",
+      "add_button": "Hinzufügen",
+      "extract_button": "DNA extrahieren",
+      "tags_title": "Wähle Themen aus, die dich ansprechen",
+      "tags_title_pre": "Wähle die",
+      "tags_title_accent": "passenden Aspekte.",
+      "select_hint": "Tippe Aspekte an.",
+      "selected_hint_one": "{{count}} ausgewählt",
+      "selected_hint_other": "{{count}} ausgewählt",
+      "generate_button": "Seed-Idee generieren",
+      "error": {
+        "extract_dna_failed": "DNA-Tags konnten nicht extrahiert werden. Bitte erneut versuchen."
+      },
+      "dnaExtracted": "DNA erfolgreich extrahiert",
+      "seedGenerated": "Startidee generiert"
+    },
+    "dialog_entry": {
+      "title": "Wie klar ist deine Idee?",
+      "subtitle": "Hilf uns, das Gespräch an deinen kreativen Ausgangspunkt anzupassen",
+      "book_type_context": "Buchtyp: {{type}}",
+      "no_idea": {
+        "label": "Keine Idee",
+        "description": "Ich starte bei Null - inspiriere mich!",
+        "welcome": "Hi! Lass uns gemeinsam Ideen entdecken. Welches Genre oder Thema reizt dich?"
+      },
+      "vague_idea": {
+        "label": "Lose Idee",
+        "description": "Ich habe eine vage Vorstellung - hilf mir, sie zu formen",
+        "welcome": "Erzähl mir von deiner Idee, auch wenn sie noch vage ist. Was ist der Funke?"
+      },
+      "clear_idea": {
+        "label": "Klare Idee",
+        "description": "Ich habe eine klare Vision - hilf mir, sie zu vertiefen",
+        "welcome": "Super! Beschreibe deine Vision. Was ist der Kern deiner Geschichte?"
+      }
+    },
+    "wild_ideas_entry": {
+      "title": "Frische",
+      "accent": "Ideen.",
+      "loading": "Lädt …",
+      "book_type_context": "Buchtyp: {{type}}",
+      "no_book_type": "Kein Buchtyp ausgewählt. Bitte gehe zurück und wähle einen Buchtyp.",
+      "subtitle": "Zehn völlig verschiedene Story-Ideen — such dir eine aus, mit der du loslegen möchtest.",
+      "constraint_label": "Optionaler Rahmen — Thema, Setting, Stimmung",
+      "constraint_placeholder": "z.B. \"Thema: Zeitreise\" oder \"Setting: Mittelalter\"",
+      "generate_button": "Ideen finden",
+      "generating": "Werden gesucht …",
+      "loglines_title": "Wähle deine Lieblings-Idee",
+      "continue_button": "Mit dieser Idee weitermachen",
+      "error": "Ideen konnten nicht generiert werden. Bitte erneut versuchen.",
+      "save_error": "Logline konnte nicht gespeichert werden. Bitte erneut versuchen.",
+      "ideasGenerated": "Ideen erfolgreich generiert"
+    },
+    "chat": {
+      "created": "Antwort generiert"
+    },
+    "agent": {
+      "started": "AI Auto-Pilot gestartet",
+      "startedDialog": "AI Dialog gestartet",
+      "startedStory": "Story-Erstellung gestartet",
+      "completed": "AI Auto-Pilot abgeschlossen"
+    },
+    "nudge": {
+      "message": "Deine Story-Ideen nehmen Form an",
+      "action": "Story-Panel öffnen"
+    },
+    "extractionError": {
+      "title": "Extraktion fehlgeschlagen",
+      "retry": "Extraktion wiederholen"
+    },
+    "modeCard": {
+      "title": "Whiteboard-Ideenfindung",
+      "description": "Brainstorme mit KI, um deine Idee zu entwickeln. Perfekt für vage Ideen."
+    },
+    "initialOptions": {
+      "vague": "Ich habe eine vage Idee...",
+      "surprise": "Überrasche mich!",
+      "no_idea": [
+        "Ich habe noch gar keine Idee - inspiriere mich!",
+        "Erzähl mir von verschiedenen Genres",
+        "Überrasche mich mit einer Buchidee"
+      ],
+      "vague_idea": [
+        "Ich möchte meine Idee weiterentwickeln",
+        "Hilf mir, meine Vorstellung zu konkretisieren",
+        "Lass uns über die Kernelemente sprechen"
+      ],
+      "clear_idea": [
+        "Ich möchte die Details meiner Geschichte vertiefen",
+        "Lass uns die Charaktere entwickeln",
+        "Hilf mir bei der Handlungsstruktur"
+      ]
+    },
+    "phases": {
+      "welcome": "Willkommen",
+      "welcome_message": "Willkommen! Ich bin dein kreativer Partner. Lass uns gemeinsam deine nächste Buchidee entwickeln. Hast du schon einen Startpunkt?",
+      "genre_discovery": "Genre-Entdeckung",
+      "story_essence": "Kern der Geschichte",
+      "tone_style": "Ton & Stil",
+      "audience": "Zielgruppe",
+      "characters": "Charaktere",
+      "setting": "Setting",
+      "plot_structure": "Handlungsstruktur",
+      "ready_to_generate": "Bereit zum Generieren"
+    },
+    "phase0": {
+      "title": "Drei Wege ins",
+      "accent": "Brainstorming.",
+      "subtitle": "Im Dialog schärfen, an einem Vorbild lernen, oder dich überraschen lassen.",
+      "dialog": {
+        "title": "Dialog",
+        "badge": "EMPFOHLEN",
+        "desc": "Beim Brainstorming die Idee Frage für Frage schärfen.",
+        "feature1": "Konversation",
+        "feature2": "iterativ"
+      },
+      "decomposition": {
+        "title": "Inspiration aus Vorbild",
+        "desc": "DNA bestehender Geschichten extrahieren — Setting, Figuren, Stimme.",
+        "feature1": "Analyse",
+        "feature2": "8 Aspekte",
+        "feature3": "aus Vorlage"
+      },
+      "wildideas": {
+        "title": "Verrückte Ideen",
+        "badge": "NEU",
+        "desc": "Sechs wilde Ideen auf einmal — such dir die schönste aus.",
+        "feature1": "Sechs Ideen",
+        "feature2": "mutig",
+        "feature3": "überraschend"
+      },
+      "ageGroup": {
+        "label": "Für welche Altersgruppe?",
+        "hint": "Bitte wähle zuerst eine Altersgruppe",
+        "disabledTooltip": "Nutze den Buchtyp \"Jugendbuch\" für diese Zielgruppe"
+      }
+    },
+    "quickActions": {
+      "startOver": "Neu beginnen"
+    },
+    "blurb": {
+      "title": "Klappentext",
+      "description": "Synthesiere einen Klappentext, um die kommerzielle Resonanz deines Werkes zu visualisieren.",
+      "generate": "Klappentext generieren",
+      "regenerate": "Neu generieren",
+      "retry": "Wiederholen",
+      "suggestedTitle": "Arbeitstitel",
+      "showMore": "Mehr",
+      "showLess": "Weniger",
+      "synthesizing": "Klappentext wird erstellt..."
+    },
+    "drift": {
+      "title": "Kreative Entwicklung erkannt",
+      "description": "Deine Antworten deuten darauf hin, dass ein anderer Gesprächsstil besser passen könnte.",
+      "current": "Aktuell:",
+      "suggested": "Vorgeschlagen:",
+      "confidence": "Konfidenz",
+      "switchTo": "Wechseln zu {{type}}",
+      "stayWith": "Bleiben bei {{type}}",
+      "dismiss": "Schließen",
+      "switchSystemMessage": "[System: Wechsel zu \"{{type}}\" Modus aktiv. Das Gespräch wird im neuen Stil fortgesetzt.]"
+    },
+    "extraction": {
+      "title": "Phase 2: Extraktion",
+      "configTitle": "Prompts extrahieren",
+      "configSubtitle": "Wähle ein Modell und starte die Extraktion",
+      "modelLabel": "KI-Modell für Extraktion",
+      "modelHint": "Claude Sonnet empfohlen für beste Qualität",
+      "startButton": "Extraktion starten",
+      "extractingBadge": "Extrahiert...",
+      "completeBadge": "Fertig",
+      "header": "Extraktion läuft",
+      "progressMessage": "Analysiere deine Konversation...",
+      "infoMessage": "Das kann einen Moment dauern...",
+      "complete": "Extraktion abgeschlossen",
+      "completeSubtitle": "Deine Buch-Prompts sind bereit!",
+      "prompts": "Extrahierte Prompts",
+      "success": "Prompts erfolgreich extrahiert",
+      "error": "Extraktion fehlgeschlagen",
+      "maxRetries": "Maximale Anzahl an Versuchen erreicht",
+      "startBookCreator": "BookCreator starten",
+      "backToConfig": "Modell ändern",
+      "navigating": "Lädt...",
+      "navigationError": "Navigation zu BookCreator fehlgeschlagen. Bitte versuche es erneut.",
+      "navigationSuccess": "Prompts in BookCreator geladen!",
+      "noSession": "Keine Sitzung gefunden"
+    },
+    "refinement": {
+      "refineInChat": "Im Chat verfeinern",
+      "refining": "Kehre zurück...",
+      "returnedToConversation": "Zurück zum Gespräch. Du kannst deine Ideen verfeinern und erneut extrahieren.",
+      "transitionError": "Rückkehr zum Gespräch fehlgeschlagen. Bitte versuche es erneut."
+    }
+  },
+  "contentDialog": {
+    "readMode": "Lesemodus",
+    "writeMode": "Bearbeitungsmodus",
+    "playTTS": "Vorlesen",
+    "stopTTS": "Stoppen",
+    "maximize": "Maximieren",
+    "minimize": "Minimieren",
+    "writePlaceholder": "Inhalt eingeben...",
+    "words": "Wörter",
+    "analyzing": "Text wird analysiert...",
+    "viewContent": "Vollständigen Inhalt anzeigen",
+    "aiRewrite": "KI-Überarbeitung",
+    "synonyms": {
+      "error": "Fehler beim Laden der Synonyme",
+      "generated": "Synonyme generiert",
+      "hint": "Klicken Sie auf ein Wort, um Synonyme anzuzeigen",
+      "loaded": "Synonyme geladen",
+      "loading": "Lade Synonyme...",
+      "noSuggestions": "Keine Vorschläge gefunden",
+      "replaced": "Wort ersetzt",
+      "suggest": "Synonyme vorschlagen",
+      "title": "Synonyme"
+    },
+    "statsPanel": {
+      "title": "Textanalyse",
+      "subtitle": "Stilistische Hinweise",
+      "wordRepetitions": "Wortwiederholungen",
+      "noRepetitions": "Keine häufigen Wiederholungen",
+      "weakVerbs": "Schwache Verben",
+      "noWeakVerbs": "Keine schwachen Verben gefunden",
+      "fillerWords": "Füllwörter",
+      "noFillerWords": "Keine Füllwörter gefunden",
+      "sentenceLength": "Satzlänge",
+      "tooLong": "Zu lang (>40 Wörter)",
+      "tooShort": "Zu kurz (<5 Wörter)",
+      "allOptimal": "Alle Sätze optimal",
+      "totalSentences": "Gesamt",
+      "avgLength": "Durchschnitt",
+      "words": "Wörter",
+      "dialogues": "Dialoge",
+      "dialogueShare": "Dialog",
+      "dialoguePassages": "Passagen",
+      "highlightDialogues": "Dialoge hervorheben",
+      "hideDialogues": "Hervorhebung ausblenden",
+      "noDialogues": "Keine Dialoge gefunden"
+    },
+    "editContent": "Inhalt bearbeiten",
+    "openEditor": "Editor öffnen",
+    "analyse": "Analysieren",
+    "textAnalysis": "Textanalyse"
+  },
+  "conversation": {
+    "comingSoon": "Demnächst verfügbar",
+    "empty": "Noch kein Gespräch",
+    "placeholder": "Nachricht eingeben..."
+  }
+}

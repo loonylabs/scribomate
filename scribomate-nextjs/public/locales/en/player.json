@@ -1,0 +1,48 @@
+{
+  "player": {
+    "title": "Audiobook",
+    "back": "Back",
+    "controls": {
+      "play": "Play",
+      "pause": "Pause",
+      "previousChapter": "Previous chapter",
+      "nextChapter": "Next chapter",
+      "skipBack": "Skip back 15 seconds",
+      "skipForward": "Skip forward 15 seconds",
+      "menu": "Menu"
+    },
+    "tracklist": {
+      "title": "Chapters",
+      "chapter": "Chapter {{number}}",
+      "notVertonized": "Not yet generated",
+      "vertonize": "Generate audio",
+      "processing": "Generating…",
+      "loading": "Loading…",
+      "contentChanged": "Text changed since audio was generated"
+    },
+    "menu": {
+      "speed": "Speed",
+      "speedNormal": "Normal",
+      "volume": "Volume",
+      "sleepTimer": "Sleep timer",
+      "sleepTimerOff": "Off",
+      "sleepTimerMinutes": "{{minutes}} min",
+      "sleepTimerActive": "Stops in {{time}}"
+    },
+    "chapterCounter": "Chapter {{current}} of {{total}}",
+    "empty": {
+      "title": "No audio yet",
+      "description": "Generate audio for the first chapter to start your audiobook.",
+      "cta": "Generate first chapter"
+    },
+    "auth": {
+      "bannerTitle": "Google Drive connection expired",
+      "bannerDescription": "Please reconnect your Google Drive account so your audio files can be loaded again.",
+      "reconnect": "Reconnect"
+    },
+    "errors": {
+      "loadFailed": "Could not load audiobook",
+      "backToHome": "Back to home"
+    }
+  }
+}

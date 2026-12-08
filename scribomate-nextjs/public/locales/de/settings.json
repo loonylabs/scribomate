@@ -1,0 +1,605 @@
+{
+  "settings": {
+    "title": "Einstellungen",
+    "subtitle": "Verwalten Sie Ihr Konto, Einstellungen und mehr",
+    "account": {
+      "title": "Konto",
+      "manage": {
+        "title": "Konto",
+        "desc": "Verwalten Sie Ihr Konto und die Authentifizierung"
+      },
+      "preferences": {
+        "title": "Einstellungen",
+        "desc": "Passen Sie Ihre Anwendungserfahrung an"
+      },
+      "status": "Kontostatus",
+      "email": "E-Mail",
+      "displayName": "Anzeigename",
+      "signedIn": "Sie sind angemeldet",
+      "notSignedIn": "Sie sind derzeit nicht angemeldet",
+      "deleteWarning": "Das Löschen Ihres Kontos ist dauerhaft und kann nicht rückgängig gemacht werden."
+    },
+    "preferences": {
+      "privacy": "Datenschutz-Einstellungen",
+      "analyticsConsent": "Analyse-Einwilligung",
+      "analyticsDesc": "Hilf uns durch anonyme Nutzungsdaten zu verbessern",
+      "marketingConsent": "Marketing-Einwilligung",
+      "marketingDesc": "Erhalte Updates zu neuen Features und Angeboten",
+      "personalizedAds": "Personalisierte Werbung",
+      "personalizedAdsDesc": "Erlaube personalisierte Werbung basierend auf deiner Nutzung"
+    },
+    "billing": {
+      "title": "Abrechnung & Nutzung",
+      "credits": {
+        "title": "Abrechnung & Credits",
+        "desc": "Zeigen Sie Ihren aktuellen Plan und Credits an",
+        "creditsBalance": "Guthaben",
+        "remaining": "VERBLEIBEND",
+        "used": "VERBRAUCHT",
+        "loadError": "Guthabeninformationen konnten nicht geladen werden",
+        "usageTitle": "Detaillierte Nutzung",
+        "usageDesc": "Sehen Sie Ihren vollständigen Nutzungsverlauf mit detaillierten Informationen zu jeder Operation.",
+        "viewUsage": "Nutzungsverlauf ansehen",
+        "currentPlan": "Aktueller Plan",
+        "registeredAccount": "Registriertes Konto",
+        "unregisteredAccount": "Nicht registriert",
+        "registeredDesc": "Sie haben vollständigen Zugriff auf alle Funktionen mit Ihrem Guthaben.",
+        "unregisteredDesc": "Melden Sie sich an, um Credits zu erwerben und mit der Erstellung zu beginnen.",
+        "manageDesc": "Verwalten Sie Ihr Abonnement und verfolgen Sie Ihren Credit-Verbrauch"
+      },
+      "usage": {
+        "title": "Nutzungsverlauf",
+        "desc": "Verfolgen Sie Ihre Operationen und Nutzung"
+      },
+      "costAnalysis": {
+        "title": "Kostenanalyse",
+        "desc": "KI-Kosten pro Buch und Modul analysieren"
+      },
+      "orders": {
+        "title": "Bestellungen",
+        "loading": "Bestellungen werden geladen …",
+        "empty": "Noch keine Bestellungen.",
+        "credits": "Credits",
+        "includingTax": "davon Umsatzsteuer",
+        "refunded": "erstattet",
+        "notDelivered": "Die Bestellbestätigung konnte nicht per E-Mail zugestellt werden. Du kannst sie hier herunterladen.",
+        "download": "Bestellbestätigung herunterladen",
+        "withdrawal": "Widerrufsbelehrung & Formular"
+      }
+    },
+    "costAnalysis": {
+      "notice": "Die Kostenverfolgung ist für Operationen verfügbar, die nach dem Deployment des Context-Loggings durchgeführt wurden. Ältere Einträge erscheinen möglicherweise nicht.",
+      "selectBook": "Buch auswählen",
+      "choosePlaceholder": "— Buch auswählen —",
+      "placeholder": "Wähle oben ein Buch aus, um die Kostenaufschlüsselung zu sehen.",
+      "totalCredits": "Credits gesamt verbraucht",
+      "byModule": "Nach Modul (Wo?)",
+      "byOperation": "Nach Technologie (Was?)",
+      "breakdown": "Vollständige Aufschlüsselung"
+    },
+    "admin": {
+      "title": "Admin Dashboard",
+      "desc": "Partner, Provisionen und Auszahlungen verwalten",
+      "section": "Administration"
+    },
+    "legal": {
+      "title": "Rechtliche Informationen",
+      "desc": "AGB, Datenschutzerklärung und Impressum",
+      "terms": {
+        "title": "Allgemeine Geschäftsbedingungen",
+        "desc": "Unsere Nutzungsbedingungen und Widerrufsbelehrung",
+        "read": "AGB lesen"
+      },
+      "privacy": {
+        "title": "Datenschutzerklärung",
+        "desc": "Erfahren Sie, wie wir Ihre persönlichen Daten erfassen, verwenden und schützen",
+        "read": "Datenschutzerklärung lesen"
+      },
+      "imprint": {
+        "title": "Impressum",
+        "desc": "Unternehmensinformationen und rechtliche Details über Scribomate",
+        "view": "Impressum ansehen"
+      },
+      "privacyMatters": {
+        "title": "Ihr Datenschutz ist wichtig",
+        "desc": "Platzhalter – hier eigene Rechtstexte einsetzen."
+      }
+    },
+    "manage": "Verwalten",
+    "usageHistory": "Nutzungsverlauf",
+    "usageHistoryDesc": "Verfolgen Sie Ihre KI-Operationen und Credits-Nutzung. Alle Daten sind in Echtzeit und werden aktualisiert, sobald Sie Inhalte generieren.",
+    "usageHistoryError": "Laden des Nutzungsverlaufs fehlgeschlagen",
+    "badges": {
+      "new": "NEU",
+      "partner": "PARTNER",
+      "admin": "ADMIN"
+    },
+    "images": {
+      "title": "Bildergalerie",
+      "desc": "Generierte Bilder anzeigen und herunterladen",
+      "subtitle": "Deine generierten Bilder werden 180 Tage aufbewahrt",
+      "refresh": "Aktualisieren",
+      "totalImages": "Bilder gesamt",
+      "expiringSoon": "Bald ablaufend",
+      "retention": "Aufbewahrung",
+      "days": "Tage",
+      "booksWithImages": "Bücher",
+      "loadMore": "Mehr laden",
+      "showing": "Zeige {{count}} von {{total}}",
+      "allBooks": "Alle Bücher",
+      "download": "Herunterladen",
+      "details": "Details",
+      "noImages": "Noch keine Bilder",
+      "noImagesForBook": "Keine Bilder für dieses Buch",
+      "noImagesHint": "Generiere Protagonist- oder Abschnittsbilder in deinen Büchern, um sie hier zu sehen.",
+      "type": {
+        "character": "Charakter",
+        "section": "Abschnitt"
+      },
+      "source": {
+        "uploaded": "Hochgeladen",
+        "generated": "Generiert"
+      }
+    },
+    "audio": {
+      "download": "Herunterladen",
+      "rename": "Umbenennen",
+      "delete": "Löschen"
+    },
+    "media": {
+      "title": "Mediengalerie",
+      "desc": "Generierte Bilder und Videos verwalten",
+      "subtitle": "Verwalte deine generierten Bilder und Videos",
+      "refresh": "Aktualisieren",
+      "tabImages": "Bilder",
+      "tabAudio": "Audio",
+      "tabVideos": "Videos",
+      "errorImages": "Bilder konnten nicht geladen werden",
+      "errorVideos": "Videos konnten nicht geladen werden",
+      "filterAll": "Alle"
+    },
+    "videos": {
+      "loadMore": "Mehr laden",
+      "showing": "Zeige {{count}} von {{total}}",
+      "noVideos": "Noch keine Videos",
+      "noVideosForBook": "Keine Videos für dieses Buch",
+      "noVideosHint": "Lade Videos hoch oder generiere sie in deinen Büchern, um sie hier zu sehen.",
+      "deleteTitle": "Video löschen",
+      "deleteMessage": "Das Video wird dauerhaft aus deinem Speicher gelöscht. Diese Aktion kann nicht rückgängig gemacht werden.",
+      "download": "Herunterladen",
+      "details": "Details",
+      "delete": "Löschen",
+      "detailsTitle": "Video-Details",
+      "book": "Buch",
+      "type": {
+        "uploaded": "Hochgeladen",
+        "moment": "Moment",
+        "story": "Video-Export",
+        "video": "Video"
+      },
+      "created": "Erstellt",
+      "duration": "Dauer",
+      "fileSize": "Dateigröße",
+      "aspectRatio": "Seitenverhältnis",
+      "scope": "Bereich",
+      "scopeGlobal": "Global",
+      "scopeBook": "Buch",
+      "willDelete": "Wird gelöscht",
+      "deleteGDrive": "Videodatei aus Google Drive",
+      "deleteRecord": "Export-Eintrag",
+      "usagesTitle": "Timeline-Verwendungen ({{count}})",
+      "usagesHint": "Ausgewählte Clips werden aus der Timeline entfernt.",
+      "clipCount": "{{count}} Clip(s)",
+      "confirmDelete": "Endgültig löschen",
+      "typeLabel": "Typ",
+      "format": "Format"
+    },
+    "referrals": {
+      "title": "Empfehlungsprogramm",
+      "desc": "Teile Scribomate und verdiene Credits",
+      "pageTitle": "Empfehlungsprogramm",
+      "pageSubtitle": "Teile Scribomate mit Freunden und verdiene Credits",
+      "howItWorks": "So funktioniert's",
+      "step1Title": "Teile deinen Code",
+      "step1Desc": "Erstelle deinen einzigartigen Empfehlungscode und teile ihn mit Freunden",
+      "step2Title": "Sie erhalten 15% Rabatt",
+      "step2Desc": "Deine Freunde sparen 15% bei ihrem ersten Credit-Kauf",
+      "step3Title": "Du verdienst 15%",
+      "step3Desc": "Erhalte 15% der gekauften Credits als Bonus",
+      "firstPurchaseOnly": "Empfehlungscodes können nur für den ersten Kauf des Käufers verwendet werden. Du kannst deinen eigenen Code nicht verwenden.",
+      "yourCode": "Dein Empfehlungscode",
+      "shareThisCode": "Teile diesen Code",
+      "discountLabel": "Käufer-Rabatt",
+      "yourRewardLabel": "Deine Belohnung",
+      "noCodeYet": "Noch kein Empfehlungscode",
+      "createCodeDesc": "Erstelle deinen Code, um Credits durch Empfehlungen zu verdienen",
+      "customCodeLabel": "Eigener Code (Optional)",
+      "customCodeHint": "4-20 alphanumerische Zeichen. Leer lassen für automatisch generierten Code.",
+      "createButton": "Code erstellen",
+      "generateCode": "Code generieren",
+      "chooseCustom": "Eigenen Code wählen",
+      "statistics": "Deine Statistiken",
+      "totalReferrals": "Gesamt Empfehlungen",
+      "creditsEarned": "Verdiente Credits",
+      "rewardsHistory": "Belohnungsverlauf",
+      "referralReward": "Empfehlungsbelohnung",
+      "noRewardsYet": "Noch keine Belohnungen. Teile deinen Code, um zu verdienen!",
+      "copied": "Code in Zwischenablage kopiert!",
+      "copyError": "Kopieren fehlgeschlagen",
+      "createSuccess": "Empfehlungscode erstellt!",
+      "createError": "Code konnte nicht erstellt werden",
+      "loadError": "Empfehlungsdaten konnten nicht geladen werden"
+    }
+  },
+  "profile": {
+    "accountActions": "Kontoaktionen",
+    "signOut": "Abmelden",
+    "deleteAccount": "Konto löschen",
+    "signOutConfirmTitle": "Abmelden",
+    "signOutConfirmMessage": "Sind Sie sicher, dass Sie sich abmelden möchten?",
+    "deleteAccountConfirmMessage": "Sind Sie sicher, dass Sie Ihr Konto löschen möchten? Diese Aktion kann nicht rückgängig gemacht werden. Alle Ihre Bücher und Daten werden dauerhaft gelöscht.",
+    "signingOut": "Abmelden...",
+    "deleting": "Löschen...",
+    "signingIn": "Anmelden...",
+    "accountDeleted": "Konto erfolgreich gelöscht",
+    "deleteError": "Konto konnte nicht gelöscht werden",
+    "signInError": "Anmeldung fehlgeschlagen",
+    "signOutError": "Abmeldung fehlgeschlagen"
+  },
+  "quota": {
+    "creditsUsed": "Verbrauchte Credits",
+    "creditsLeft": "Verbleibende Credits",
+    "creditsRequired": "Benötigte Credits",
+    "unit": "Credits"
+  },
+  "usage": {
+    "operationType": {
+      "llmCall": "KI-Anfrage",
+      "tts": "Text-zu-Sprache",
+      "imageGen": "Bildgenerierung",
+      "pdfExport": "PDF-Export",
+      "other": "Sonstiges"
+    },
+    "model": {
+      "pdfExport": "PDF-Export",
+      "tts": "Text-zu-Sprache",
+      "imageGen": "Bildgenerierung",
+      "other": "Intern",
+      "unknown": "Unbekannt"
+    },
+    "columnModelTier": "Modell-Stufe",
+    "tier": {
+      "superBudget": "Preiswert",
+      "allround": "Allround",
+      "premium": "Premium"
+    }
+  },
+  "judy": {
+    "name": "Judy",
+    "welcome": {
+      "title": "Willkommen bei Scribomate! 🦊",
+      "content": "Hey! Ich bin Judy, deine kreative Begleiterin.\n\nStarte dein erstes Buch — ich zeige dir gleich, wo du klicken kannst, und begleite dich durch die ersten Schritte!",
+      "cta": "Verstanden",
+      "dismiss": "Tipps nicht mehr anzeigen"
+    },
+    "modelSelector": {
+      "title": "KI-Modell Tipp",
+      "content": "Wähle dein KI-Modell für unterschiedliche Ergebnisse:\n\n• **Flash**: Schnell & günstig\n• **Pro**: Höhere Qualität (empfohlen)\n\nProbiere verschiedene Modelle aus, um zu sehen, was am besten funktioniert!",
+      "cta": "Verstanden"
+    },
+    "errorEmptyInput": {
+      "title": "Ups!",
+      "content": "Ich brauche etwas mehr zum Arbeiten. Wie wäre es mit:\n\n\"Ein Detektiv, der einen Cold Case in einer Kleinstadt löst\"",
+      "cta": "Dieses Beispiel verwenden",
+      "dismiss": "Ich schreibe selbst"
+    },
+    "whiteboardStuck": {
+      "title": "Kommst du nicht weiter?",
+      "content": "Kein Problem! Nutze die Schnellaktionen für Inspiration:\n\n• Einen Charakter entwickeln\n• Eine Wendung einbauen\n• Einen Schauplatz beschreiben",
+      "cta": "Zeig mir",
+      "dismiss": "Ich schaff das"
+    },
+    "whiteboardCompletion": {
+      "title": "Tolles Gespräch!",
+      "content": "Ich habe deine Charaktere, Schauplätze und Handlungselemente extrahiert.\n\nSie sind bereit für den Book Creator!",
+      "cta": "Ideen ansehen",
+      "dismiss": "Weiter chatten"
+    },
+    "modeSelectionFirstVisit": {
+      "title": "Welchen Weg wählen? ✨",
+      "content": "Für Kinderbücher empfehlen wir **Mira Cards** — sammle täglich Karten und mache daraus personalisierte Geschichten!\n\nWhiteboard eignet sich besser, wenn du schon eine grobe Idee hast und diese ausarbeiten möchtest.",
+      "cta": "Verstanden"
+    },
+    "sectionDraftStart": {
+      "title": "Hier passiert die Magie!",
+      "content": "Der Entwurf-Schritt generiert deinen eigentlichen Story-Inhalt.\n\nDie KI schreibt basierend auf deinen Beats, Charakteren und der Handlung.\n\nDas kann einen Moment dauern - gute Geschichten brauchen Zeit!",
+      "cta": "Verstanden"
+    },
+    "tours": {
+      "whiteboard": {
+        "step1": {
+          "title": "Willkommen im Whiteboard!",
+          "content": "Dies ist dein kreativer Brainstorming-Bereich.\n\nTippe deine Story-Idee in das Eingabefeld."
+        },
+        "step2": {
+          "title": "Schnellaktionen",
+          "content": "Dir fällt nichts ein? Nutze diese Shortcuts!\n\nSie helfen dir, Charaktere, Handlung und Konflikte zu entwickeln."
+        },
+        "step3": {
+          "title": "Nachricht senden",
+          "content": "Klicke auf Senden, um das Gespräch zu starten.\n\nTipp: Mit der Enter-Taste sendest du noch schneller!"
+        },
+        "step4": {
+          "title": "Fortschritt verfolgen",
+          "content": "Diese Anzeige zeigt, wie bereit deine Ideen für die Extraktion sind.\n\nChatte weiter, bis mindestens 50% erreicht sind!"
+        },
+        "step5": {
+          "title": "Ideen extrahieren",
+          "content": "Wenn du genug Ideen hast, nutze diesen Button zum Extrahieren.\n\nDeine Ideen sind dann im Book Creator verfügbar!"
+        },
+        "completionTitle": "Du bist startklar!",
+        "completion": "Super! Du weißt jetzt, wie das Whiteboard funktioniert.\n\nTipp: Je mehr Details du teilst, desto besser kann die KI dir helfen!"
+      },
+      "bookCreator": {
+        "step1": {
+          "title": "Willkommen im Book Creator!",
+          "content": "Baue dein Buch Schritt für Schritt!\n\nWähle zunächst die Art von Buch, die du erstellen möchtest."
+        },
+        "step2": {
+          "title": "Wähle ein Genre",
+          "content": "Beschreibe deine Vision oder lass das Feld leer für Vorschläge.\n\nKlicke auf Generieren und wähle dann eine Option!"
+        },
+        "step3": {
+          "title": "Bestimme das Setting",
+          "content": "Wo spielt deine Geschichte?\n\nDas Setting erschafft die Atmosphäre und Welt für deine Charaktere."
+        },
+        "step4": {
+          "title": "Wähle deine Zielgruppe",
+          "content": "Für wen ist dein Buch?\n\nDas hilft, Sprache und Themen auf deine Leser abzustimmen."
+        },
+        "step5": {
+          "title": "Wähle die Erzählperspektive",
+          "content": "Ich-Erzähler, dritte Person oder etwas anderes?\n\nDie Erzählperspektive prägt, wie Leser deine Geschichte erleben."
+        },
+        "step6": {
+          "title": "Definiere deinen Stil",
+          "content": "Poetisch, humorvoll, spannend?\n\nDein Schreibstil gibt den Ton für das gesamte Buch vor."
+        },
+        "step7": {
+          "title": "Erschaffe Charaktere",
+          "content": "Füge die Personen (oder Wesen!) hinzu, die deine Geschichte antreiben.\n\nDu kannst hier mehrere Charaktere hinzufügen!"
+        },
+        "step8": {
+          "title": "Gestalte die Handlung",
+          "content": "Was passiert in deiner Geschichte?\n\nDie Handlung ist das Rückgrat, das alles zusammenhält."
+        },
+        "step9": {
+          "title": "Plane deine Kapitel",
+          "content": "Unterteile deine Geschichte in Kapitel oder Abschnitte.\n\nDu kannst hier mehrere Abschnitte hinzufügen!"
+        },
+        "step10": {
+          "title": "Überprüfe dein Buch",
+          "content": "Fast geschafft! Überprüfe alle deine Entscheidungen.\n\nWenn du bereit bist, geht es weiter zum Section Creator!"
+        },
+        "completionTitle": "Bereit zum Schreiben!",
+        "completion": "Deine Buchstruktur ist vollständig!\n\nGehe zum Section Creator, um deine Kapitel zum Leben zu erwecken."
+      },
+      "sectionCreator": {
+        "step1": {
+          "title": "Willkommen im Section Creator!",
+          "content": "Hier erweckst du deine Kapitel zum Leben!\n\nGute Nachricht: Du musst hier nichts tippen. Klick einfach auf Generieren und lass die KI Story Beats für dich zaubern!"
+        },
+        "step2": {
+          "title": "Jetzt passiert die Magie!",
+          "content": "Die KI verwandelt deine Beats in fließende Erzählung.\n\nDas kann einen Moment dauern - gute Geschichten brauchen Zeit!"
+        },
+        "step3": {
+          "title": "Zeit für Feedback!",
+          "content": "Die KI analysiert deinen Entwurf und gibt dir konstruktive Tipps.\n\nSo wird dein Text noch besser!"
+        },
+        "step4": {
+          "title": "Fast geschafft!",
+          "content": "Erstelle eine Zusammenfassung deines Kapitels.\n\nDas hilft der KI, den roten Faden für die nächsten Kapitel im Blick zu behalten."
+        },
+        "completionTitle": "Toll gemacht!",
+        "completion": "Du kennst jetzt den Section Creator Workflow.\n\nWiederhole diese Schritte für jedes Kapitel - ich bin immer hier, wenn du Hilfe brauchst!"
+      },
+      "skip": "Tour überspringen",
+      "continue": "Weiter",
+      "gotIt": "Verstanden!",
+      "stepOf": "Schritt {{current}} von {{total}}"
+    },
+    "settings": {
+      "title": "Judy Assistent",
+      "description": "Zeige kontextuelle Tipps und geführte Touren von Judy",
+      "tipsEnabled": "Judy anzeigen",
+      "tipsDescription": "Zeigt Judy mit Tipps und geführten Touren beim Schreiben.",
+      "enabled": "Tipps aktiviert",
+      "disabled": "Tipps deaktiviert"
+    },
+    "manual": {
+      "title": "Wie kann ich helfen?",
+      "content": "Ich bin Judy, deine kreative Assistentin. Klick mich jederzeit an, wenn du Hilfe brauchst!",
+      "features": {
+        "whiteboard": "Nutze das Whiteboard zum Brainstormen",
+        "bookCreator": "Strukturiere dein Buch im Book Creator",
+        "sectionCreator": "Schreibe Kapitel im Section Creator"
+      }
+    },
+    "help": {
+      "title": "Wie kann ich helfen?",
+      "close": "Schließen",
+      "restartTour": {
+        "title": "Tour wiederholen",
+        "description": "Starte die Einführung für diese Seite erneut"
+      },
+      "tipForThisPage": {
+        "title": "Tipp für diese Seite",
+        "description": "Den letzten Hinweis nochmal anzeigen"
+      },
+      "disableTips": {
+        "title": "Tipps deaktivieren",
+        "description": "Judy zeigt keine Tipps mehr automatisch"
+      },
+      "contactSupport": {
+        "title": "Support kontaktieren",
+        "description": "Hilfe von unserem Team erhalten"
+      }
+    },
+    "faq": {
+      "title": "Häufige Fragen",
+      "back": "Zurück"
+    },
+    "showMe": "Zeigs mir",
+    "notNow": "Später",
+    "aria": {
+      "openButton": "Judy Assistentin öffnen",
+      "closeButton": "Judy schließen",
+      "fox": "Fuchs"
+    }
+  },
+  "admin": {
+    "title": "Admin Dashboard",
+    "subtitle": "Empfehlungspartner und Provisionen verwalten",
+    "overview": "Übersicht",
+    "management": "Verwaltung",
+    "manage": "Verwalten",
+    "loadError": "Fehler beim Laden der Admin-Daten",
+    "stats": {
+      "totalPartners": "Gesamt Partner",
+      "pendingBetaUsers": "Beta ausstehend",
+      "pendingApproval": "Ausstehende Genehmigung",
+      "pendingCommissions": "Ausstehende Provisionen",
+      "readyForPayout": "Bereit zur Auszahlung"
+    },
+    "demoBooks": {
+      "title": "Demo-Bücher",
+      "desc": "Öffentliche Bücher für die Startseite verwalten"
+    },
+    "coupons": {
+      "title": "Gutscheine",
+      "desc": "Rabattcodes und Empfehlungsbelohnungen verwalten",
+      "subtitle": "Rabattcodes und Empfehlungsbelohnungen verwalten",
+      "addNew": "Gutschein erstellen",
+      "search": "Suche nach Code, E-Mail oder Beschreibung...",
+      "filterAllTypes": "Alle Typen",
+      "filterUser": "Benutzer-Codes",
+      "filterAdmin": "Admin-Codes",
+      "filterAllStatus": "Alle Status",
+      "filterActive": "Aktiv",
+      "filterInactive": "Inaktiv",
+      "createTitle": "Neuen Gutschein erstellen",
+      "editTitle": "Gutschein bearbeiten",
+      "codeLabel": "Code",
+      "typeLabel": "Typ",
+      "discountLabel": "Rabatt %",
+      "creditsLabel": "Credits-Betrag",
+      "referrerCreditLabel": "Empfehler-Credit %",
+      "maxUsesLabel": "Maximale Nutzungen",
+      "maxUsesPerUserLabel": "Max. Nutzungen pro Benutzer",
+      "expiresLabel": "Läuft ab am",
+      "descriptionLabel": "Beschreibung",
+      "firstPurchaseOnly": "Nur Erstkauf",
+      "isActive": "Aktiv",
+      "codeRequired": "Code ist erforderlich",
+      "discountRequired": "Rabatt-Prozent ist erforderlich",
+      "creditsRequired": "Credits-Betrag ist erforderlich",
+      "createSuccess": "Gutschein erfolgreich erstellt",
+      "updateSuccess": "Gutschein erfolgreich aktualisiert",
+      "loadError": "Fehler beim Laden der Gutscheine",
+      "noCoupons": "Keine Gutscheine gefunden",
+      "noCouponsDesc": "Erstellen Sie Ihren ersten Gutschein",
+      "deactivateTitle": "Gutschein deaktivieren",
+      "deactivateMessage": "Sind Sie sicher, dass Sie diesen Gutschein deaktivieren möchten?",
+      "deactivateSuccess": "Gutschein deaktiviert"
+    },
+    "partners": {
+      "title": "Partner",
+      "desc": "Empfehlungspartner und Genehmigungen verwalten",
+      "subtitle": "Affiliate- und Influencer-Partnerschaften verwalten",
+      "addNew": "Partner hinzufügen",
+      "search": "Suche nach Name oder E-Mail...",
+      "filterAll": "Alle Status",
+      "filterPending": "Ausstehend",
+      "filterApproved": "Genehmigt",
+      "filterSuspended": "Gesperrt",
+      "filterTerminated": "Beendet",
+      "loadError": "Fehler beim Laden der Partner",
+      "noPartners": "Keine Partner gefunden",
+      "noPartnersDesc": "Erstellen Sie Ihren ersten Empfehlungspartner",
+      "createTitle": "Neuen Partner erstellen",
+      "selectUser": "Registrierten Benutzer auswählen",
+      "searchUser": "Suche nach E-Mail oder Name...",
+      "noUsersFound": "Keine Benutzer gefunden",
+      "userMustRegister": "Benutzer muss zuerst in der App registriert sein",
+      "name": "Partnername",
+      "commission": "Provision %",
+      "approveTitle": "Partner genehmigen",
+      "approveMessage": "Sind Sie sicher, dass Sie diesen Partner genehmigen möchten? Er kann dann Provisionen verdienen.",
+      "approveSuccess": "Partner erfolgreich genehmigt",
+      "approveError": "Fehler beim Genehmigen des Partners",
+      "suspendTitle": "Partner sperren",
+      "suspendMessage": "Sind Sie sicher, dass Sie diesen Partner sperren möchten? Er kann dann keine Provisionen mehr verdienen.",
+      "suspendSuccess": "Partner gesperrt",
+      "suspendError": "Fehler beim Sperren des Partners",
+      "createSuccess": "Partner erfolgreich erstellt",
+      "createValidation": "Name ist erforderlich"
+    },
+    "commissions": {
+      "title": "Provisionen",
+      "subtitle": "Partner-Provisionen prüfen und genehmigen",
+      "desc": "Partner-Provisionen prüfen und genehmigen",
+      "filterAll": "Alle Status",
+      "filterPending": "Ausstehend",
+      "filterApproved": "Genehmigt",
+      "filterRejected": "Abgelehnt",
+      "filterPaid": "Bezahlt",
+      "noCommissions": "Keine Provisionen gefunden"
+    },
+    "payouts": {
+      "title": "Auszahlungen",
+      "subtitle": "Auszahlungen bearbeiten und verfolgen",
+      "desc": "Partner-Auszahlungsanträge bearbeiten",
+      "filterAll": "Alle Status",
+      "filterPending": "Ausstehend",
+      "filterProcessing": "In Bearbeitung",
+      "filterCompleted": "Abgeschlossen",
+      "filterFailed": "Fehlgeschlagen",
+      "noPayouts": "Keine Auszahlungen gefunden"
+    },
+    "betaUsers": {
+      "title": "Beta-Nutzer",
+      "subtitle": "Beta-Zugang für registrierte Nutzer verwalten",
+      "desc": "Beta-Zugang für registrierte Nutzer verwalten",
+      "searchPlaceholder": "Nach E-Mail oder Name suchen...",
+      "approve": "Genehmigen",
+      "filterAll": "Alle",
+      "filterPending": "Ausstehend",
+      "filterApproved": "Genehmigt"
+    },
+    "audioAssets": {
+      "title": "Audio Assets",
+      "desc": "SFX & Musik für die Timeline generieren und verwalten"
+    },
+    "accessDenied": "Zugriff verweigert",
+    "accessDeniedDesc": "Du hast keine Berechtigung, diese Seite aufzurufen. Admin-Rechte sind erforderlich.",
+    "cms": {
+      "title": "Content-Verwaltung",
+      "desc": "Kanäle verwalten und Bücher für die öffentliche Entdeckung zuweisen.",
+      "description": "Kanäle verwalten und Bücher für die öffentliche Entdeckung zuweisen.",
+      "noteTitle": "Hinweis:",
+      "noteText": "Bücher, die aktiven Kanälen zugewiesen sind, sind öffentlich sichtbar. Schalte den aktiven Status um, um die Sichtbarkeit des Kanals zu steuern. Nutze das Featured-Flag, um Bücher auf der Landingpage hervorzuheben.",
+      "deactivate": "Deaktivieren",
+      "editLinks": "Plattform-Links",
+      "booksInChannel": "Bücher in diesem Kanal",
+      "addBook": "Buch hinzufügen",
+      "noChannelBooks": "Diesem Kanal wurden noch keine Bücher zugewiesen.",
+      "platformLinks": "Kanal-Plattform-Links",
+      "channelUpdated": "Kanal aktualisiert",
+      "editBook": "Buchzuweisung bearbeiten",
+      "featured": "Auf der Landingpage hervorheben",
+      "featuredHint": "Dieses Buch prominent auf der Landingpage anzeigen",
+      "bookUpdated": "Buch aktualisiert"
+    }
+  }
+}

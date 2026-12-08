@@ -1,0 +1,47 @@
+{
+  "storyReader": {
+    "tabs": {
+      "info": "Info",
+      "export": "Export"
+    },
+    "topbar": {
+      "home": "Start",
+      "listen": "Anhören"
+    },
+    "untitled": "Ohne Titel",
+    "modeBadge": "Mira Cards",
+    "meta": {
+      "chapters": "Kapitel",
+      "words": "Wörter",
+      "readingTime": "Lesezeit",
+      "ageGroup": "Altersgruppe",
+      "readingTimeUnit": "Min"
+    },
+    "nav": {
+      "previous": "Vorheriges",
+      "next": "Nächstes"
+    },
+    "empty": {
+      "noChapters": "(Noch keine Kapitel vorhanden.)",
+      "noContent": "(Noch kein Inhalt für dieses Kapitel.)"
+    },
+    "info": {
+      "seed": "Die Idee",
+      "protagonist": "Held / Heldin",
+      "regenerate": "Neue Geschichte erstellen",
+      "regenerateConfirmTitle": "Neue Geschichte erstellen?",
+      "regenerateConfirmMessage": "Die aktuelle Geschichte bleibt erhalten. Du landest beim Modus-Picker für ein neues Buch.",
+      "regenerateConfirmAction": "Neue Geschichte"
+    },
+    "modeName": {
+      "classic": "Klassisch",
+      "tonight": "Heute Abend",
+      "cards": "Karten-Ritual",
+      "builder": "Karten-Baukasten"
+    },
+    "errors": {
+      "loadFailedTitle": "Geschichte konnte nicht geladen werden.",
+      "backToHome": "Zur Startseite"
+    }
+  }
+}

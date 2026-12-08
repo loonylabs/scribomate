@@ -1,0 +1,457 @@
+{
+  "version": 1,
+  "lastUpdated": "2026-05-26",
+  "feature": "mira-cards",
+  "pitches": [
+    {
+      "id": "lina-dragon-laugh",
+      "ageRange": {
+        "min": 4,
+        "max": 8
+      },
+      "durationMin": 8,
+      "tone": "violet",
+      "mood": "mut",
+      "requires": {
+        "hero": "hero-dragon-borian",
+        "setting": "setting-echo-wood",
+        "conflict": "conflict-lost-laugh"
+      },
+      "i18n": {
+        "de": {
+          "title": "Borian und das verlorene Lachen im Echo-Wald",
+          "blurb": "Ein schüchterner Drache, ein Wald voller Echos und ein Lachen, das eben noch da war."
+        },
+        "en": {
+          "title": "Borian and the misplaced laughter in the Echo Wood",
+          "blurb": "A shy dragon, a wood full of echoes, a laughter that was here a moment ago."
+        }
+      }
+    },
+    {
+      "id": "mortimer-library-name",
+      "ageRange": {
+        "min": 3,
+        "max": 9
+      },
+      "durationMin": 5,
+      "tone": "amber",
+      "mood": "gemütlich",
+      "requires": {
+        "hero": "hero-mole-mortimer",
+        "setting": "setting-library-under-hill",
+        "conflict": "conflict-forgotten-name"
+      },
+      "i18n": {
+        "de": {
+          "title": "Mortimer und das Buch, das seinen Namen vergaß",
+          "blurb": "Ein Maulwurf mit Brille, eine Bibliothek tief unter dem Berg, ein Name, der auf der Zungenspitze ruht."
+        },
+        "en": {
+          "title": "Mortimer and the book that forgot its name",
+          "blurb": "A spectacled mole, a library deep beneath the hill, a name resting on the tip of the tongue."
+        }
+      }
+    },
+    {
+      "id": "pim-lantern-winter",
+      "ageRange": {
+        "min": 3,
+        "max": 9
+      },
+      "durationMin": 5,
+      "tone": "amber",
+      "mood": "gemütlich",
+      "requires": {
+        "hero": "hero-firefly-pim",
+        "setting": "setting-lantern-workshop",
+        "conflict": "conflict-cold-winter-day"
+      },
+      "i18n": {
+        "de": {
+          "title": "Pim und der kälteste Wintertag in der Laternenwerkstatt",
+          "blurb": "Ein winziges Glühwürmchen, ein leerer Holzschuppen, eine Werkstatt voller Papier-Monde."
+        },
+        "en": {
+          "title": "Pim and the coldest winter day at the lantern workshop",
+          "blurb": "One tiny firefly, an empty woodshed, a workshop full of paper-moons."
+        }
+      }
+    },
+    {
+      "id": "borian-library-name",
+      "ageRange": {
+        "min": 4,
+        "max": 8
+      },
+      "durationMin": 7,
+      "tone": "red",
+      "mood": "mut",
+      "requires": {
+        "hero": "hero-dragon-borian",
+        "setting": "setting-library-under-hill",
+        "conflict": "conflict-forgotten-name"
+      },
+      "i18n": {
+        "de": {
+          "title": "Borian und der Name, der sich zwischen zwei Seiten versteckt",
+          "blurb": "Ein Drache, viel zu groß für eine Bibliothek, und ein Name, der auf einer Buchseite zwischen zwei Worten wartet."
+        },
+        "en": {
+          "title": "Borian and the name that hides between two pages",
+          "blurb": "A dragon far too large for a library, and a name waiting between two words on a single page."
+        }
+      }
+    },
+    {
+      "id": "mara-star-atelier-runaway",
+      "ageRange": {
+        "min": 6,
+        "max": 10
+      },
+      "durationMin": 10,
+      "tone": "cyan",
+      "mood": "abenteuer",
+      "requires": {
+        "hero": "hero-astronaut-mara",
+        "setting": "setting-star-atelier",
+        "conflict": "conflict-runaway-shadow"
+      },
+      "i18n": {
+        "de": {
+          "title": "Mara und der Schatten, der die Milchstraße aufkehrte",
+          "blurb": "Eine Astronautin im Pyjama, ein Atelier voller frisch zugeschnittener Sterne, ein Schatten, der dringend reden möchte."
+        },
+        "en": {
+          "title": "Mara and the shadow that swept up the Milky Way",
+          "blurb": "An astronaut in pyjamas, an atelier of freshly cut stars, a shadow rather wanting a word."
+        }
+      }
+    },
+    {
+      "id": "wim-moonharbour-lullaby",
+      "ageRange": {
+        "min": 4,
+        "max": 8
+      },
+      "durationMin": 8,
+      "tone": "violet",
+      "mood": "mut",
+      "requires": {
+        "hero": "hero-wizard-wim",
+        "setting": "setting-moonharbour",
+        "conflict": "conflict-stolen-lullaby"
+      },
+      "i18n": {
+        "de": {
+          "title": "Wim und die Diebin der Schlaflieder am Mondhafen",
+          "blurb": "Ein müder Magier, ein Hafen voller Papierboote, eine Diebin auf Zehenspitzen mit fremden Melodien in der Tasche."
+        },
+        "en": {
+          "title": "Wim and the thief of lullabies at Moonharbour",
+          "blurb": "A weary magician, a harbour full of paper boats, a thief on tiptoe with borrowed tunes in her pocket."
+        }
+      }
+    },
+    {
+      "id": "senna-frost-river-stuck-door",
+      "ageRange": {
+        "min": 4,
+        "max": 8
+      },
+      "durationMin": 7,
+      "tone": "mint",
+      "mood": "wunder",
+      "requires": {
+        "hero": "hero-unicorn-senna",
+        "setting": "setting-frost-river",
+        "conflict": "conflict-stuck-door"
+      },
+      "i18n": {
+        "de": {
+          "title": "Senna und die verschlossene Tür im Frost",
+          "blurb": "Vier silberne Hufeisen am Einhorn, ein eisgebanntes Schloss, drei Schlüssel — und keiner möchte passen."
+        },
+        "en": {
+          "title": "Senna and the locked door inside the frost",
+          "blurb": "Four silver shoes on a unicorn, an ice-bound lock, three keys — not one inclined to fit."
+        }
+      }
+    },
+    {
+      "id": "nuru-singing-gorge-laugh",
+      "ageRange": {
+        "min": 6,
+        "max": 10
+      },
+      "durationMin": 10,
+      "tone": "cyan",
+      "mood": "abenteuer",
+      "requires": {
+        "hero": "hero-snow-leopard-nuru",
+        "setting": "setting-singing-gorge",
+        "conflict": "conflict-lost-laugh"
+      },
+      "i18n": {
+        "de": {
+          "title": "Nuru und die Brücke aus Lachen über der singenden Schlucht",
+          "blurb": "Ein stiller Schneeleopard, eine Schlucht voller Töne, ein Lachen, das wieder gelernt werden will."
+        },
+        "en": {
+          "title": "Nuru and the bridge of laughter above the Singing Gorge",
+          "blurb": "A silent snow leopard, a gorge of notes, a laughter that wants to be learned again."
+        }
+      }
+    },
+    {
+      "id": "finn-cloud-castle-storm",
+      "ageRange": {
+        "min": 4,
+        "max": 8
+      },
+      "durationMin": 7,
+      "tone": "orange",
+      "mood": "lustig",
+      "requires": {
+        "hero": "hero-pirate-finn",
+        "setting": "setting-cloud-castle",
+        "conflict": "conflict-storm-at-door"
+      },
+      "i18n": {
+        "de": {
+          "title": "Finn und der höfliche Sturm an der Wolken-Burg",
+          "blurb": "Ein Pirat im Regenmantel, eine Burg, die nur freitags zu Hause ist, ein Sturm mit sehr nassen Stiefeln."
+        },
+        "en": {
+          "title": "Finn and the polite storm at the Cloud Castle",
+          "blurb": "A pirate in a raincoat, a castle in only on Fridays, a storm with extremely wet boots."
+        }
+      }
+    },
+    {
+      "id": "mortimer-frost-river-quarrel",
+      "ageRange": {
+        "min": 4,
+        "max": 8
+      },
+      "durationMin": 7,
+      "tone": "green",
+      "mood": "gemütlich",
+      "requires": {
+        "hero": "hero-mole-mortimer",
+        "setting": "setting-frost-river",
+        "conflict": "conflict-quarrel"
+      },
+      "i18n": {
+        "de": {
+          "title": "Mortimer und der Streit, der nicht über die Brücke wollte",
+          "blurb": "Ein vereister Bach, zwei Freunde, eine Decke, unter der nur einer Platz hat."
+        },
+        "en": {
+          "title": "Mortimer and the quarrel that wouldn't cross the bridge",
+          "blurb": "A frozen brook, two friends, a blanket built for one."
+        }
+      }
+    },
+    {
+      "id": "mortimer-frost-storm",
+      "ageRange": {
+        "min": 4,
+        "max": 9
+      },
+      "durationMin": 7,
+      "tone": "amber",
+      "mood": "gemütlich",
+      "requires": {
+        "hero": "hero-mole-mortimer",
+        "setting": "setting-frost-river",
+        "conflict": "conflict-storm-at-door"
+      },
+      "i18n": {
+        "de": {
+          "title": "Mortimer und der höfliche Sturm am Frostfluss",
+          "blurb": "Ein lesender Maulwurf in seiner Höhle, ein klopfender Sturm mit nassen Schuhen, ein vereister Fluss vor der Tür."
+        },
+        "en": {
+          "title": "Mortimer and the polite storm by the frost river",
+          "blurb": "A reading mole in his burrow, a knocking storm with wet boots, a frozen river outside the door."
+        }
+      }
+    },
+    {
+      "id": "pim-library-forgotten",
+      "ageRange": {
+        "min": 3,
+        "max": 8
+      },
+      "durationMin": 6,
+      "tone": "amber",
+      "mood": "still",
+      "requires": {
+        "hero": "hero-firefly-pim",
+        "setting": "setting-library-under-hill",
+        "conflict": "conflict-forgotten-name"
+      },
+      "i18n": {
+        "de": {
+          "title": "Pim und das Buch, dessen Titel fehlt",
+          "blurb": "Ein winziges Glühwürmchen im Lampenschein, eine Bibliothek tief im Berg, ein Name, der zwischen zwei Seiten schläft."
+        },
+        "en": {
+          "title": "Pim and the book whose title is missing",
+          "blurb": "A tiny firefly in the lantern-light, a library deep beneath the hill, a name asleep between two pages."
+        }
+      }
+    },
+    {
+      "id": "filu-echo-wood-path",
+      "ageRange": {
+        "min": 4,
+        "max": 9
+      },
+      "durationMin": 7,
+      "tone": "orange",
+      "mood": "abenteuer",
+      "requires": {
+        "hero": "hero-fox-filu",
+        "setting": "setting-echo-wood",
+        "conflict": "conflict-lost-path"
+      },
+      "i18n": {
+        "de": {
+          "title": "Filu und der Weg, der sich versteckte",
+          "blurb": "Ein neugieriger Fuchs mit vielen Fragen, ein Wald voller Echos, ein Pfad, der eben noch da war."
+        },
+        "en": {
+          "title": "Filu and the path that hid itself",
+          "blurb": "A curious fox with many questions, a wood full of echoes, a trail that was here a moment ago."
+        }
+      }
+    },
+    {
+      "id": "greta-lantern-winter",
+      "ageRange": {
+        "min": 3,
+        "max": 9
+      },
+      "durationMin": 6,
+      "tone": "orange",
+      "mood": "gemütlich",
+      "requires": {
+        "hero": "hero-baker-greta",
+        "setting": "setting-lantern-workshop",
+        "conflict": "conflict-cold-winter-day"
+      },
+      "i18n": {
+        "de": {
+          "title": "Greta und der kälteste Wintertag in der Laternenwerkstatt",
+          "blurb": "Eine Bäckerin mit warmen Händen, ein leerer Holzschuppen, ein kalter Tag, an dem nur frisches Brot wärmt."
+        },
+        "en": {
+          "title": "Greta and the coldest winter day at the lantern workshop",
+          "blurb": "A baker with warm hands, an empty woodshed, a cold day when only fresh bread can warm things."
+        }
+      }
+    },
+    {
+      "id": "hoorn-library-name",
+      "ageRange": {
+        "min": 4,
+        "max": 9
+      },
+      "durationMin": 7,
+      "tone": "green",
+      "mood": "still",
+      "requires": {
+        "hero": "hero-owl-hoorn",
+        "setting": "setting-library-under-hill",
+        "conflict": "conflict-forgotten-name"
+      },
+      "i18n": {
+        "de": {
+          "title": "Hoorn und der Name in der Berg-Bibliothek",
+          "blurb": "Eine Eule mit ernsten Augen, eine Bibliothek tief im Berg, ein Name, der zwischen den Seiten ruht."
+        },
+        "en": {
+          "title": "Hoorn and the name in the hidden library",
+          "blurb": "An owl with serious eyes, a library deep beneath the hill, a name resting between the pages."
+        }
+      }
+    },
+    {
+      "id": "bregor-frost-quarrel",
+      "ageRange": {
+        "min": 4,
+        "max": 9
+      },
+      "durationMin": 7,
+      "tone": "red",
+      "mood": "gemütlich",
+      "requires": {
+        "hero": "hero-blacksmith-bregor",
+        "setting": "setting-frost-river",
+        "conflict": "conflict-quarrel"
+      },
+      "i18n": {
+        "de": {
+          "title": "Bregor und der Streit am eisigen Fluss",
+          "blurb": "Ein ruhiger Schmied mit warmen Händen, ein vereister Fluss, ein Streit, der zwischen zwei Freunden steht."
+        },
+        "en": {
+          "title": "Bregor and the quarrel by the frozen river",
+          "blurb": "A quiet smith with warm hands, a frozen river, a quarrel standing between two friends."
+        }
+      }
+    },
+    {
+      "id": "eldra-library-song",
+      "ageRange": {
+        "min": 6,
+        "max": 12
+      },
+      "durationMin": 10,
+      "tone": "amber",
+      "mood": "wunder",
+      "requires": {
+        "hero": "hero-storyteller-eldra",
+        "setting": "setting-library-under-hill",
+        "conflict": "conflict-forgotten-song"
+      },
+      "i18n": {
+        "de": {
+          "title": "Eldra und das vergessene Lied der Welt",
+          "blurb": "Eine alte Geschichten-Hüterin, eine endlos hohe Bibliothek, ein Lied, an das niemand mehr sich erinnert."
+        },
+        "en": {
+          "title": "Eldra and the forgotten song of the world",
+          "blurb": "An old story-keeper, a library spiralling into the dark, a song no one quite remembers."
+        }
+      }
+    },
+    {
+      "id": "mara-mirror-shadow",
+      "ageRange": {
+        "min": 6,
+        "max": 10
+      },
+      "durationMin": 9,
+      "tone": "violet",
+      "mood": "wunder",
+      "requires": {
+        "hero": "hero-astronaut-mara",
+        "setting": "setting-mirror-lake",
+        "conflict": "conflict-false-shadow"
+      },
+      "i18n": {
+        "de": {
+          "title": "Mara, der Spiegelsee und der falsche Schatten",
+          "blurb": "Eine Astronautin im Pyjama, ein stiller See, ein Schatten, der zu niemandem hier gehört."
+        },
+        "en": {
+          "title": "Mara, the mirror lake, and the false shadow",
+          "blurb": "An astronaut in pyjamas, a still lake, a shadow that belongs to no one present."
+        }
+      }
+    }
+  ]
+}

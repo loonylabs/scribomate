@@ -1,0 +1,46 @@
+{
+  "layout": {
+    "floatingMenu": {
+      "showRightPanel": "Rechtes Panel anzeigen",
+      "showLeftPanel": "Linkes Panel anzeigen"
+    }
+  },
+  "beta": {
+    "waitlistTitle": "Willkommen bei Scribomate!",
+    "waitlistDesc": "Dein Account steht auf der Warteliste. Wir benachrichtigen dich, sobald du für den Beta-Zugang freigeschaltet wirst.",
+    "waitlistHint": "Wir nehmen Beta-Tester in kleinen Gruppen auf, um die beste Erfahrung zu gewährleisten.",
+    "bannerGreeting": "Willkommen, {{name}}!",
+    "bannerStatus": "Dein Konto steht auf der Warteliste. Wir benachrichtigen dich, sobald der Beta-Zugang verfügbar ist. Entdecke in der Zwischenzeit unsere Inhalte!",
+    "exploreContent": "Entdecke unsere Inhalte, während du wartest:"
+  },
+  "storage": {
+    "audioLoading": "Audio wird geladen",
+    "audioLoadFailed": "Audio konnte nicht geladen werden",
+    "gdriveReconnectCompact": "Google Drive-Verbindung abgelaufen",
+    "gdriveReconnectTitle": "Google Drive-Verbindung fehlt oder ist abgelaufen",
+    "gdriveReconnectBody": "Wir brauchen kurz erneut Zugriff auf dein Google Drive, um deine Dateien anzuzeigen.",
+    "gdriveReconnectAction": "Neu verbinden",
+    "gdriveExportBlockTitle": "Google Drive verbinden",
+    "gdriveExportBlockBody": "Deine Exporte werden in deinem Google Drive gespeichert. Verbinde kurz dein Google-Konto, um diesen Export zu starten.",
+    "gdriveExportBlockCta": "Google Drive verbinden",
+    "gdriveReconnectLater": "Später"
+  },
+  "about": {
+    "meta": {
+      "title": "Über uns – Scribomate",
+      "description": "Platzhalter – hier eine eigene Beschreibung des Betreibers einsetzen."
+    },
+    "dateline": "[ORT] · [JAHR]",
+    "greeting": "Hallo,",
+    "headline_before": "Hier steht ",
+    "headline_highlight": "eure Geschichte",
+    "headline_after": ".",
+    "photo_caption": "Scribomate",
+    "sender_label": "ABSENDER",
+    "city": "[Ort, Land]",
+    "signature": "— [Name]",
+    "body_1": "Platzhalter – wer betreibt diesen Dienst?",
+    "body_2": "Platzhalter – warum gibt es ihn?",
+    "body_3": "Platzhalter – für wen ist er gedacht?"
+  }
+}

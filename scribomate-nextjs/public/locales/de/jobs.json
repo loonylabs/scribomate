@@ -1,0 +1,24 @@
+{
+  "jobs": {
+    "status": {
+      "pending": "Wird vorbereitet…",
+      "running": "Läuft…",
+      "completed": "Fertig",
+      "failed": "Fehlgeschlagen"
+    },
+    "error": {
+      "insufficientCredits": "Du brauchst mindestens {{required}} Credits — verfügbar: {{available}}.",
+      "networkError": "Verbindungsfehler. Bitte versuche es erneut.",
+      "workerCrashed": "Die Verarbeitung wurde unerwartet beendet. Versuche es bitte erneut.",
+      "staleRecovery": "Frühere Anfrage wurde abgebrochen. Bitte starte neu."
+    },
+    "toasts": {
+      "completed": "Erfolgreich erstellt",
+      "failed": "Erstellung fehlgeschlagen"
+    },
+    "cta": {
+      "retry": "Erneut versuchen",
+      "cancel": "Abbrechen"
+    }
+  }
+}

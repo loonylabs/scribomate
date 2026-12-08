@@ -1,0 +1,20 @@
+{
+  "_comment": "Brainstorm-Seeds Segment 'Jugendbuch' (12-18). v1 — handgemacht, Coming-of-Age-Themen.",
+  "seeds": [
+    {
+      "id": "umzug-neuanfang",
+      "prompt": "Eine 16-Jährige zieht mitten im Schuljahr in eine fremde Stadt und muss zwischen der Clique, die sie sofort aufnimmt, und einem Außenseiter wählen, der sie wirklich versteht.",
+      "theme": "Identität und Zugehörigkeit"
+    },
+    {
+      "id": "band-traum",
+      "prompt": "Ein schüchterner Junge entdeckt, dass er singen kann, und steht vor der Wahl: der sichere Plan seiner Eltern oder die Band, die ihn zum ersten Mal lebendig fühlen lässt.",
+      "theme": "Selbstfindung und erste Mut-Entscheidungen"
+    },
+    {
+      "id": "klimaprotest-freundschaft",
+      "prompt": "Zwei beste Freundinnen geraten aneinander, als die eine bei einem Schulprotest verhaftet wird und die andere Angst hat, alles zu verlieren, wofür sie gearbeitet hat.",
+      "theme": "Überzeugung, Loyalität, Erwachsenwerden"
+    }
+  ]
+}

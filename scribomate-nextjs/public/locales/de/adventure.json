@@ -1,0 +1,370 @@
+{
+  "adventure": {
+    "card": {
+      "title": "Abenteuer spielen",
+      "subtitle": "Werde Teil deiner Geschichte",
+      "status": {
+        "pending": "Abenteuer werden geprüft …",
+        "no_hooks": "Keine spielbaren Abenteuer in diesem Buch",
+        "ready_to_build": "Abenteuer erstellen",
+        "building": "Abenteuer wird erstellt …",
+        "build_failed": "Erstellung fehlgeschlagen",
+        "ready": "Spielen"
+      },
+      "age_gate": {
+        "tooltip_short": "Spielen ab 8 Jahren",
+        "title": "Spielen empfohlen ab 8 Jahren",
+        "body": "Dieses Buch ist für Kinder von {{age}} Jahren erstellt. Das Spielen mit Würfeln und Quests würde die Lesefreude in diesem Alter eher belasten als unterstützen. Spielen wird ab 8 Jahren empfohlen."
+      }
+    },
+    "detail": {
+      "title": "Abenteuer in diesem Buch",
+      "intro": "Wähle ein Abenteuer und stürze dich in deine Geschichte. Du erlebst sie nicht nur — du gestaltest sie.",
+      "playtime": "Spielzeit: ~{{minutes}} Min",
+      "build_button": "Adventure erstellen",
+      "play_button": "Spielen",
+      "play_tooltip": "Klick: spielen. Shift+Klick: Adventure neu erstellen.",
+      "rebuild_button": "Adventure neu erstellen",
+      "dead_end_hint": "Das Abenteuer scheint hier festzustecken. Du kannst es neu erstellen — dein Spielstand geht dabei verloren.",
+      "retry_button": "Nochmal versuchen",
+      "youPlayAs": "Du spielst als",
+      "sidePerspective": "Andere Perspektive",
+      "extracting": "Suche nach spielbaren Abenteuern in deinem Buch …",
+      "preparing_compress": "Lese Buch ({{done}}/{{total}} Abschnitte vorbereitet) …",
+      "preparing_extract": "Suche nach spielbaren Abenteuern in deinem Buch …",
+      "adult_support": {
+        "title": "Spielen mit Unterstützung",
+        "body": "Dieses Adventure ist für 7-8-Jährige. Wahrscheinlich braucht das Kind beim Lesen oder bei kniffligen Stellen Hilfe von einem Erwachsenen — spielt am besten zusammen!"
+      }
+    },
+    "game": {
+      "verbs": {
+        "look": "Schau an",
+        "talk": "Sprich mit",
+        "take": "Nimm",
+        "give": "Gib",
+        "use": "Nutze",
+        "dare": "Wage es"
+      },
+      "panels": {
+        "inventory": "Inventar",
+        "knowledge": "Wissen",
+        "scene": "Szene",
+        "inventory_empty": "Noch nichts gefunden.",
+        "knowledge_empty": "Noch nichts gelernt.",
+        "sheet_collapse_label": "Inventar ein- oder ausklappen",
+        "from_backpack": "aus dem Rucksack",
+        "eyebrow_find": "Fund · {{n}}",
+        "eyebrow_gift": "Gabe · {{n}}",
+        "eyebrow_note": "Notiz · {{n}}",
+        "stamp_find": "Fund",
+        "stamp_gift": "Gabe",
+        "stamp_note": "Notiz"
+      },
+      "you_are_here": "Du bist hier: {{location}}",
+      "look_around_here": "Sieh dich hier um",
+      "dare_here": "Wage es hier",
+      "you_label": "Du",
+      "new_route_label": "Neuer Weg:",
+      "freetext_placeholder": "Sag's mit deinen eigenen Worten …",
+      "restart_button": "Neustart",
+      "audio_controls": "Audio-Einstellungen",
+      "tts_toggle": "Vorlesen",
+      "tts_cost_hint": "Vorlesen kostet pro Szene Credits",
+      "open_map": "Karte öffnen",
+      "go_to": "Wege:",
+      "pick_target": "Wähle ein Ziel:",
+      "pick_verb_first": "Wähle erst ein Verb, dann klick mich an.",
+      "location_locked": "Erst nach Beat {{n}} verfügbar",
+      "jump_to_known": "Bekannter Ort — Sprung",
+      "bottom_panel": "Aktionen und Inventar",
+      "expand_panel": "Panel ausklappen",
+      "collapse_panel": "Panel einklappen",
+      "dice": {
+        "rolling": "Würfeln …",
+        "success": "Erfolg!",
+        "partial": "Knapp daneben",
+        "fail": "Fehlschlag"
+      },
+      "travel": {
+        "label": "Reise",
+        "arrived": "Angekommen in {{location}}",
+        "tap_to_skip": "Tippen zum Überspringen"
+      },
+      "outcome": {
+        "won": "Du hast es geschafft!",
+        "abandoned": "Abenteuer abgebrochen"
+      },
+      "thinking_pool": [
+        "Die Geschichte überlegt …",
+        "Der Gamemaster denkt nach …",
+        "Das Buch blättert um …",
+        "Die Erzählung sammelt sich …",
+        "Einen Moment, die Welt erwacht …"
+      ]
+    },
+    "map": {
+      "subtitle": "Karte",
+      "computing_layout": "Karte wird gezeichnet …",
+      "you_are_here": "Du bist hier"
+    },
+    "errors": {
+      "age_gate_blocked": "Adventure-Modus ist erst ab 8 Jahren verfügbar.",
+      "build_failed": "Das Abenteuer konnte nicht erstellt werden. Versuche es nochmal.",
+      "session_load_failed": "Spielstand konnte nicht geladen werden.",
+      "not_eligible": "Dieses Buch ist nicht spielbar."
+    },
+    "hints": {
+      "dialogTitle": "Hinweis",
+      "spoilerCta": "Lösung verraten",
+      "noHintAvailable": "Du bist auf dem richtigen Weg. Weiter so.",
+      "deadEnd": "Hier kommt das Abenteuer nicht weiter — es scheint eine Verbindung zu fehlen, der du folgen könntest. Erstelle es über den Knopf „Adventure neu erstellen“ neu.",
+      "won": "Du hast das Abenteuer geschafft. Es gibt nichts mehr zu tun.",
+      "lost": "Der Kampf ist verloren. Erstelle das Abenteuer über den Knopf „Adventure neu erstellen“ neu."
+    },
+    "rebuild": {
+      "confirmTitle": "Adventure neu erstellen?",
+      "confirmBody": "Dein aktueller Spielstand in „{{title}}“ geht verloren. Die Grundidee des Abenteuers bleibt — Schauplätze, Begegnungen und Aufgaben werden neu erstellt.",
+      "confirmCta": "Neu erstellen"
+    },
+    "genre": {
+      "comedy": "Komödie",
+      "comedy-snark": "Trockener Witz",
+      "mystery": "Detektiv",
+      "heroic-quest": "Heldenreise",
+      "treasure-hunt": "Schatzsuche",
+      "friendship": "Freundschaft"
+    },
+    "minigames": {
+      "common": {
+        "outcomeSuccess": "Geschafft!",
+        "outcomePartial": "Knapp vorbei.",
+        "outcomeFail": "Daneben.",
+        "accept": "Ergebnis annehmen",
+        "retry": "Nochmal versuchen",
+        "cancel": "Aufgeben",
+        "cancelConfirm": "Wirklich aufgeben? Das zählt als gescheitert.",
+        "difficulty": {
+          "easy": "Leicht",
+          "medium": "Mittel",
+          "hard": "Schwer"
+        },
+        "intro": "Bereit?",
+        "starting": "Los geht's …",
+        "startButton": "Los geht's",
+        "howToPlayHeading": "So spielst du",
+        "recoveryBanner": "Schlamassel! Du musst dich aus der Patsche befreien."
+      },
+      "simonSays": {
+        "title": "Folge der Sequenz",
+        "instruction": "Merke dir die Reihenfolge, dann tippe nach.",
+        "watch": "Schau zu …",
+        "yourTurn": "Du bist dran",
+        "colorRed": "Rot",
+        "colorBlue": "Blau",
+        "colorGreen": "Grün",
+        "colorYellow": "Gelb"
+      },
+      "pendulumStrike": {
+        "title": "Präzisionsschlag",
+        "instruction": "Tippe, wenn das Pendel im grünen Bereich ist.",
+        "streakLabel": "Treffer: {{current}}/{{target}}"
+      },
+      "numberCracker": {
+        "title": "Zahlenknacker",
+        "instruction": "Errate den 3-stelligen Code. Tipps verraten zu hoch / zu niedrig.",
+        "triesLeft": "Versuche übrig: {{count}}",
+        "hintHigher": "↑ höher",
+        "hintLower": "↓ niedriger",
+        "hintCorrect": "✓ richtig"
+      },
+      "wireFix": {
+        "title": "Kabel flicken",
+        "instruction": "Verbinde jedes Kabel mit dem passenden Anschluss.",
+        "checkButton": "Verbindung prüfen"
+      },
+      "deduction": {
+        "title": "Schlussfolgerung",
+        "instruction": "Welcher Hinweis passt?",
+        "submit": "Antwort einreichen"
+      },
+      "frequencyScan": {
+        "title": "Frequenzscanner",
+        "instruction": "Finde die richtige Frequenz und halte sie für 2 Sekunden.",
+        "signalWeak": "Schwaches Signal",
+        "signalMedium": "Signal wird stärker …",
+        "signalStrong": "Fast! Halten!",
+        "lockingIn": "Sperre läuft: {{seconds}}s"
+      },
+      "buttonMash": {
+        "title": "Kraftakt",
+        "instruction": "Halte den Button gedrückt, lass im grünen Bereich los.",
+        "roundLabel": "Runde {{current}}/{{total}}"
+      },
+      "insultDuel": {
+        "title": "Beleidigungsfechten",
+        "instruction": "Konter die Beleidigung — wähle die passende Antwort.",
+        "exchangeLabel": "Schlagabtausch {{current}}/{{total}}",
+        "opponentSays": "Gegner:"
+      },
+      "voodooRecipe": {
+        "title": "Voodoo-Rezept",
+        "instruction": "Wähle die 3 passenden Zutaten.",
+        "recipeLabel": "Rezept:",
+        "yourSelection": "Deine Wahl ({{count}}/3)",
+        "submit": "Brauen"
+      },
+      "imperiusResist": {
+        "title": "Willenstest",
+        "instruction": "Drücke bei normalen Signalen — bleibe still bei roten Fallen!",
+        "signalLabel": "Signal {{current}}/{{total}}",
+        "tapNow": "JETZT drücken",
+        "doNotTap": "NICHT drücken",
+        "trapMissed": "Falle vermieden",
+        "trapTriggered": "Falle ausgelöst",
+        "hit": "Treffer!"
+      },
+      "swordParry": {
+        "title": "Klingen-Parade",
+        "instruction": "Swipe in die Gegenrichtung, um den Schlag zu parieren.",
+        "swingLabel": "Schwung {{current}}/{{total}}",
+        "incoming": "Achtung!",
+        "parry": "Parade!",
+        "directionUp": "↑",
+        "directionDown": "↓",
+        "directionLeft": "←",
+        "directionRight": "→"
+      },
+      "lockboxDial": {
+        "title": "Tresorschloss",
+        "instruction": "Dreh das Rad zur Zahl — auf den Punkt!",
+        "positionLabel": "Position {{current}}/3",
+        "targetLabel": "Ziel: {{value}}",
+        "currentLabel": "Aktuell: {{value}}",
+        "triesLeft": "Versuche: {{count}}",
+        "submit": "Einrasten"
+      },
+      "valvePressure": {
+        "title": "Druckventil",
+        "instruction": "Erreiche den Zieldruck mit so wenig Klicks wie möglich.",
+        "targetLabel": "Ziel: {{value}}",
+        "currentLabel": "Aktuell: {{value}}",
+        "clicksLeft": "Klicks übrig: {{count}}",
+        "overheat": "Überhitzt!"
+      },
+      "runeTrace": {
+        "title": "Runen-Pfad",
+        "instruction": "Ziehe die Linie über alle Punkte — der Reihe nach, ohne abzusetzen.",
+        "waypointLabel": "Punkt {{current}}/{{total}}",
+        "tracing": "Zeichnen …",
+        "released": "Linie unterbrochen"
+      },
+      "stealthStep": {
+        "title": "Schleichschritt",
+        "instruction": "Tippe gleichmäßig — nicht zu schnell, nicht zu langsam.",
+        "stepLabel": "Schritt {{current}}/{{total}}",
+        "tooFast": "Zu laut!",
+        "tooSlow": "Zu langsam!",
+        "perfect": "Perfekt",
+        "tap": "Schritt"
+      },
+      "pipeRouting": {
+        "title": "Rohr-Routing",
+        "instruction": "Drehe die Rohre und verbinde Start mit Ziel — bevor der Druck steigt.",
+        "timeLabel": "Zeit: {{seconds}}s",
+        "start": "Start",
+        "end": "Ziel",
+        "submit": "Verbindung prüfen"
+      },
+      "crankPump": {
+        "title": "Pumpen-Kurbel",
+        "instruction": "Halte die Energie in der grünen Zone — Tipps gleichmäßig setzen.",
+        "energyLabel": "Energie",
+        "holdLabel": "Halten: {{seconds}}s",
+        "overheat": "Zu schnell!",
+        "depleted": "Zu langsam!"
+      },
+      "circuitSwitches": {
+        "title": "Sicherungskasten",
+        "instruction": "Stelle die Schalter ins richtige Muster.",
+        "switchLabel": "Schalter {{n}}",
+        "submit": "Strom einschalten"
+      },
+      "wordleCipher": {
+        "title": "Wort-Chiffre",
+        "instruction": "Errate das 5-Buchstaben-Wort. Grün=Stelle stimmt, Gelb=Buchstabe vorhanden, Grau=raus.",
+        "triesLeft": "Versuche: {{count}}",
+        "invalidWord": "Unbekanntes Wort",
+        "submit": "Raten"
+      },
+      "whisperListen": {
+        "title": "Lauschen",
+        "instruction": "Merke dir das Muster — wähle das passende.",
+        "watching": "Beobachte …",
+        "choose": "Welches Muster war es?",
+        "roundLabel": "Runde {{current}}/{{total}}"
+      },
+      "spellDuel": {
+        "title": "Magier-Duell",
+        "instruction": "Kontere mit dem richtigen Zauber — schnell!",
+        "exchangeLabel": "Zauber {{current}}/{{total}}",
+        "opponentCasts": "Gegner ruft:"
+      },
+      "swipeJudgement": {
+        "title": "Swipe-Urteil",
+        "instruction": "Wische rechts wenn die Aussage zur Regel passt — sonst links.",
+        "ruleLabel": "Goldene Regel:",
+        "statementLabel": "Aussage {{current}}/{{total}}",
+        "swipeRight": "→ passt",
+        "swipeLeft": "← passt nicht"
+      },
+      "sequencePuzzle": {
+        "title": "Reihenfolge-Rätsel",
+        "instruction": "Bringe die Schritte in die richtige Reihenfolge.",
+        "promptLabel": "Aufgabe:",
+        "submit": "Reihenfolge prüfen"
+      },
+      "liarDetector": {
+        "title": "Lügenfinder",
+        "instruction": "Wer lügt? Tippe auf den Lügner.",
+        "promptLabel": "Situation:",
+        "selectThis": "Diese Person beschuldigen"
+      },
+      "reignsDecision": {
+        "title": "Entscheidung",
+        "instruction": "Wische links oder rechts — jede Wahl hat Folgen.",
+        "decisionLabel": "Entscheidung {{current}}/{{total}}",
+        "outcomeLabel": "Folge:"
+      },
+      "mindMeld": {
+        "title": "Gedankenleser",
+        "instruction": "Errate, woran der Gegner denkt — je früher, desto besser.",
+        "hintLabel": "Hinweis {{current}}/3",
+        "guessNow": "Jetzt raten",
+        "waitForHint": "Nächster Hinweis"
+      },
+      "codeWheel": {
+        "title": "Code-Rad",
+        "instruction": "Dreh die drei Ringe so, wie der Hinweis es sagt.",
+        "hintLabel": "Inschrift:",
+        "ringLabel": "Ring {{n}}",
+        "submit": "Mechanismus auslösen"
+      },
+      "stressMeter": {
+        "title": "Stress-Meter",
+        "instruction": "Tippe „JETZT!“ wenn der Stress hochgeht — du erwischst eine Lüge.",
+        "tapNow": "JETZT!",
+        "sentenceLabel": "Aussage {{current}}/{{total}}",
+        "lieCaught": "Lüge erwischt!",
+        "missedLie": "Lüge verpasst"
+      },
+      "contradictionSpotter": {
+        "title": "Widerspruch",
+        "instruction": "Ziehe den widersprechenden Hinweis auf die Aussage.",
+        "claimLabel": "Behauptung:",
+        "yourFacts": "Deine Hinweise:",
+        "submit": "Beweis vorlegen"
+      }
+    }
+  }
+}

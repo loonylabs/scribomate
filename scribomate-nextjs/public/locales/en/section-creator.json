@@ -1,0 +1,314 @@
+{
+  "section": {
+    "field": {
+      "name": "Title",
+      "name.placeholder": "Section title …",
+      "description": "Description",
+      "description.placeholder": "Section description …"
+    },
+    "step": {
+      "inputTitle": "15. Develop Sections",
+      "inputDescription": "Briefly describe the sections or arcs you need.",
+      "description": "Organize your book sections",
+      "selectionTitle": "16. Select Sections",
+      "selectionDescription": "Pick one or more sections for your book.",
+      "inputPlaceholder": "e.g. Three key sections …",
+      "generateButtonText": "Generate Sections"
+    },
+    "panel": {
+      "title": "Sections"
+    }
+  },
+  "beat": {
+    "field": {
+      "title": "Title",
+      "title.placeholder": "Beat title...",
+      "description": "Description",
+      "description.placeholder": "What happens in this beat?",
+      "goal": "Goal",
+      "goal.placeholder": "What does this scene aim to achieve?",
+      "conflict": "Conflict",
+      "conflict.placeholder": "What tension or conflict drives this scene?",
+      "turn": "Turn",
+      "turn.placeholder": "What is the turning point or change?",
+      "location": "Location",
+      "location.placeholder": "Where does this scene take place?",
+      "transition": "Transition",
+      "transition.placeholder": "How does this section transition to the next?",
+      "characters": "Characters",
+      "characters.placeholder": "Who is involved in this scene?",
+      "contentBullets": "Content Bullets",
+      "contentBullets.placeholder": "Key content points...",
+      "scenePacing": "Scene Pacing",
+      "scenePacing.placeholder": "e.g., slow and contemplative, fast-paced",
+      "sceneDetailLevel": "Detail Level",
+      "sceneDetailLevel.placeholder": "e.g., sensory rich, focused on dialogue",
+      "sceneEmotionalTone": "Emotional Tone",
+      "sceneEmotionalTone.placeholder": "e.g., melancholic, hopeful, tense",
+      "sceneApproach": "Scene Approach",
+      "sceneApproach.placeholder": "e.g., inner monologue, dialogue-driven",
+      "sceneFocus": "Scene Focus",
+      "sceneFocus.placeholder": "What should this scene emphasize?",
+      "sceneProseStyle": "Prose Style",
+      "sceneProseStyle.placeholder": "Sentence structure, language rhythm, vocabulary"
+    },
+    "step": {
+      "inputTitle": "Generate Story Beats",
+      "inputDescription": "Create story beats to structure your section scenes",
+      "selectionTitle": "Select a Beat",
+      "selectionDescription": "Choose the beat that best fits your section story",
+      "inputPlaceholder": "Optional: Additional instructions for beat generation...",
+      "generateButtonText": "Generate Beats",
+      "nextButtonText": "Continue to Drafts"
+    },
+    "panel": {
+      "title": "Story Beats"
+    }
+  },
+  "draft": {
+    "field": {
+      "title": "Title",
+      "title.placeholder": "Enter section title...",
+      "content": "Content",
+      "content.placeholder": "Section content...",
+      "generatedAt": "Generated",
+      "approach": "Approach"
+    },
+    "contentViewer": {
+      "readButton": "View Content",
+      "writeButton": "Edit Content"
+    },
+    "step": {
+      "inputTitle": "Generate Section Drafts",
+      "inputDescription": "Create multiple draft versions of your section based on the selected beat",
+      "selectionTitle": "Select a Draft",
+      "selectionDescription": "Choose the draft that best captures your vision for this section",
+      "inputPlaceholder": "Optional: Additional instructions for draft generation...",
+      "generateButtonText": "Generate Drafts",
+      "nextButtonText": "Continue to Polish"
+    },
+    "panel": {
+      "title": "Section Drafts"
+    }
+  },
+  "polish": {
+    "field": {}
+  },
+  "refine": {
+    "field": {}
+  },
+  "critiqueCategory": {
+    "field": {
+      "score": "Quality Score",
+      "issues": "Issues Found",
+      "examples": "Examples from Text",
+      "explanation": "Why This Score?",
+      "suggestions": "How to Improve"
+    },
+    "step": {
+      "inputTitle": "Analyze Draft Quality",
+      "inputDescription": "AI will analyze your draft in 5 quality categories. Optional: Add specific analysis instructions.",
+      "selectionTitle": "Select Category to Improve",
+      "selectionDescription": "Choose ONE category to focus on during rewrite. The rewrite will ONLY improve this aspect.",
+      "inputPlaceholder": "Optional: Specific aspects to analyze (e.g., \"Focus on dialogue quality\")...",
+      "generateButtonText": "Analyze Draft",
+      "nextButtonText": "Proceed to Rewrite"
+    },
+    "panel": {
+      "title": "Quality Analysis"
+    }
+  },
+  "sectionCreator": {
+    "title": "Section Creator",
+    "section": "Section",
+    "sections": "Sections",
+    "noSections": "No sections available",
+    "jumpToSection": "Jump to section",
+    "jumpToStep": "Jump to step",
+    "currentStep": "Current Step",
+    "promptPlaceholder": "Add specific instructions...",
+    "results": "Results",
+    "noBeats": "Generate beats to see suggestions",
+    "noDrafts": "Generate drafts to see suggestions",
+    "noCritique": "Generate critique to see analysis",
+    "noSummary": "Generate summary to complete section",
+    "generating": "Generating...",
+    "selectCategoryFirst": "Select a critique category to focus on",
+    "success": {
+      "beats": "Beats generated successfully",
+      "drafts": "Drafts generated successfully",
+      "critique": "Critique generated successfully",
+      "rewrite": "Rewrite completed successfully",
+      "summary": "Summary generated successfully"
+    },
+    "basedOnBeat": "Based on beat:",
+    "generate": "Generate Draft",
+    "beatSelected": "Beat selected",
+    "draftSelected": "Draft selected",
+    "sectionDrafts": "Section Drafts",
+    "storyBeats": "Story Beats",
+    "characters": "Characters",
+    "beat": {
+      "goal": "Goal",
+      "conflict": "Conflict",
+      "turn": "Turn",
+      "contentBullets": "Content Bullets",
+      "location": "Location",
+      "transition": "Transition",
+      "characters": "Characters"
+    },
+    "draft": {
+      "title": "Title",
+      "approach": "Approach",
+      "content": "Draft Content"
+    },
+    "tabs": {
+      "wizard": "Wizard",
+      "exportPublishing": "Export & Publishing"
+    },
+    "steps": {
+      "beats": {
+        "label": "Story Beats",
+        "description": "Define key story moments",
+        "generate": "Generate Beats"
+      },
+      "drafts": {
+        "label": "Draft",
+        "description": "Generate draft content",
+        "generate": "Generate Draft"
+      },
+      "draft": {
+        "label": "Draft"
+      },
+      "critique": {
+        "label": "Critique",
+        "description": "Analyze draft quality",
+        "generate": "Generate Critique"
+      },
+      "rewrite": {
+        "label": "Rewrite",
+        "description": "Improve based on feedback",
+        "generate": "Generate Rewrite"
+      },
+      "summary": {
+        "label": "Summary",
+        "description": "Create section summary",
+        "generate": "Generate Summary"
+      },
+      "summaryDescription": "Generate a summary of your completed section"
+    },
+    "beats": {
+      "beatNumber": "Beat {{number}}",
+      "characters": "Characters",
+      "conflict": "Conflict",
+      "emptyState": "No beats generated yet",
+      "generating": "Generating beats...",
+      "goal": "Goal",
+      "keyMoments": "Key Moments",
+      "location": "Location",
+      "placeholder": "Describe the story beat...",
+      "promptLabel": "Beat Prompt",
+      "resultsTitle": "Generated Beats",
+      "subtitle": "Define the key moments in your section",
+      "title": "Story Beats",
+      "turn": "Turn"
+    },
+    "drafts": {
+      "clickToSeeMore": "Click to see more",
+      "draftTitle": "Draft {{number}}",
+      "emptyState": "No drafts generated yet",
+      "generateButton": "Generate Drafts",
+      "generated": "Draft generated",
+      "generating": "Generating drafts...",
+      "iterations": "Iterations",
+      "qualityScore": "Quality Score",
+      "resultsTitle": "Generated Drafts",
+      "selectBeatFirst": "Please select a beat first",
+      "selectedBeat": "Selected Beat",
+      "subtitle": "Generate draft versions of your section",
+      "title": "Drafts"
+    },
+    "critique": {
+      "analyzeButton": "Analyze",
+      "analyzing": "Analyzing...",
+      "currentDraft": "Current Draft",
+      "description": "AI analysis of your draft quality",
+      "issues": "Issues Found",
+      "noDraft": "No draft selected",
+      "promptLabel": "Critique Prompt",
+      "promptPlaceholder": "Additional critique instructions...",
+      "results": "Critique Results",
+      "selectedForRewrite": "Selected for Rewrite",
+      "suggestions": "Suggestions",
+      "title": "Critique"
+    },
+    "rewrite": {
+      "approach": "Approach",
+      "description": "Improve your draft based on critique feedback",
+      "focusArea": "Focus Area",
+      "focusedOn": "Focused on",
+      "generatedAt": "Generated",
+      "issues": "Issues",
+      "noCategory": "No category selected",
+      "noDraft": "No draft selected",
+      "originalDraft": "Original Draft",
+      "promptLabel": "Rewrite Prompt",
+      "promptPlaceholder": "Additional rewrite instructions...",
+      "result": "Rewrite Result",
+      "rewriteButton": "Rewrite",
+      "rewriting": "Rewriting...",
+      "suggestions": "Suggestions",
+      "title": "Rewrite"
+    },
+    "summary": {
+      "characters": "Characters",
+      "locations": "Locations",
+      "timeframe": "Timeframe",
+      "mood": "Mood",
+      "plotProgression": "Plot Progression",
+      "newInformation": "New Information",
+      "importantDetails": "Important Details",
+      "specificDetails": "Specific Details",
+      "endState": "End State",
+      "continuityNotes": "Continuity Notes",
+      "openQuestions": "Open Questions"
+    },
+    "sectionComplete": "Section Complete",
+    "summaryAvailable": "Summary available",
+    "wordCount": "{{count}} words",
+    "backToBook": "Back to Book Creator",
+    "bookPreview": {
+      "button": "Book Preview",
+      "title": "Book Preview - All Sections",
+      "export": "Export as Markdown",
+      "noData": "No book data is currently loaded. Please create or load a book first.",
+      "noContent": "No sections have been finalized yet. Please complete at least one section in the Section Creator.",
+      "error": "Failed to generate book preview"
+    },
+    "actions": {
+      "completeSection": "Complete Section",
+      "generateSummary": "Generate Summary"
+    },
+    "empty": {
+      "noDraftSelected": "No draft selected"
+    },
+    "error": {
+      "beatsFailed": "Failed to generate beats",
+      "critiqueFailed": "Failed to generate critique",
+      "draftsFailed": "Failed to generate drafts",
+      "noContent": "No content available",
+      "noDraft": "No draft available",
+      "rewriteFailed": "Failed to rewrite",
+      "summaryFailed": "Failed to generate summary"
+    },
+    "floatingMenu": {
+      "generating": "Generating..."
+    },
+    "focusOn": "Focus on",
+    "needContent": "Content required",
+    "noRewrite": "No rewrite available",
+    "score": "Score",
+    "selectBeatFirst": "Please select a beat first",
+    "selectDraftFirst": "Please select a draft first"
+  }
+}

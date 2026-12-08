@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6d28d9"/>
+      <stop offset="100%" stop-color="#4c1d95"/>
+    </linearGradient>
+  </defs>
+  <!-- Full-bleed background -->
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <!-- Mark @ scale 17, centered on BOOK center (16,16). Scale dropped from 18 to 17 because
+       book-centered + larger scale would push sparkle tip off-canvas. ~80% book fill. -->
+  <g transform="translate(256 256) scale(17) translate(-16 -16)">
+    <path d="M4 8C4 8 6 7 10 7C14 7 16 8 16 8V26C16 26 14 25 10 25C6 25 4 26 4 26V8Z" fill="#7c3aed"/>
+    <path d="M28 8C28 8 26 7 22 7C18 7 16 8 16 8V26C16 26 18 25 22 25C26 25 28 26 28 26V8Z" fill="#a78bfa"/>
+    <path d="M16 8.1L16 25.6" stroke="#5b21b6" stroke-width="0.8" stroke-linecap="round"/>
+    <path d="M25 3L25.9 6.2L29 7L25.9 7.8L25 11L24.1 7.8L21 7L24.1 6.2Z" fill="#3eddc8"/>
+  </g>
+</svg>

@@ -1,0 +1,4 @@
+# Keep shell scripts LF-only across all platforms. Windows autocrlf will
+# otherwise convert them to CRLF on checkout, and bash then fails with
+# `$'\r': command not found` and similar errors. See npm run db:backup.
+*.sh text eol=lf

@@ -1,0 +1,125 @@
+{
+  "entities": [
+    {
+      "name": "Malu",
+      "entity_type": "character",
+      "data": {
+        "age": "Kind",
+        "role": "Protagonist",
+        "gender": "female",
+        "persona": {
+          "traits": [
+            "neugierig",
+            "vorlaut",
+            "mutig",
+            "hilfsbereit"
+          ],
+          "updatedAt": "2026-01-01T00:00:01.000Z",
+          "sourceUseCase": "extract-character-persona",
+          "speakingStyle": "schnell und laut, stellt ständig Fragen"
+        },
+        "species": "Mensch",
+        "isProtagonist": true
+      }
+    },
+    {
+      "name": "Der Pfeifer",
+      "entity_type": "character",
+      "data": {
+        "age": "sehr alt",
+        "role": "Mentor",
+        "persona": {
+          "traits": [
+            "angeberisch",
+            "warmherzig",
+            "theatralisch",
+            "aufmerksam"
+          ],
+          "updatedAt": "2026-01-01T00:00:02.000Z",
+          "sourceUseCase": "extract-character-persona",
+          "speakingStyle": "pfeifend und schnaubend, gibt mit erfundenen Seefahrergeschichten an"
+        },
+        "species": "Sprechender Wasserkessel",
+        "isProtagonist": false
+      }
+    },
+    {
+      "name": "Herr Knauserich",
+      "entity_type": "character",
+      "data": {
+        "age": "erwachsen",
+        "role": "Antagonist",
+        "persona": {
+          "traits": [
+            "geizig",
+            "berechnend",
+            "einsam",
+            "lernfähig"
+          ],
+          "updatedAt": "2026-01-01T00:00:03.000Z",
+          "sourceUseCase": "extract-character-persona",
+          "speakingStyle": "knapp und geschäftsmäßig, rechnet laut in Talern"
+        },
+        "species": "Mensch",
+        "isProtagonist": false
+      }
+    }
+  ],
+  "sections": [
+    {
+      "section_order": 0,
+      "name": "Der Kessel auf dem Hausboot",
+      "selected_draft": {
+        "id": "ws-draft-0",
+        "title": "Der Kessel auf dem Hausboot",
+        "content": "Als Malu aufwachte, knackte das Hausboot. Nicht das gewohnte Schaukeln und Plätschern, sondern ein trockenes, gläsernes Knacken, als würde jemand ganz langsam auf eine Tafel Schokolade treten. Sie kletterte aus der Koje, zog sich zwei Paar Wollsocken über und schob den Vorhang am Bullauge zur Seite. Der Frostfluss war über Nacht zugefroren. Die Kringel lag fest im Eis, so still wie ein Haus an Land, und am Weidenufer gegenüber glitzerte Raureif an jedem Zweig.\n\n„Papa! Wir stecken fest!“, rief sie.\n\nAus der Kajüte kam nur ein Brummen. Papa Ansgar hatte bis spät in die Nacht die Taue nachgezogen und schlief jetzt so tief, dass nicht einmal ein Eisbrecher ihn geweckt hätte.\n\nMalu tappte in die winzige Bordküche. Auf dem Gusseisenofen stand der alte Kupferkessel, an drei Stellen verbeult und mit einem Henkel, der mit Draht geflickt war. Sie füllte ihn mit Wasser aus dem Kanister, legte zwei Scheite in den Ofen und pustete in die Glut, bis die Flammen leckten. Dann wartete sie. Das Warten war das Beste am Morgen.\n\nErst rauschte der Kessel nur. Dann begann sein Deckel zu klappern, und aus der Tülle stieg ein Dampfwölkchen, das sich einmal um sich selbst drehte.\n\n„Fiiiieh! Guten Morgen, Mannschaft!“, pfiff der Kessel. „Wer hat mich so lange kalt stehen lassen? Eine Schande ist das. Ein Kessel meines Ranges!“\n\n„Guten Morgen, Pfeifer“, sagte Malu und grinste. „Der Fluss ist zu.“\n\n„Das habe ich gemerkt, ich bin ja nicht aus Blech“, schnaubte der Pfeifer und ließ eine Dampffahne zur Decke steigen. „Kupfer, bitte schön. Bestes Kupfer aus der Werft von Hellmund. Ich habe schon Tee für Kapitäne gekocht, als dein Papa noch nicht einmal laufen konnte.“\n\nMalu wusste, dass der Pfeifer gern übertrieb. Aber sie wusste auch, dass er nur sprach, solange er heiß war. Sobald das Wasser abkühlte, wurde er wieder ein ganz gewöhnlicher Kessel, und dann konnte man ihn anstupsen, so oft man wollte. Deshalb hielt Malu das Feuer im Ofen immer gut am Brennen.\n\n„Morgen ist Eismarkt“, sagte sie und stellte zwei Becher auf den Klapptisch. „Wenn der Fluss zufriert, bauen sie die Buden direkt auf dem Eis auf. Mit Waffeln und Schlittschuhen und dem großen Feuer in der Mitte.“\n\n„Und wer kocht den Tee für das ganze Volk?“, fragte der Pfeifer und reckte die Tülle. „Hm? Wer?“\n\n„Frau Selma vom Dorfladen“, antwortete Malu.\n\n„Pah. Frau Selma hat eine Thermoskanne. Eine Thermoskanne!“ Der Pfeifer pfiff so empört, dass der Deckel hüpfte. „Wenn ich auf diesem Markt stünde, Kind, dann würde das halbe Dorf von meinem Tee reden.“\n\nMalu goss heißes Wasser über die Pfefferminzblätter und schaute aus dem Bullauge auf das weiße, glatte Eis. Dann kam ihr eine Idee, und die Idee war so groß, dass ihr fast der Becher aus der Hand rutschte.\n\n„Pfeifer“, sagte sie langsam. „Was, wenn wir das machen? Einen Teestand. Du und ich.“\n\nDer Kessel war einen Moment still. Dann kam ein ganz leiser, sehr zufriedener Pfiff.",
+        "approach": "whiteboard-story-direct",
+        "generatedAt": "2026-01-01T00:00:05.000Z"
+      }
+    },
+    {
+      "section_order": 1,
+      "name": "Kein Holz im Dorf",
+      "selected_draft": {
+        "id": "ws-draft-1",
+        "title": "Kein Holz im Dorf",
+        "content": "Nach dem Frühstück stapften Malu und Papa Ansgar über das Eis ans Ufer. Malu trug den Pfeifer in ihrem Rucksack, eingewickelt in ein altes Handtuch und mit einer heißen Wärmflasche daneben, damit er unterwegs nicht verstummte. Ab und zu hörte sie ihn gedämpft schimpfen, weil der Rucksack beim Laufen schaukelte.\n\nDas Dorf Weidenfurt lag gleich hinter der Uferböschung. Normalerweise stieg am Morgen aus jedem Schornstein ein dünner Rauchfaden. Heute rauchten nur wenige. Vor dem Dorfladen stand Frau Selma mit roter Nase und rieb sich die Hände.\n\n„Ihr kommt wegen Holz?“, fragte sie, bevor Papa etwas sagen konnte. „Dann kommt ihr zu spät. Ich habe seit drei Tagen kein einziges Scheit mehr. Und für den Markt morgen brauchen wir das große Feuer in der Mitte, sonst friert uns allen der Teig in der Schüssel.“\n\n„Wo ist das ganze Holz hin?“, fragte Malu.\n\nFrau Selma deutete mit dem Kinn die Straße hinunter. Dort, hinter einem hohen Bretterzaun, lag der Holzhof von Herrn Knauserich. Über dem Tor hing ein frisch gemaltes Schild: HOLZ. SEHR TROCKEN. SEHR TEUER. Davor stand Herr Knauserich selbst, ein langer, dünner Mann mit einem Mantel bis zu den Knöcheln und einem Notizbuch, in das er ständig etwas schrieb.\n\n„Vormittags fünf Taler das Bündel“, rief er gerade einer Familie zu, die mit einem leeren Handwagen vor ihm stand. „Ab Mittag sechs. Wer zuerst kommt, friert zuletzt.“\n\n„Fünf Taler!“, keuchte Papa Ansgar. „Letzte Woche hat ein Bündel noch einen gekostet.“\n\n„Letzte Woche war der Fluss auch noch nicht zugefroren“, sagte Herr Knauserich, ohne von seinem Notizbuch aufzusehen. „Angebot und Nachfrage, Herr Fährmann. Ich habe im Herbst alles aufgekauft, was der Wald hergab. Wer klug ist, hat Holz. Wer nicht klug ist, hat kalte Füße.“\n\nMalu spürte, wie ihr Gesicht heiß wurde, und das lag nicht an der Kälte. Sie dachte an Frau Ohlsen, die alte Netzflickerin, die allein im letzten Haus am Ufer wohnte. Ihr Schornstein war heute Morgen auch kalt gewesen.\n\nAus dem Rucksack kam ein gedämpftes Zischen. „Lass mich raus“, flüsterte der Pfeifer. „Ich sag ihm was. Ich sag ihm ganz genau was.“\n\n„Du bist schon halb kalt“, flüsterte Malu zurück. „Du würdest mitten im Satz einschlafen.“\n\nAuf dem Rückweg zum Fluss blieb Malu plötzlich stehen. Im frischen Schnee neben dem Zaun des Holzhofs lief eine Spur entlang: zwei schmale Kufen, dazwischen die Abdrücke von großen Hundepfoten. Die Spur führte nicht ins Dorf, sondern die Böschung hinunter, aufs Eis und dann flussabwärts, dorthin, wo sich die Schilfinsel aus dem Weiß erhob.\n\n„Papa“, sagte Malu. „Warum fährt jemand mit einem Schlitten auf eine Insel, auf der nur Schilf wächst?“\n\nPapa Ansgar kratzte sich am Bart. „Keine Ahnung, Seebärchen. Aber du gehst da nicht allein hin. Das Eis ist noch jung.“\n\nMalu nickte. Aber sie hatte sich die Spur schon gemerkt, jede einzelne Kurve davon.",
+        "approach": "whiteboard-story-direct",
+        "generatedAt": "2026-01-01T00:00:05.000Z"
+      }
+    },
+    {
+      "section_order": 2,
+      "name": "Spuren zur Schilfinsel",
+      "selected_draft": {
+        "id": "ws-draft-2",
+        "title": "Spuren zur Schilfinsel",
+        "content": "Am Nachmittag füllte Malu den Pfeifer mit kochendem Wasser aus dem Ofen, wickelte ihn doppelt in Handtücher und steckte ihn in den Rucksack. Papa Ansgar hatte zugestimmt, unter einer Bedingung: Sie mussten am Seil gehen. Er band sich das eine Ende des langen Bootstaus um den Bauch, Malu das andere, und so liefen sie hintereinander über das Eis, zehn Schritte Abstand, wie zwei Bergsteiger auf einem Gletscher.\n\n„Links halten“, pfiff der Pfeifer aus dem Rucksack. „Links! Da vorne ist das Eis dunkel.“\n\n„Woher weißt du das?“, fragte Malu. „Du siehst doch gar nichts.“\n\n„Ich höre es, Kind. Kupfer hört Kälte. Dunkles Eis knarrt tiefer. Fiiie, da, hörst du das?“\n\nMalu hörte nur ihren eigenen Atem. Aber sie hielt sich links, und tatsächlich: Rechts von ihnen schimmerte eine Stelle, an der das Eis fast schwarz war und das Wasser darunter langsam vorbeizog. Papa stieß einen leisen Pfiff aus. „Gut, dass wir einen Lotsen dabeihaben.“\n\n„Einen Kapitän“, verbesserte der Pfeifer. „Wenn schon, dann einen Kapitän.“\n\nDie Schlittenspur führte schnurgerade auf die Schilfinsel zu. Je näher sie kamen, desto höher ragten die braunen Halme auf, raschelnd und steif vor Frost. Zwischen ihnen hatte jemand einen schmalen Gang freigeschnitten. Malu duckte sich hinein, und nach zwanzig Schritten blieb sie mit offenem Mund stehen.\n\nMitten auf der Insel stand ein Holzstapel, so hoch wie das Hausboot und so lang wie drei Hausboote hintereinander. Ordentlich gestapelte Scheite, mit Planen abgedeckt und mit Feldsteinen beschwert. Daneben stand ein Schuppen aus groben Brettern, dessen Tür mit einem dicken Vorhängeschloss gesichert war.\n\n„Das ist ja ein ganzer Wald“, flüsterte Malu.\n\n„Das ist ein Lager“, sagte Papa Ansgar leise. „Er versteckt den größten Teil hier draußen, damit im Dorf alle denken, es gäbe kaum noch etwas. Dann kann er den Preis jeden Tag höher schrauben.“\n\nMalu ballte die Fäuste in ihren Fäustlingen. „Das ist gemein. Frau Ohlsen hat keinen Taler für Holz. Die sitzt jetzt mit drei Pullovern in ihrer Stube.“\n\n„Gemein ist es“, pfiff der Pfeifer, „aber verboten ist es nicht. Holz gehört dem, der es kauft. Merk dir das, bevor du jetzt etwas Dummes tust.“\n\nMalu hatte tatsächlich schon nach einem Scheit gegriffen. Langsam legte sie es zurück.\n\nDa hörten sie Hundegebell. Vom Dorf her kam ein Schlitten über das Eis geschossen, gezogen von einem großen, zotteligen Hund mit weißer Brust. Auf den Kufen stand Herr Knauserich und schwang eine Leine. „Schneller, Bolle! Schneller! Der Markt wartet nicht!“\n\nMalu und Papa duckten sich ins Schilf. Der Schlitten nahm nicht den sicheren Bogen links herum. Er fuhr geradeaus, mitten auf die dunkle Stelle zu.\n\n„Oh nein“, hauchte Malu. „Pfeifer. Der fährt aufs schwarze Eis.“\n\nIm Rucksack wurde es ganz still. Dann sagte der Kessel, ernster als sonst: „Dann ist jetzt keine Zeit mehr für Ärger, Kind. Lauf.“",
+        "approach": "whiteboard-story-direct",
+        "generatedAt": "2026-01-01T00:00:05.000Z"
+      }
+    },
+    {
+      "section_order": 3,
+      "name": "Der Schlitten im Eis",
+      "selected_draft": {
+        "id": "ws-draft-3",
+        "title": "Der Schlitten im Eis",
+        "content": "Das Krachen war so laut, dass die Krähen vom Ufer aufflogen. Die Vorderkufen des Schlittens brachen durch, Wasser schwappte über das Eis, und Bolle stemmte alle vier Pfoten in den Schnee und jaulte. Herr Knauserich war von den Kufen gerutscht und hing bis zum Bauch im eisigen Wasser, die Arme ausgebreitet auf der Eiskante, die unter seinen Fingern knirschte.\n\n„Hilfe!“, rief er, und seine Stimme klang gar nicht mehr nach Notizbuch und Talern. „Hilfe, bitte!“\n\nPapa Ansgar wollte losrennen, aber Malu hielt ihn am Seil zurück. „Nicht laufen, Papa! Du bist zu schwer, du brichst auch ein!“\n\n„Flach!“, pfiff der Pfeifer aus dem Rucksack. „Flach wie eine Flunder! Verteilt euer Gewicht!“\n\nMalu legte sich auf den Bauch und robbte vorwärts. Das Eis unter ihr ächzte, aber es hielt. Hinter ihr kroch Papa Ansgar nach, das Bootstau fest um die Faust gewickelt. Als Malu nahe genug war, schleuderte sie das lose Ende des Seils nach vorne. Es fiel zwei Handbreit neben Herrn Knauserichs Hand ins Wasser.\n\n„Nochmal“, keuchte sie. Sie zog das nasse Seil zurück, knotete eine Schlaufe, wie Papa es ihr beim Festmachen gezeigt hatte, und warf erneut. Diesmal landete die Schlaufe genau über Knauserichs Arm.\n\n„Festhalten!“, rief Malu. „Und nicht zappeln!“\n\nPapa zog. Malu zog. Und Bolle, der begriffen hatte, worum es ging, packte das Seilende mit den Zähnen und stemmte sich nach hinten, bis sich sein ganzes Fell sträubte. Stück für Stück rutschte Herr Knauserich aus dem Loch, über die Kante, auf das feste Eis. Er lag da wie ein nasser Sack, zitternd, die Lippen blau, und sein Notizbuch trieb aufgeweicht im schwarzen Wasser davon.\n\n„Schnell auf die Insel“, sagte Papa. „Er muss ins Warme.“\n\nIm Schilf breitete Papa seine Jacke über Herrn Knauserich, und Malu zog den Pfeifer aus dem Rucksack. Er war nur noch lauwarm. „Ich brauche Feuer“, flüsterte er schwach. „Sonst kann ich gleich gar nichts mehr sagen. Und er braucht Tee. Heißen Tee, ganz viel.“\n\nMalu sah auf den riesigen Holzstapel. Dann sah sie Herrn Knauserich an.\n\n„Darf ich?“, fragte sie. „Es ist Ihr Holz.“\n\nHerr Knauserich klapperte mit den Zähnen. Er sah auf das Holz, auf das Mädchen, auf den verbeulten Kupferkessel. „N-nimm“, stieß er hervor. „Nimm, so viel du brauchst.“\n\nPapa Ansgar machte ein Feuer, so groß, dass das Schilf ringsum golden leuchtete. Malu schöpfte Wasser aus dem Eisloch, füllte den Pfeifer und stellte ihn auf zwei flache Feldsteine in die Glut. Es dauerte nicht lange, bis der Deckel klapperte.\n\n„Fiiiieh!“, pfiff der Pfeifer, und es klang wie ein Freudenschrei. „Na also! Tee für den Herrn! Pfefferminz, extra stark!“\n\nHerr Knauserich starrte den Kessel mit großen Augen an. Dann trank er den Becher, den Malu ihm reichte, in kleinen, vorsichtigen Schlucken. Langsam kehrte die Farbe in sein Gesicht zurück. Er schaute lange ins Feuer und dann auf den Stapel, der dahinter in den Himmel ragte.\n\n„Wie viele“, fragte er leise, „wie viele Häuser im Dorf haben heute kein Feuer?“\n\n„Fast alle“, sagte Malu.",
+        "approach": "whiteboard-story-direct",
+        "generatedAt": "2026-01-01T00:00:05.000Z"
+      }
+    },
+    {
+      "section_order": 4,
+      "name": "Tee für den ganzen Eismarkt",
+      "selected_draft": {
+        "id": "ws-draft-4",
+        "title": "Tee für den ganzen Eismarkt",
+        "content": "Am nächsten Morgen glitzerte der Frostfluss in der Sonne, und auf dem Eis vor Weidenfurt standen die Buden in einer langen, bunten Reihe. Es roch nach Zimt und gebrannten Mandeln. Kinder schlitterten zwischen den Ständen hindurch, und irgendwo spielte jemand Akkordeon, ein bisschen schief, aber sehr fröhlich.\n\nIn der Mitte des Marktes brannte das große Feuer. Und es brannte nicht nur dort. Seit dem frühen Morgen fuhr Bolle mit dem reparierten Schlitten zwischen der Schilfinsel und dem Dorf hin und her, beladen mit Holzbündeln, und an jedem Haus hielt er an. Auf jedem Bündel klebte ein Zettel in Herrn Knauserichs spitzer Schrift: GESCHENKT. KEIN TALER.\n\nMalus Teestand war eine umgedrehte Fischkiste mit einer karierten Tischdecke darüber. Daneben stand ein kleiner Eisenrost über einer Glutschale, und darauf thronte der Pfeifer, frisch poliert, bis sich die Sonne in seinem Bauch spiegelte. Papa Ansgar hatte ein Schild gemalt: TEE VOM HAUSBOOT KRINGEL. FÜR ALLE.\n\n„Pfefferminz oder Hagebutte?“, fragte Malu den ersten Gast.\n\n„Was der Kapitän empfiehlt“, sagte Frau Selma und zwinkerte.\n\n„Hagebutte“, pfiff der Pfeifer sofort. „Hagebutte bei Wind, Pfefferminz bei Sonne. Das weiß doch jeder Matrose.“\n\nFrau Selma riss die Augen auf, und dann lachte sie so laut, dass zwei Tauben vom Budendach flatterten. Bald sprach es sich herum. Ein Kessel, der redet! Ein Kessel, der Ratschläge gibt! Die Schlange vor Malus Fischkiste wurde länger und länger, und der Pfeifer genoss jede Minute. Er erzählte von Kapitänen, die er nie getroffen hatte, und von Stürmen, die er nie erlebt hatte, und jeder glaubte ihm ein bisschen.\n\nGegen Mittag kam Frau Ohlsen über das Eis, auf einen Stock gestützt, aber mit roten Wangen. „Mein Ofen brennt“, sagte sie und drückte Malus Hand. „Zum ersten Mal seit einer Woche. Ein Hund hat mir das Holz gebracht. Ein Hund!“\n\nMalu goss ihr den größten Becher ein, den sie hatte.\n\nAls Letzter kam Herr Knauserich. Er trug einen anderen Mantel, der ihm etwas zu kurz war, und kein Notizbuch. Eine Weile stand er nur da und schaute auf die Schlange und auf die Leute, die mit dampfenden Bechern um das große Feuer saßen.\n\n„Was kostet ein Becher?“, fragte er schließlich.\n\n„Nichts“, sagte Malu. „Steht doch auf dem Schild.“\n\n„Dann“, sagte Herr Knauserich und räusperte sich, „dann hätte ich gern einen. Und ich möchte morgen helfen, wenn ihr wieder hier steht. Ich kann Holz hacken. Das kann ich wirklich gut.“\n\nMalu reichte ihm einen Becher Hagebuttentee und schob gleich noch eine Waffel hinterher. Der Pfeifer stieß einen langen, zufriedenen Pfiff aus, der über den ganzen Eismarkt schallte, und für einen Moment drehten sich alle zu der kleinen Fischkiste um und hoben ihre Becher.",
+        "approach": "whiteboard-story-direct",
+        "generatedAt": "2026-01-01T00:00:05.000Z"
+      }
+    }
+  ]
+}

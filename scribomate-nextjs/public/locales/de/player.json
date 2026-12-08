@@ -1,0 +1,48 @@
+{
+  "player": {
+    "title": "Hörbuch",
+    "back": "Zurück",
+    "controls": {
+      "play": "Abspielen",
+      "pause": "Pause",
+      "previousChapter": "Vorheriges Kapitel",
+      "nextChapter": "Nächstes Kapitel",
+      "skipBack": "15 Sekunden zurück",
+      "skipForward": "15 Sekunden vor",
+      "menu": "Menü"
+    },
+    "tracklist": {
+      "title": "Kapitel",
+      "chapter": "Kapitel {{number}}",
+      "notVertonized": "Noch nicht vertont",
+      "vertonize": "Vertonen",
+      "processing": "Wird vertont…",
+      "loading": "Wird geladen…",
+      "contentChanged": "Inhalt seit Vertonung geändert"
+    },
+    "menu": {
+      "speed": "Geschwindigkeit",
+      "speedNormal": "Normal",
+      "volume": "Lautstärke",
+      "sleepTimer": "Sleep-Timer",
+      "sleepTimerOff": "Aus",
+      "sleepTimerMinutes": "{{minutes}} Min",
+      "sleepTimerActive": "Stoppt in {{time}}"
+    },
+    "chapterCounter": "Kapitel {{current}} von {{total}}",
+    "empty": {
+      "title": "Noch kein Audio",
+      "description": "Vertone das erste Kapitel, um dein Hörbuch zu starten.",
+      "cta": "Erstes Kapitel vertonen"
+    },
+    "auth": {
+      "bannerTitle": "Google-Drive-Verbindung läuft ab",
+      "bannerDescription": "Bitte verbinde dein Google-Drive-Konto neu, damit deine Audio-Dateien wieder geladen werden können.",
+      "reconnect": "Neu verbinden"
+    },
+    "errors": {
+      "loadFailed": "Hörbuch konnte nicht geladen werden",
+      "backToHome": "Zurück zur Startseite"
+    }
+  }
+}

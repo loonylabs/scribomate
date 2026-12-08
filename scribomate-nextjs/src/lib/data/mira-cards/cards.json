@@ -1,0 +1,2279 @@
+{
+  "version": 1,
+  "lastUpdated": "2026-05-28",
+  "feature": "mira-cards",
+  "cards": [
+    {
+      "id": "hero-dragon-borian",
+      "archetype": "hero",
+      "rarity": "epic",
+      "symbol": "❋",
+      "tone": "red",
+      "image_path": "cards/hero-dragon-borian.webp",
+      "i18n": {
+        "de": {
+          "name": "Borian, der schüchterne Drache",
+          "whisper": "So groß wie ein Berg, so leise wie ein Geheimnis am Morgen.",
+          "persona": {
+            "name": "Borian",
+            "pronoun": "er",
+            "strength": "kann mit einem leisen Atemzug Nebel zur Seite schieben",
+            "weakness": "wird verlegen, sobald jemand seinen Namen laut ausspricht",
+            "bio": "Borian ist so groß wie ein Berg und so leise wie ein Geheimnis. Statt zu brüllen erzählt er lieber Witze — aber nur in seine eigenen Schuppen hinein."
+          }
+        },
+        "en": {
+          "name": "Borian, the Shy Dragon",
+          "whisper": "Mountain-sized, hush-quiet, and rather embarrassed about the smoke.",
+          "persona": {
+            "name": "Borian",
+            "pronoun": "he",
+            "strength": "can push aside fog with a single quiet breath",
+            "weakness": "blushes the colour of berries when someone says his name aloud",
+            "bio": "Borian is mountain-sized and hush-quiet. Instead of roaring, he prefers to tell jokes — but only into his own scales."
+          }
+        }
+      },
+      "tags": [
+        "nebel-dämmer",
+        "schüchtern",
+        "still-leise",
+        "mutig",
+        "magisch"
+      ]
+    },
+    {
+      "id": "hero-mole-mortimer",
+      "archetype": "hero",
+      "rarity": "common",
+      "symbol": "◊",
+      "tone": "amber",
+      "image_path": "cards/hero-mole-mortimer.webp",
+      "i18n": {
+        "de": {
+          "name": "Mortimer, der lesende Maulwurf",
+          "whisper": "Gräbt nicht nach Würmern — er gräbt nach Büchern.",
+          "persona": {
+            "name": "Mortimer",
+            "pronoun": "er",
+            "strength": "findet jedes verlegte Buch — egal in welchem Tunnel oder Regal",
+            "weakness": "vergisst die Welt um sich herum, sobald ein Satz spannend wird",
+            "bio": "Mortimer trägt eine viel zu große Brille auf seiner Samtnase und gräbt nicht nach Würmern, sondern nach Lese-Ecken. In seiner Manteltasche steckt immer ein Lesezeichen aus Birkenrinde."
+          }
+        },
+        "en": {
+          "name": "Mortimer, the Reading Mole",
+          "whisper": "Digs not for worms — but for the next chapter.",
+          "persona": {
+            "name": "Mortimer",
+            "pronoun": "he",
+            "strength": "finds every misplaced book — no matter the tunnel or shelf",
+            "weakness": "forgets the world around him the moment a sentence becomes interesting",
+            "bio": "Mortimer wears spectacles far too large for his velvet nose, and digs for reading nooks instead of worms. A birchbark bookmark is always tucked in his coat pocket."
+          }
+        }
+      },
+      "tags": [
+        "höhle-tief",
+        "klug-weise",
+        "gemütlich",
+        "neugierig"
+      ]
+    },
+    {
+      "id": "hero-astronaut-mara",
+      "archetype": "hero",
+      "rarity": "epic",
+      "symbol": "☉",
+      "tone": "cyan",
+      "image_path": "cards/hero-astronaut-mara.webp",
+      "i18n": {
+        "de": {
+          "name": "Mara, die Astronautin im Pyjama",
+          "whisper": "Vor dem Schlafengehen kehrt sie noch eben die Milchstraße auf.",
+          "persona": {
+            "name": "Mara",
+            "pronoun": "sie",
+            "strength": "stolpert nie über Worte — sie hat sie alle in einer kleinen Sterne-Liste dabei",
+            "weakness": "kann nicht einschlafen, solange am Himmel noch ein einziger Stern krumm hängt",
+            "bio": "Mara ist klein, neugierig und immer im blau-gestreiften Pyjama. Sie nimmt ihren Besen mit ins Bett — man weiß ja nie, ob nicht doch noch Sternenstaub auf den Dielen liegt."
+          }
+        },
+        "en": {
+          "name": "Mara, the Astronaut in Pyjamas",
+          "whisper": "Before bedtime she still has the Milky Way to sweep up.",
+          "persona": {
+            "name": "Mara",
+            "pronoun": "she",
+            "strength": "never stumbles over words — she keeps them all in a small star-list in her pocket",
+            "weakness": "cannot fall asleep while a single star still hangs crookedly in the sky",
+            "bio": "Mara is small, curious, and always in striped pyjamas. She takes her broom to bed — you never know when stardust might gather on the floorboards."
+          }
+        }
+      },
+      "tags": [
+        "himmel",
+        "neugierig",
+        "verspielt",
+        "traumhaft"
+      ]
+    },
+    {
+      "id": "hero-pirate-finn",
+      "archetype": "hero",
+      "rarity": "common",
+      "symbol": "⚓",
+      "tone": "orange",
+      "image_path": "cards/hero-pirate-finn.webp",
+      "i18n": {
+        "de": {
+          "name": "Finn, der Pirat ohne Schatz",
+          "whisper": "Sammelt keine Münzen — er sammelt Geschichten anderer Häfen.",
+          "persona": {
+            "name": "Finn",
+            "pronoun": "er",
+            "strength": "erkennt jeden Hafen an der Stimme der Möwen",
+            "weakness": "kann nicht NEIN sagen, sobald jemand eine Geschichte tauschen möchte",
+            "bio": "Finn trägt einen Hut, der drei Nummern zu groß ist, und reist mit einem Papagei, der vermutlich klüger ist als er. Statt Gold sammelt er Geschichten anderer Häfen."
+          }
+        },
+        "en": {
+          "name": "Finn, the Pirate without Treasure",
+          "whisper": "Collects no coin, only stories from harbours along the coast.",
+          "persona": {
+            "name": "Finn",
+            "pronoun": "he",
+            "strength": "knows every harbour by the call of its gulls",
+            "weakness": "cannot say no when someone offers to trade a story",
+            "bio": "Finn wears a hat three sizes too big and travels with a parrot who is almost certainly cleverer than he is. He collects no coin — only the stories of other harbours."
+          }
+        }
+      },
+      "tags": [
+        "wasser",
+        "neugierig",
+        "freundlich",
+        "klang-musik"
+      ]
+    },
+    {
+      "id": "hero-snow-leopard-nuru",
+      "archetype": "hero",
+      "rarity": "magic",
+      "symbol": "❀",
+      "tone": "cyan",
+      "image_path": "cards/hero-snow-leopard-nuru.webp",
+      "i18n": {
+        "de": {
+          "name": "Nuru, der Schneeleopard",
+          "whisper": "Stiller als Schnee, neugieriger als die Sterne über dem Pass.",
+          "persona": {
+            "name": "Nuru",
+            "pronoun": "er",
+            "strength": "geht so still, dass selbst der Schnee unter seinen Pfoten nicht knirscht",
+            "weakness": "kann einer fremden Spur nicht widerstehen — selbst wenn der Tag fast vorbei ist",
+            "bio": "Nuru hat türkise Augen und ein Fell wie Wind über Schnee. Wenn er auf einem Pass steht, sieht es aus, als warte er den ganzen Tag schon auf eine bestimmte Frage."
+          }
+        },
+        "en": {
+          "name": "Nuru, the Snow Leopard",
+          "whisper": "Quieter than snow, more curious than the stars above the pass.",
+          "persona": {
+            "name": "Nuru",
+            "pronoun": "he",
+            "strength": "walks so quietly that not even the snow creaks beneath his paws",
+            "weakness": "cannot resist an unfamiliar set of tracks — even when the day is almost done",
+            "bio": "Nuru has turquoise eyes and a coat like wind over snow. When he stands on a pass, he looks as though he's been waiting all day for one particular question."
+          }
+        }
+      },
+      "tags": [
+        "berg",
+        "still-leise",
+        "neugierig",
+        "geheimnisvoll"
+      ]
+    },
+    {
+      "id": "hero-wizard-wim",
+      "archetype": "hero",
+      "rarity": "magic",
+      "symbol": "✧",
+      "tone": "violet",
+      "image_path": "cards/hero-wizard-wim.webp",
+      "i18n": {
+        "de": {
+          "name": "Wim, der müde Magier",
+          "whisper": "Seine besten Zaubertricks geschehen, wenn niemand zuschaut.",
+          "persona": {
+            "name": "Wim",
+            "pronoun": "er",
+            "strength": "kann jeden Knoten lösen — auch die in einem Gedanken",
+            "weakness": "seine besten Zaubertricks gelingen nur, wenn niemand zuschaut",
+            "bio": "Wim trägt einen violetten Samtmantel mit Tee-Flecken und einen Hut, der oft müder schaut als sein Besitzer. Wenn er gähnt, fallen kleine Sterne aus seinem Mund."
+          }
+        },
+        "en": {
+          "name": "Wim, the Weary Magician",
+          "whisper": "His finest tricks happen when the audience looks away.",
+          "persona": {
+            "name": "Wim",
+            "pronoun": "he",
+            "strength": "can untangle any knot — including the ones inside a thought",
+            "weakness": "his finest tricks only succeed when nobody is watching",
+            "bio": "Wim wears a violet velvet coat dotted with tea-stains and a hat that often looks more tired than its owner. When he yawns, tiny stars fall from his mouth."
+          }
+        }
+      },
+      "tags": [
+        "magisch",
+        "klug-weise",
+        "geduldig",
+        "gemütlich"
+      ]
+    },
+    {
+      "id": "hero-firefly-pim",
+      "archetype": "hero",
+      "rarity": "common",
+      "symbol": "✿",
+      "tone": "amber",
+      "image_path": "cards/hero-firefly-pim.webp",
+      "i18n": {
+        "de": {
+          "name": "Pim, das Glühwürmchen mit Sorgen",
+          "whisper": "Ein winziges Licht, das eine ganze Sommernacht überzeugen muss.",
+          "persona": {
+            "name": "Pim",
+            "pronoun": "es",
+            "strength": "kann eine ganze Sommernacht erhellen, wenn alle anderen Lichter ausgeknipst sind",
+            "weakness": "zweifelt nach jedem Blinken, ob das Blinken hell genug war",
+            "bio": "Pim ist kleiner als ein Daumennagel, mit großen ernsten Augen und einem Glühen, das es selbst nicht recht ernst nimmt. Trotzdem fliegt es jeden Abend pflichtbewusst los."
+          }
+        },
+        "en": {
+          "name": "Pim, the Worried Firefly",
+          "whisper": "One small light with a whole summer night to convince.",
+          "persona": {
+            "name": "Pim",
+            "pronoun": "it",
+            "strength": "can light an entire summer night when every other lamp has gone out",
+            "weakness": "questions, after every flicker, whether the flicker was bright enough",
+            "bio": "Pim is smaller than a thumbnail, with great earnest eyes and a glow it doesn't quite take seriously. Even so, it flies out every evening, dutifully on time."
+          }
+        }
+      },
+      "tags": [
+        "licht-strahlend",
+        "schüchtern",
+        "still-leise",
+        "mutig"
+      ]
+    },
+    {
+      "id": "hero-unicorn-senna",
+      "archetype": "hero",
+      "rarity": "legendary",
+      "symbol": "♛",
+      "tone": "mint",
+      "image_path": "cards/hero-unicorn-senna.webp",
+      "i18n": {
+        "de": {
+          "name": "Senna, das beschlagene Einhorn",
+          "whisper": "Silbern beschlagen — und trotzdem barfuß durch die Wiese.",
+          "persona": {
+            "name": "Senna",
+            "pronoun": "sie",
+            "strength": "kann durch jeden noch so dichten Nebel sehen — bis zum Horizont",
+            "weakness": "wird rot, sobald jemand das Wort 'Pferd' sagt",
+            "bio": "Senna hat vier silberne Hufeisen vom alten Schmied im Tal — und läuft trotzdem am liebsten barfuß. In einer kleinen Glasflasche an ihrem Hals sammelt sie heimlich Tautropfen."
+          }
+        },
+        "en": {
+          "name": "Senna, the Shod Unicorn",
+          "whisper": "Shod in silver — and yet barefoot through the meadow.",
+          "persona": {
+            "name": "Senna",
+            "pronoun": "she",
+            "strength": "can see through any fog, however thick, all the way to the horizon",
+            "weakness": "blushes the moment someone says the word 'horse'",
+            "bio": "Senna has four silver shoes from the old smith in the valley — and walks barefoot anyway. In a tiny glass bottle around her neck she secretly collects dewdrops."
+          }
+        }
+      },
+      "tags": [
+        "wald",
+        "magisch",
+        "schüchtern",
+        "freundlich"
+      ]
+    },
+    {
+      "id": "setting-echo-wood",
+      "archetype": "setting",
+      "rarity": "epic",
+      "symbol": "◆",
+      "tone": "green",
+      "image_path": "cards/setting-echo-wood.webp",
+      "i18n": {
+        "de": {
+          "name": "Der Echo-Wald",
+          "whisper": "Wo jedes Wort zweimal lebt — einmal echt, einmal als Echo.",
+          "persona": {
+            "strength": "schenkt zurück, was du brauchst — wenn du es laut sagst",
+            "weakness": "verschluckt manche Worte ganz und gar, niemand weiß warum",
+            "bio": "Die Birken sind so alt, dass sie sich an jede Geschichte erinnern. Wer hier flüstert, hört oft eine zweite Stimme antworten, die selbst flüstert."
+          }
+        },
+        "en": {
+          "name": "The Echo Wood",
+          "whisper": "Where every word lives twice — once true, once as echo.",
+          "persona": {
+            "strength": "gives back whatever you need — if you say it aloud",
+            "weakness": "swallows some words entirely, and no one knows why",
+            "bio": "The birches here are so old they remember every story. Whisper among them, and you'll often hear a second voice answer — itself a whisper."
+          }
+        }
+      },
+      "tags": [
+        "wald",
+        "geheimnisvoll",
+        "klang-musik",
+        "still-leise"
+      ]
+    },
+    {
+      "id": "setting-cloud-castle",
+      "archetype": "setting",
+      "rarity": "magic",
+      "symbol": "♜",
+      "tone": "cyan",
+      "image_path": "cards/setting-cloud-castle.webp",
+      "i18n": {
+        "de": {
+          "name": "Die Wolken-Burg",
+          "whisper": "Nur freitags zu Hause — und nur bei höflichem Regen.",
+          "persona": {
+            "strength": "ist von jedem Sturm aus erreichbar — man muss nur höflich nach oben klopfen",
+            "weakness": "ist nur freitags zu Hause, an allen anderen Tagen treibt sie wer-weiß-wo",
+            "bio": "Eine Burg aus rosa Nebel und Regen-Vorhängen, gebaut auf Wolken, die nur freitags stillstehen. Wer hineingelassen wird, vergisst sofort, wie spät es eigentlich ist."
+          }
+        },
+        "en": {
+          "name": "The Cloud Castle",
+          "whisper": "Only in on Fridays — and only for polite rain.",
+          "persona": {
+            "strength": "is reachable from any storm — one need only knock politely upward",
+            "weakness": "is only at home on Fridays, drifting heaven-knows-where the rest of the week",
+            "bio": "A castle of pink mist and rain-curtains, perched on clouds that hold still only on Fridays. Anyone let inside forgets at once what time it actually is."
+          }
+        }
+      },
+      "tags": [
+        "himmel",
+        "traumhaft",
+        "nebel-dämmer",
+        "magisch"
+      ]
+    },
+    {
+      "id": "setting-library-under-hill",
+      "archetype": "setting",
+      "rarity": "common",
+      "symbol": "◊",
+      "tone": "amber",
+      "image_path": "cards/setting-library-under-hill.webp",
+      "i18n": {
+        "de": {
+          "name": "Die Berg-Bibliothek",
+          "whisper": "Die Bücher flüstern leiser, weil oben die Welt schläft.",
+          "persona": {
+            "strength": "beherbergt zu jeder Frage mindestens drei Bücher mit unterschiedlichen Antworten",
+            "weakness": "verliert Besucher gerne in einer Lese-Ecke, aus der sie tagelang nicht herausfinden",
+            "bio": "Tief unter einem Berg windet sich die Bibliothek in Spiralen aus Bücherregalen nach oben. Die Bücher hier flüstern leiser als andere — die Welt schläft eine Etage über ihnen."
+          }
+        },
+        "en": {
+          "name": "The Hidden Library",
+          "whisper": "The books here whisper — the world is asleep above.",
+          "persona": {
+            "strength": "holds at least three books with different answers to every question",
+            "weakness": "happily loses its visitors in a reading-nook for days at a time",
+            "bio": "Deep beneath a hill the library spirals upward in shelves of books. The books here whisper softer than others — the world is asleep one floor above."
+          }
+        }
+      },
+      "tags": [
+        "höhle-tief",
+        "gemütlich",
+        "klug-weise",
+        "still-leise"
+      ]
+    },
+    {
+      "id": "setting-star-atelier",
+      "archetype": "setting",
+      "rarity": "magic",
+      "symbol": "☉",
+      "tone": "violet",
+      "image_path": "cards/setting-star-atelier.webp",
+      "i18n": {
+        "de": {
+          "name": "Das Sterne-Atelier",
+          "whisper": "Hier wird jeden Abend ein neuer Stern zugeschnitten.",
+          "persona": {
+            "strength": "schneidet jeden Abend einen neuen Stern frisch zu — kein zweiter sieht gleich aus",
+            "weakness": "verliert manchmal einen Stern ins Treppenhaus, und der Sturz dauert dann etwas",
+            "bio": "Ein kosmisches Atelier, das durch den Sternenhimmel treibt. Staffeleien, Pinsel und kleine Planeten liegen zwischen den Werkzeugen — und am Ende jedes Abends hängt ein neuer Stern am Himmel."
+          }
+        },
+        "en": {
+          "name": "The Star Atelier",
+          "whisper": "Each evening a fresh star is cut and hung.",
+          "persona": {
+            "strength": "cuts a fresh star every evening — no two ever look alike",
+            "weakness": "occasionally drops one into the stairwell, and the fall takes a while",
+            "bio": "A cosmic studio drifting through the starry sky. Easels, brushes and tiny planets lie among the tools — and by the end of each evening a fresh star hangs in the sky."
+          }
+        }
+      },
+      "tags": [
+        "himmel",
+        "kreativ",
+        "magisch",
+        "licht-strahlend"
+      ]
+    },
+    {
+      "id": "setting-moonharbour",
+      "archetype": "setting",
+      "rarity": "epic",
+      "symbol": "☽",
+      "tone": "violet",
+      "image_path": "cards/setting-moonharbour.webp",
+      "i18n": {
+        "de": {
+          "name": "Der Mondhafen",
+          "whisper": "Wo Papierboote endlich anlegen dürfen, weil sie keine Karte mehr brauchen.",
+          "persona": {
+            "strength": "nimmt jedes Papierschiff auf, das den Weg hierher findet — ohne Frage nach Herkunft",
+            "weakness": "ist nur bei Mondlicht sichtbar, am Tag liegt hier nur leerer Strand",
+            "bio": "Ein stiller Hafen mit silbernem Holzsteg, in dem Papierschiffe endlich anlegen dürfen. Lampen brennen auf hohen Eisenpfählen — Karten braucht hier niemand mehr."
+          }
+        },
+        "en": {
+          "name": "Moonharbour",
+          "whisper": "Where paper boats may finally moor, no chart required.",
+          "persona": {
+            "strength": "welcomes every paper boat that finds its way here — no questions about origin",
+            "weakness": "is only visible by moonlight; by day, only an empty stretch of shore remains",
+            "bio": "A quiet harbour with silver-wood piers, where paper boats may finally moor. Lanterns burn on tall iron posts — and nobody here needs a chart anymore."
+          }
+        }
+      },
+      "tags": [
+        "wasser",
+        "traumhaft",
+        "still-leise",
+        "melancholisch"
+      ]
+    },
+    {
+      "id": "setting-frost-river",
+      "archetype": "setting",
+      "rarity": "common",
+      "symbol": "❀",
+      "tone": "cyan",
+      "image_path": "cards/setting-frost-river.webp",
+      "i18n": {
+        "de": {
+          "name": "Der Frostfluss",
+          "whisper": "Im Winter so still, dass man die Fische über sich lesen hört.",
+          "persona": {
+            "strength": "trägt unter seinem Eis alle Geräusche der Tiefe leise nach oben",
+            "weakness": "bricht ein, sobald jemand nicht mehr leise genug auftritt",
+            "bio": "Ein still gefrorener Fluss, der durch einen schneebedeckten Tannenwald verläuft. Im Winter ist sein Eis so klar, dass man die Fische über sich lesen hören kann."
+          }
+        },
+        "en": {
+          "name": "The Frost River",
+          "whisper": "So still in winter you can hear the fish reading overhead.",
+          "persona": {
+            "strength": "carries every sound from its depths softly upward through the ice",
+            "weakness": "cracks open the moment someone forgets to step quietly",
+            "bio": "A silently frozen river winding through a snow-bound pine forest. In winter its ice is so clear you can hear the fish reading overhead."
+          }
+        }
+      },
+      "tags": [
+        "wasser",
+        "still-leise",
+        "geheimnisvoll",
+        "melancholisch"
+      ]
+    },
+    {
+      "id": "setting-lantern-workshop",
+      "archetype": "setting",
+      "rarity": "common",
+      "symbol": "✧",
+      "tone": "orange",
+      "image_path": "cards/setting-lantern-workshop.webp",
+      "i18n": {
+        "de": {
+          "name": "Die Laternenwerkstatt",
+          "whisper": "Hier wird der Mond aus Papier zugeschnitten — jeden Abend neu.",
+          "persona": {
+            "strength": "fertigt jeden Abend einen neuen Papier-Mond — nie zweimal in derselben Größe",
+            "weakness": "lässt das letzte Licht aus, sobald niemand mehr zur Arbeit greift",
+            "bio": "Eine warme Holzwerkstatt mit bunten Laternen an Fäden. Scheren und farbiges Papier liegen ordentlich auf dem Tisch — alles wartet auf den Abend."
+          }
+        },
+        "en": {
+          "name": "The Lantern Workshop",
+          "whisper": "Here the moon is cut from paper — every evening, freshly.",
+          "persona": {
+            "strength": "fashions a fresh paper-moon every evening — never twice the same size",
+            "weakness": "lets the last lamp go out the moment no one picks up the work",
+            "bio": "A warm wooden workshop with colourful lanterns on threads. Scissors and coloured paper lie neatly on the table — everything is waiting for evening."
+          }
+        }
+      },
+      "tags": [
+        "werkstatt-bau",
+        "gemütlich",
+        "kreativ",
+        "licht-strahlend"
+      ]
+    },
+    {
+      "id": "setting-singing-gorge",
+      "archetype": "setting",
+      "rarity": "magic",
+      "symbol": "⌬",
+      "tone": "mint",
+      "image_path": "cards/setting-singing-gorge.webp",
+      "i18n": {
+        "de": {
+          "name": "Die singende Schlucht",
+          "whisper": "Eine Brücke aus Tönen — falsch summen heißt fallen.",
+          "persona": {
+            "strength": "schenkt jedem, der den richtigen Ton trifft, eine Brücke aus Musik",
+            "weakness": "frisst jeden falsch gesummten Ton — und nimmt manchmal die Brücke gleich mit",
+            "bio": "Eine tiefe Schlucht, die nur über eine Brücke aus glühenden Notenzeichen überquert werden kann. Wer den Ton hält, kommt hinüber — wer nicht, fällt."
+          }
+        },
+        "en": {
+          "name": "The Singing Gorge",
+          "whisper": "A bridge of notes — sing it wrong and you fall.",
+          "persona": {
+            "strength": "grants anyone who finds the right note a bridge made of music",
+            "weakness": "devours every wrong-hummed note — and sometimes the bridge with it",
+            "bio": "A deep gorge that can be crossed only by a bridge of glowing notes. Whoever holds the tune crosses safely — whoever does not, falls."
+          }
+        }
+      },
+      "tags": [
+        "berg",
+        "klang-musik",
+        "mutig-heldenhaft",
+        "magisch"
+      ]
+    },
+    {
+      "id": "conflict-lost-laugh",
+      "archetype": "conflict",
+      "rarity": "magic",
+      "symbol": "❋",
+      "tone": "violet",
+      "image_path": "cards/conflict-lost-laugh.webp",
+      "i18n": {
+        "de": {
+          "name": "Das verlorene Lachen",
+          "whisper": "Eben noch war es da — jetzt nur noch Stille.",
+          "persona": {
+            "strength": "ist nicht weit weg — meistens nur einen Atemzug entfernt",
+            "weakness": "kommt nicht zurück, solange man verzweifelt sucht",
+            "bio": "Ein Lachen, das eben noch da war und jetzt nirgendwo. Es wartet selten an dem Ort, an dem es verschwunden ist."
+          }
+        },
+        "en": {
+          "name": "The Misplaced Laughter",
+          "whisper": "Here a moment ago — now only the quiet remains.",
+          "persona": {
+            "strength": "is rarely far away — most often only a single breath off",
+            "weakness": "will not return for as long as someone hunts it desperately",
+            "bio": "A laugh that was here a moment ago and is nowhere now. It rarely waits at the place where it vanished."
+          }
+        }
+      },
+      "tags": [
+        "verspielt",
+        "melancholisch",
+        "geheimnisvoll"
+      ]
+    },
+    {
+      "id": "conflict-quarrel",
+      "archetype": "conflict",
+      "rarity": "common",
+      "symbol": "◈",
+      "tone": "red",
+      "image_path": "cards/conflict-quarrel.webp",
+      "i18n": {
+        "de": {
+          "name": "Der ungelöste Streit",
+          "whisper": "Zwei Freunde, ein zerbrochener Krug, ein Wort zu viel.",
+          "persona": {
+            "strength": "zerbricht meistens an einem einzigen ehrlichen Wort",
+            "weakness": "wird größer, je länger man ihn auf der Schulter trägt",
+            "bio": "Zwei Freunde, ein zerbrochener Krug, ein Wort zu viel. Der Streit liegt zwischen beiden wie ein Stein, den keiner wegnehmen will."
+          }
+        },
+        "en": {
+          "name": "The Quarrel Unresolved",
+          "whisper": "Two friends, one broken jug, one word said in haste.",
+          "persona": {
+            "strength": "usually breaks apart at a single honest word",
+            "weakness": "grows heavier the longer someone carries it on their shoulder",
+            "bio": "Two friends, a broken jug, a word said in haste. The quarrel lies between them like a stone neither one will lift away."
+          }
+        }
+      },
+      "tags": [
+        "zuhause-stadt",
+        "melancholisch",
+        "freundlich"
+      ]
+    },
+    {
+      "id": "conflict-forgotten-name",
+      "archetype": "conflict",
+      "rarity": "common",
+      "symbol": "◊",
+      "tone": "amber",
+      "image_path": "cards/conflict-forgotten-name.webp",
+      "i18n": {
+        "de": {
+          "name": "Der vergessene Name",
+          "whisper": "Er liegt irgendwo unter der Zunge — fast schon greifbar.",
+          "persona": {
+            "strength": "liegt fast schon auf der Zungenspitze — ein Lied, ein Geruch reicht oft",
+            "weakness": "verschwindet wieder, sobald jemand zu sehr nachfragt",
+            "bio": "Ein Name kann sich verstecken — hinter einem Geräusch, einem Geruch, einem Lied. Er kommt zurück, wenn man aufhört zu jagen."
+          }
+        },
+        "en": {
+          "name": "The Forgotten Name",
+          "whisper": "It rests somewhere just beneath the tongue, almost in reach.",
+          "persona": {
+            "strength": "rests almost on the tip of the tongue — a song, a scent often suffices",
+            "weakness": "vanishes again the moment someone asks too earnestly",
+            "bio": "A name can hide — behind a sound, a scent, a song. It returns once you stop chasing it."
+          }
+        }
+      },
+      "tags": [
+        "geheimnisvoll",
+        "melancholisch",
+        "klang-musik"
+      ]
+    },
+    {
+      "id": "conflict-cold-winter-day",
+      "archetype": "conflict",
+      "rarity": "common",
+      "symbol": "❀",
+      "tone": "cyan",
+      "image_path": "cards/conflict-cold-winter-day.webp",
+      "i18n": {
+        "de": {
+          "name": "Der kälteste Wintertag",
+          "whisper": "Das Holz im Schuppen ist alle, der Frost klopft am Fenster.",
+          "persona": {
+            "strength": "lässt jeden zusammenrücken, der noch ein Stück Decke übrig hat",
+            "weakness": "knipst jedes Feuer aus, das nicht laufend gepflegt wird",
+            "bio": "Frost klopft an die Fensterscheibe, der Schuppen ist leer, der Tag wird nicht heller. Wer hier durch will, muss erfindungsreich werden."
+          }
+        },
+        "en": {
+          "name": "The Coldest Winter Day",
+          "whisper": "The woodshed stands empty, and frost knocks at the windowpane.",
+          "persona": {
+            "strength": "draws together anyone who still has a corner of blanket to spare",
+            "weakness": "extinguishes any fire that isn't constantly tended",
+            "bio": "Frost knocks at the windowpane, the woodshed lies empty, the day refuses to grow brighter. Whoever wants through must become inventive."
+          }
+        }
+      },
+      "tags": [
+        "zuhause-stadt",
+        "gemütlich",
+        "fürsorglich",
+        "geduldig"
+      ]
+    },
+    {
+      "id": "conflict-stuck-door",
+      "archetype": "conflict",
+      "rarity": "common",
+      "symbol": "♜",
+      "tone": "orange",
+      "image_path": "cards/conflict-stuck-door.webp",
+      "i18n": {
+        "de": {
+          "name": "Die verschlossene Tür",
+          "whisper": "Ein Schloss, drei Schlüssel, und keiner möchte passen.",
+          "persona": {
+            "strength": "öffnet sich für den richtigen Schlüssel — oder die richtige Frage",
+            "weakness": "bleibt zu, solange jemand mit Gewalt zerrt",
+            "bio": "Eine Tür, ein Schloss, drei Schlüssel — und keiner möchte passen. Manchmal liegt der vierte irgendwo gleich nebenan."
+          }
+        },
+        "en": {
+          "name": "The Locked Door",
+          "whisper": "One lock, three keys, not one inclined to fit.",
+          "persona": {
+            "strength": "opens for the right key — or the right question",
+            "weakness": "stays shut as long as anyone yanks at it by force",
+            "bio": "One door, one lock, three keys — and not one inclined to fit. Sometimes the fourth lies just around the corner."
+          }
+        }
+      },
+      "tags": [
+        "werkstatt-bau",
+        "geheimnisvoll",
+        "geduldig",
+        "klug-weise"
+      ]
+    },
+    {
+      "id": "conflict-stolen-lullaby",
+      "archetype": "conflict",
+      "rarity": "magic",
+      "symbol": "☽",
+      "tone": "violet",
+      "image_path": "cards/conflict-stolen-lullaby.webp",
+      "i18n": {
+        "de": {
+          "name": "Das gestohlene Schlaflied",
+          "whisper": "Jemand schleicht durch die Kinderzimmer — und nimmt die Melodien mit.",
+          "persona": {
+            "strength": "verrät sich oft durch eine einzige falsche Note in der Stille",
+            "weakness": "verstummt für immer, wenn man es zu hastig zurückholen will",
+            "bio": "Jemand schleicht durch die Kinderzimmer und nimmt die Melodien mit. Wer das Schlaflied wiederholen kann, holt es zurück — manchmal."
+          }
+        },
+        "en": {
+          "name": "The Stolen Lullaby",
+          "whisper": "Someone tiptoes from nursery to nursery — and pockets the tunes.",
+          "persona": {
+            "strength": "often gives itself away by a single wrong note in the silence",
+            "weakness": "falls silent forever if someone tries to snatch it back too quickly",
+            "bio": "Someone tiptoes from nursery to nursery, pocketing the tunes. Whoever can hum the lullaby back brings it home — sometimes."
+          }
+        }
+      },
+      "tags": [
+        "klang-musik",
+        "geheimnisvoll",
+        "still-leise",
+        "melancholisch"
+      ]
+    },
+    {
+      "id": "conflict-runaway-shadow",
+      "archetype": "conflict",
+      "rarity": "magic",
+      "symbol": "✧",
+      "tone": "violet",
+      "image_path": "cards/conflict-runaway-shadow.webp",
+      "i18n": {
+        "de": {
+          "name": "Der weggelaufene Schatten",
+          "whisper": "Heute Morgen war er weg — heute Abend will er reden.",
+          "persona": {
+            "strength": "möchte gefunden werden — meistens hat er nur etwas zu sagen",
+            "weakness": "macht jeden traurig, der ihn ohne Erklärung sucht",
+            "bio": "Heute Morgen war er einfach weg, heute Abend will er reden. Schatten haben selten Grund, ohne Grund wegzulaufen."
+          }
+        },
+        "en": {
+          "name": "The Runaway Shadow",
+          "whisper": "Gone by morning — and rather wanting a word by nightfall.",
+          "persona": {
+            "strength": "wants to be found — usually it simply has something to say",
+            "weakness": "saddens anyone who searches for it without an explanation",
+            "bio": "This morning he was simply gone, this evening he rather wants a word. Shadows seldom run off without reason."
+          }
+        }
+      },
+      "tags": [
+        "geheimnisvoll",
+        "nebel-dämmer",
+        "melancholisch"
+      ]
+    },
+    {
+      "id": "conflict-storm-at-door",
+      "archetype": "conflict",
+      "rarity": "common",
+      "symbol": "❋",
+      "tone": "red",
+      "image_path": "cards/conflict-storm-at-door.webp",
+      "i18n": {
+        "de": {
+          "name": "Der höfliche Sturm",
+          "whisper": "Er klopft höflich — und bringt sehr nasse Schuhe mit.",
+          "persona": {
+            "strength": "klopft an, bevor er hereinkommt — anders als andere Stürme",
+            "weakness": "macht alles nass, was nicht rechtzeitig hereingenommen wurde",
+            "bio": "Er klopft höflich und bringt sehr nasse Schuhe mit. Wer ihn einlädt, sollte zwei Tassen Tee bereitstellen."
+          }
+        },
+        "en": {
+          "name": "The Polite Storm",
+          "whisper": "Knocks politely — and brings extremely wet boots along.",
+          "persona": {
+            "strength": "knocks before coming in — unlike most other storms",
+            "weakness": "drenches everything not brought inside in time",
+            "bio": "He knocks politely and brings extremely wet boots along. Anyone who invites him in should set out two cups of tea."
+          }
+        }
+      },
+      "tags": [
+        "zuhause-stadt",
+        "freundlich",
+        "schalkhaft",
+        "verspielt"
+      ]
+    },
+    {
+      "id": "object-glowing-book",
+      "archetype": "object",
+      "rarity": "magic",
+      "symbol": "◊",
+      "tone": "amber",
+      "image_path": "cards/object-glowing-book.webp",
+      "i18n": {
+        "de": {
+          "name": "Lumion, das leuchtende Buch",
+          "whisper": "Nur lesbar, wenn die Lampe nichts mehr zu geben hat.",
+          "persona": {
+            "strength": "leuchtet von selbst, wenn alle anderen Lichter im Raum ausgegangen sind",
+            "weakness": "verschließt sich, wenn jemand zu viele Seiten gleichzeitig blättert",
+            "bio": "Ein altes Buch mit Goldprägung. Seine Seiten sind dünn und vergilbt; manche Worte erscheinen erst, wenn der Raum dunkel genug ist."
+          }
+        },
+        "en": {
+          "name": "Lumion, the Glowing Book",
+          "whisper": "Only legible the moment the lamp has nothing left to give.",
+          "persona": {
+            "strength": "lights itself the moment every other lamp in the room has gone out",
+            "weakness": "shuts itself when someone tries to turn too many pages at once",
+            "bio": "An old book with a gilt cover. Its pages are thin and yellowed; some words appear only when the room is dark enough."
+          }
+        }
+      },
+      "tags": [
+        "licht-strahlend",
+        "magisch",
+        "still-leise",
+        "klug-weise"
+      ]
+    },
+    {
+      "id": "object-cold-key",
+      "archetype": "object",
+      "rarity": "magic",
+      "symbol": "✧",
+      "tone": "cyan",
+      "image_path": "cards/object-cold-key.webp",
+      "i18n": {
+        "de": {
+          "name": "Frostian, der kalte Schlüssel",
+          "whisper": "Sucht das Schloss, das sein Frost-Muster wiedererkennt.",
+          "persona": {
+            "strength": "öffnet jedes Schloss, das schon einmal ein Geheimnis gehütet hat",
+            "weakness": "klemmt jedes andere Schloss, das nicht zu ihm gehört",
+            "bio": "Ein kleiner Schlüssel aus altem Eisen, mit feinen Frost-Mustern entlang der Klinge. In der Hand wird er nicht wärmer — eher fühlt sich die Hand kälter an."
+          }
+        },
+        "en": {
+          "name": "Frostian, the Cold Iron Key",
+          "whisper": "Hunts the lock that recognises its frost-pattern.",
+          "persona": {
+            "strength": "opens any lock that has ever guarded a secret",
+            "weakness": "jams every other lock that does not belong to it",
+            "bio": "A small key of old iron, with delicate frost patterns along its blade. Held in the hand, it does not warm — instead, the hand cools."
+          }
+        }
+      },
+      "tags": [
+        "geheimnisvoll",
+        "magisch",
+        "still-leise"
+      ]
+    },
+    {
+      "id": "object-talking-stone",
+      "archetype": "object",
+      "rarity": "magic",
+      "symbol": "◈",
+      "tone": "green",
+      "image_path": "cards/object-talking-stone.webp",
+      "i18n": {
+        "de": {
+          "name": "Murmelo, der murmelnde Stein",
+          "whisper": "Murmelt — und nur, was im Bachbett seit hundert Sommern liegt.",
+          "persona": {
+            "strength": "sein Murmeln trägt Geheimnisse aus hundert Sommern am Bachbett — wenn der Lauscher still genug ist",
+            "weakness": "verstummt für immer, sobald jemand seine Klänge in Worte fassen will",
+            "bio": "Ein glatter grauer Flussstein, der leise vibriert, wenn man ihn ans Ohr hält. Sein Murmeln klingt wie fernes Wasser unter Eis."
+          }
+        },
+        "en": {
+          "name": "Murmelo, the Murmuring Stone",
+          "whisper": "Murmurs — and only what has rested in the brookbed for a hundred summers.",
+          "persona": {
+            "strength": "its murmur carries secrets from a hundred summers at the brookbed — if the listener is quiet enough",
+            "weakness": "falls silent forever the moment someone tries to put its sounds into words",
+            "bio": "A smooth grey river stone that vibrates quietly when held to the ear. Its murmur sounds like distant water beneath ice."
+          }
+        }
+      },
+      "tags": [
+        "wasser",
+        "still-leise",
+        "klug-weise",
+        "geheimnisvoll"
+      ]
+    },
+    {
+      "id": "object-singing-glass",
+      "archetype": "object",
+      "rarity": "magic",
+      "symbol": "✿",
+      "tone": "violet",
+      "image_path": "cards/object-singing-glass.webp",
+      "i18n": {
+        "de": {
+          "name": "Krista, das singende Glas",
+          "whisper": "Klingt nur bei Mondlicht — und nur, wenn niemand lauscht.",
+          "persona": {
+            "strength": "klingt heller als jede Stimme, wenn der Mond hinter eine Wolke schlüpft",
+            "weakness": "verstummt augenblicklich, sobald jemand absichtlich zuhört",
+            "bio": "Ein dünnes Kristallglas mit feinem Schliff. Im Mondlicht beginnt es leise zu klingen, sobald keine Stimme den Raum füllt."
+          }
+        },
+        "en": {
+          "name": "Krista, the Singing Glass",
+          "whisper": "Rings only by moonlight — and only when nobody listens.",
+          "persona": {
+            "strength": "rings brighter than any voice when the moon slips behind a cloud",
+            "weakness": "falls silent the instant someone deliberately listens",
+            "bio": "A thin crystal goblet with delicate cut. In moonlight, it begins to ring quietly the moment no voice fills the room."
+          }
+        }
+      },
+      "tags": [
+        "klang-musik",
+        "magisch",
+        "still-leise",
+        "schüchtern"
+      ]
+    },
+    {
+      "id": "object-paper-boat",
+      "archetype": "object",
+      "rarity": "common",
+      "symbol": "⚓",
+      "tone": "cyan",
+      "image_path": "cards/object-paper-boat.webp",
+      "i18n": {
+        "de": {
+          "name": "Faltin, das Papierschiff",
+          "whisper": "Aus alten Zeitungen gefaltet — leichter als der Wind, der es trägt.",
+          "persona": {
+            "strength": "fährt durch Sturm und Regenrinne, wo echte Schiffe nicht hinkommen",
+            "weakness": "verliert seine Form, sobald es vollständig durchnässt wird",
+            "bio": "Ein Papierschiff aus den Nachrichten von gestern — Wetterbericht außen, Schlagzeilen innen. Das Segel beult manchmal im Wind, aber das Papier hält."
+          }
+        },
+        "en": {
+          "name": "Faltin, the Paper Boat",
+          "whisper": "Folded from yesterday's news — lighter than the wind that carries it.",
+          "persona": {
+            "strength": "travels through storm and gutter where real ships cannot go",
+            "weakness": "loses its shape the moment it becomes fully soaked",
+            "bio": "A paper boat folded from yesterday's news — weather forecast outside, headlines tucked within. The sail bends sometimes in the wind, but the paper holds."
+          }
+        }
+      },
+      "tags": [
+        "wasser",
+        "mutig",
+        "kreativ",
+        "verspielt"
+      ]
+    },
+    {
+      "id": "object-mended-quilt",
+      "archetype": "object",
+      "rarity": "common",
+      "symbol": "❀",
+      "tone": "amber",
+      "image_path": "cards/object-mended-quilt.webp",
+      "i18n": {
+        "de": {
+          "name": "Fädela, die geflickte Decke",
+          "whisper": "Ein Faden für jeden Tag, an den sich noch jemand erinnert.",
+          "persona": {
+            "strength": "wärmt jeden, der schon einmal etwas Wichtiges verloren hat",
+            "weakness": "wird schwerer, je länger sie getragen wird — als sammelte sie die Tage in sich",
+            "bio": "Eine Patchwork-Decke mit goldenen Stichen entlang der Nähte. Jedes Quadrat zeigt ein anderes Muster, ein anderes Stoffstück — wer sich darin einwickelt, riecht alle auf einmal."
+          }
+        },
+        "en": {
+          "name": "Fädela, the Mended Quilt",
+          "whisper": "A thread for each day still remembered by someone, somewhere.",
+          "persona": {
+            "strength": "warms anyone who has ever lost something important",
+            "weakness": "grows heavier the longer it is carried — as if collecting the days inside itself",
+            "bio": "A patchwork quilt with golden thread along its seams. Each square shows a different pattern, a different fabric scrap — anyone wrapped in it smells all of them at once."
+          }
+        }
+      },
+      "tags": [
+        "gemütlich",
+        "fürsorglich",
+        "melancholisch"
+      ]
+    },
+    {
+      "id": "virtue-courage",
+      "archetype": "virtue",
+      "rarity": "common",
+      "symbol": "❋",
+      "tone": "red",
+      "image_path": "cards/virtue-courage.webp",
+      "i18n": {
+        "de": {
+          "name": "Der Mut",
+          "whisper": "Er ist meist klein, oft müde — und kommt trotzdem mit.",
+          "persona": {
+            "strength": "macht aus kleinen Stimmen große Worte",
+            "weakness": "vergisst manchmal das Zittern in den Knien — aber das ist okay",
+            "bio": "Mut ist meistens klein, oft müde und ein bisschen ängstlich. Er kommt aber trotzdem mit."
+          }
+        },
+        "en": {
+          "name": "Courage",
+          "whisper": "Usually small, often tired — and along for the journey anyway.",
+          "persona": {
+            "strength": "turns small voices into great words",
+            "weakness": "sometimes forgets the tremble in the knees — but that's all right",
+            "bio": "Courage is usually small, often tired, a little afraid. He comes along anyway."
+          }
+        }
+      },
+      "tags": [
+        "mutig",
+        "mutig-heldenhaft",
+        "schüchtern"
+      ]
+    },
+    {
+      "id": "virtue-patience",
+      "archetype": "virtue",
+      "rarity": "common",
+      "symbol": "⚘",
+      "tone": "green",
+      "image_path": "cards/virtue-patience.webp",
+      "i18n": {
+        "de": {
+          "name": "Die Geduld",
+          "whisper": "Wartet, bis der Tee zieht und das Wort sich traut.",
+          "persona": {
+            "strength": "wartet, bis der Tee zieht und das Wort sich traut",
+            "weakness": "wird oft übersehen, weil sie nie auf sich aufmerksam macht",
+            "bio": "Geduld setzt sich gerne neben dich, ohne ein Wort zu sagen. Sie ist da, wenn du sie brauchst — und ein bisschen früher meistens auch."
+          }
+        },
+        "en": {
+          "name": "Patience",
+          "whisper": "Waits for the tea to draw and the word to come.",
+          "persona": {
+            "strength": "waits for the tea to draw and the word to find its courage",
+            "weakness": "is often overlooked because she never draws attention to herself",
+            "bio": "Patience likes to sit beside you without saying a word. She's there when you need her — and usually a little earlier than that."
+          }
+        }
+      },
+      "tags": [
+        "geduldig",
+        "still-leise",
+        "fürsorglich"
+      ]
+    },
+    {
+      "id": "virtue-generosity",
+      "archetype": "virtue",
+      "rarity": "common",
+      "symbol": "✿",
+      "tone": "orange",
+      "image_path": "cards/virtue-generosity.webp",
+      "i18n": {
+        "de": {
+          "name": "Die Großzügigkeit",
+          "whisper": "Teilt das letzte Stück Brot — und behält das kleinere.",
+          "persona": {
+            "strength": "teilt das letzte Stück Brot — und behält das kleinere",
+            "weakness": "vergisst manchmal, sich selbst auch etwas zu nehmen",
+            "bio": "Großzügigkeit gibt, ohne nach dem Preis zu fragen. Sie weiß, dass geteilte Dinge selten weniger werden."
+          }
+        },
+        "en": {
+          "name": "Generosity",
+          "whisper": "Splits the last slice of bread — keeps the smaller half.",
+          "persona": {
+            "strength": "splits the last slice of bread — and keeps the smaller half",
+            "weakness": "sometimes forgets to take a piece for herself",
+            "bio": "Generosity gives without asking the price. She knows that shared things rarely become less."
+          }
+        }
+      },
+      "tags": [
+        "freundlich",
+        "fürsorglich",
+        "gemütlich"
+      ]
+    },
+    {
+      "id": "virtue-curiosity",
+      "archetype": "virtue",
+      "rarity": "common",
+      "symbol": "☉",
+      "tone": "cyan",
+      "image_path": "cards/virtue-curiosity.webp",
+      "i18n": {
+        "de": {
+          "name": "Die Neugier",
+          "whisper": "Öffnet jede Tür mit Schild — wegen des Schildes.",
+          "persona": {
+            "strength": "öffnet jede Tür mit Schild — gerade weil ein Schild daranhängt",
+            "weakness": "vergisst, dass manche Türen aus gutem Grund zu sind",
+            "bio": "Neugier kommt vorbei und bleibt. Sie tippt dir auf die Schulter und zeigt mit dem Finger auf alles, was du noch nicht weißt."
+          }
+        },
+        "en": {
+          "name": "Curiosity",
+          "whisper": "Opens every door bearing a sign — because of the sign.",
+          "persona": {
+            "strength": "opens every door bearing a sign — precisely because there is a sign",
+            "weakness": "forgets that some doors are closed for good reason",
+            "bio": "Curiosity drops by and stays. She taps you on the shoulder and points a finger at everything you don't yet know."
+          }
+        }
+      },
+      "tags": [
+        "neugierig",
+        "verspielt",
+        "eigensinnig"
+      ]
+    },
+    {
+      "id": "virtue-loyalty",
+      "archetype": "virtue",
+      "rarity": "common",
+      "symbol": "❀",
+      "tone": "mint",
+      "image_path": "cards/virtue-loyalty.webp",
+      "i18n": {
+        "de": {
+          "name": "Die Treue",
+          "whisper": "Geht den weiten Weg mit — und fragt nie wieso.",
+          "persona": {
+            "strength": "geht den weiten Weg mit — auch wenn niemand fragt warum",
+            "weakness": "geht manchmal mit, obwohl es klüger wäre umzukehren",
+            "bio": "Treue ist die Stimme, die sagt: „Ich bin trotzdem hier.\" Sie zählt nicht die Tage, sie zählt die Freunde."
+          }
+        },
+        "en": {
+          "name": "Loyalty",
+          "whisper": "Walks the long road beside you — never asks why.",
+          "persona": {
+            "strength": "walks the long road beside you — without asking why",
+            "weakness": "sometimes walks along when it would be wiser to turn back",
+            "bio": "Loyalty is the voice that says, \"I'm here anyway.\" She doesn't count the days, she counts the friends."
+          }
+        }
+      },
+      "tags": [
+        "freundlich",
+        "geduldig",
+        "mutig-heldenhaft"
+      ]
+    },
+    {
+      "id": "virtue-forgiveness",
+      "archetype": "virtue",
+      "rarity": "magic",
+      "symbol": "◈",
+      "tone": "amber",
+      "image_path": "cards/virtue-forgiveness.webp",
+      "i18n": {
+        "de": {
+          "name": "Die Vergebung",
+          "whisper": "Klebt nichts zusammen — sie macht etwas Neues daraus.",
+          "persona": {
+            "strength": "macht aus zwei zerbrochenen Dingen ein neues, drittes",
+            "weakness": "braucht oft mehr Zeit, als man ihr zugesteht",
+            "bio": "Vergebung klebt nichts zusammen — sie macht etwas Neues daraus. Sie braucht zwei: einen, der bittet, und einen, der hört."
+          }
+        },
+        "en": {
+          "name": "Forgiveness",
+          "whisper": "Mends nothing as it was — makes something new instead.",
+          "persona": {
+            "strength": "makes a new third thing out of two broken ones",
+            "weakness": "often needs more time than people are willing to grant",
+            "bio": "Forgiveness mends nothing as it was — she makes something new from it. She needs two: one who asks, and one who listens."
+          }
+        }
+      },
+      "tags": [
+        "geduldig",
+        "freundlich",
+        "klug-weise",
+        "melancholisch"
+      ]
+    },
+    {
+      "id": "hero-storyteller-eldra",
+      "archetype": "hero",
+      "rarity": "legendary",
+      "symbol": "✦",
+      "tone": "amber",
+      "image_path": "cards/hero-storyteller-eldra.webp",
+      "i18n": {
+        "de": {
+          "name": "Eldra, die Geschichten-Hüterin",
+          "whisper": "Sie erinnert sich an jedes Märchen, das je erzählt wurde — und an einige, die noch kommen.",
+          "persona": {
+            "name": "Eldra",
+            "pronoun": "sie",
+            "strength": "kennt jedes Märchen, das je erzählt wurde — und einige, die noch kommen",
+            "weakness": "verwechselt manchmal zwei Geschichten und macht daraus eine dritte, neue",
+            "bio": "Eldra trägt einen langen Mantel aus zusammengenähten Buchseiten und ein Notizbuch, das nie voll wird. Wenn sie zuhört, lehnt sie den Kopf leicht zur Seite, als würde sie einen sehr leisen Ton hören."
+          }
+        },
+        "en": {
+          "name": "Eldra, the Story-Keeper",
+          "whisper": "She remembers every tale ever told — and a few that haven't been yet.",
+          "persona": {
+            "name": "Eldra",
+            "pronoun": "she",
+            "strength": "knows every story ever told — and a few that haven't been yet",
+            "weakness": "sometimes blends two tales into a brand-new third one",
+            "bio": "Eldra wears a long coat of stitched-together book pages and carries a notebook that never fills up. When she listens, she tilts her head as if hearing a very quiet note."
+          }
+        }
+      },
+      "tags": [
+        "klug-weise",
+        "magisch",
+        "gemütlich",
+        "klang-musik"
+      ]
+    },
+    {
+      "id": "hero-sky-whale-tana",
+      "archetype": "hero",
+      "rarity": "legendary",
+      "symbol": "☽",
+      "tone": "cyan",
+      "image_path": "cards/hero-sky-whale-tana.webp",
+      "i18n": {
+        "de": {
+          "name": "Tana, der Wal des Himmels",
+          "whisper": "Manchmal hört man sein leises Lied, wenn die Wolken sich teilen.",
+          "persona": {
+            "name": "Tana",
+            "pronoun": "er",
+            "strength": "kann zwischen Wolken-Schichten reisen, wo niemand sonst Wege sieht",
+            "weakness": "vergisst manchmal, dass er ein Wal ist — und versucht, einen Berg zu schwimmen",
+            "bio": "Tana ist riesig, weiß und leuchtet schwach in der Dämmerung. Sein Atem klingt wie ein leises Lied, das nur Vögel und Kinder verstehen."
+          }
+        },
+        "en": {
+          "name": "Tana, the Sky-Whale",
+          "whisper": "Sometimes you can hear his quiet song when the clouds part.",
+          "persona": {
+            "name": "Tana",
+            "pronoun": "he",
+            "strength": "can travel between layers of cloud where no one else sees a path",
+            "weakness": "sometimes forgets he is a whale — and tries to swim a mountain",
+            "bio": "Tana is huge, white, and faintly glowing at dusk. His breath sounds like a quiet song that only birds and children understand."
+          }
+        }
+      },
+      "tags": [
+        "himmel",
+        "klang-musik",
+        "magisch",
+        "traumhaft"
+      ]
+    },
+    {
+      "id": "hero-king-folkmar",
+      "archetype": "hero",
+      "rarity": "epic",
+      "symbol": "♜",
+      "tone": "violet",
+      "image_path": "cards/hero-king-folkmar.webp",
+      "i18n": {
+        "de": {
+          "name": "Folkmar, der König mit der zu schweren Krone",
+          "whisper": "Trägt seine Krone tagsüber — und am Abend manchmal als Topf für Suppe.",
+          "persona": {
+            "name": "Folkmar",
+            "pronoun": "er",
+            "strength": "hört auch denen zu, die sich nicht trauen, vor ihm zu sprechen",
+            "weakness": "muss nach jeder Audienz eine halbe Stunde im Garten Erbsen zählen",
+            "bio": "Folkmar ist freundlich, leicht zerstreut und trägt seine Krone manchmal verkehrt herum. Statt eines Throns hat er einen viel zu großen Sessel mit drei Kissen darauf."
+          }
+        },
+        "en": {
+          "name": "Folkmar, the King with the Too-Heavy Crown",
+          "whisper": "Wears his crown by day — and sometimes as a soup pot by evening.",
+          "persona": {
+            "name": "Folkmar",
+            "pronoun": "he",
+            "strength": "listens even to those too shy to speak in his court",
+            "weakness": "needs half an hour counting peas in the garden after every audience",
+            "bio": "Folkmar is kind, slightly absent-minded, and sometimes wears his crown the wrong way round. Instead of a throne he has an oversized armchair with three cushions on it."
+          }
+        }
+      },
+      "tags": [
+        "zuhause-stadt",
+        "freundlich",
+        "geduldig",
+        "klug-weise"
+      ]
+    },
+    {
+      "id": "hero-village-girl-selma",
+      "archetype": "hero",
+      "rarity": "common",
+      "symbol": "❀",
+      "tone": "mint",
+      "image_path": "cards/hero-village-girl-selma.webp",
+      "i18n": {
+        "de": {
+          "name": "Selma, das Mädchen auf der schiefen Brücke",
+          "whisper": "Kennt jedes Vogelnest im Dorf — und alle Schleichwege bei Regen.",
+          "persona": {
+            "name": "Selma",
+            "pronoun": "sie",
+            "strength": "redet mit jedem Tier so freundlich wie mit ihren Freundinnen",
+            "weakness": "bleibt zu lange draußen, wenn ein Vogel sie etwas fragt",
+            "bio": "Selma trägt am liebsten ein einfaches Leinenkleid und barfuß läuft sie schneller als andere mit Schuhen. Sie kennt jedes Vogelnest im Dorf, jeden krummen Pfad und welche Bäume bei Sturm halten."
+          }
+        },
+        "en": {
+          "name": "Selma, the Girl on the Crooked Bridge",
+          "whisper": "Knows every bird's nest in the village — and every shortcut in the rain.",
+          "persona": {
+            "name": "Selma",
+            "pronoun": "she",
+            "strength": "speaks to every animal as kindly as to her friends",
+            "weakness": "stays out too long whenever a bird asks her something",
+            "bio": "Selma prefers a plain linen dress and runs faster barefoot than others with shoes. She knows every bird's nest in the village, every crooked path, and which trees hold up in a storm."
+          }
+        }
+      },
+      "tags": [
+        "zuhause-stadt",
+        "neugierig",
+        "freundlich",
+        "verspielt"
+      ]
+    },
+    {
+      "id": "hero-princess-isalin",
+      "archetype": "hero",
+      "rarity": "magic",
+      "symbol": "♛",
+      "tone": "violet",
+      "image_path": "cards/hero-princess-isalin.webp",
+      "i18n": {
+        "de": {
+          "name": "Isalin, die Prinzessin mit den weiten Ärmeln",
+          "whisper": "Trägt ihre Krone tagsüber — und einen leiseren Wunsch darunter.",
+          "persona": {
+            "name": "Isalin",
+            "pronoun": "sie",
+            "strength": "wählt ihre Worte wie andere Menschen Geschenke aussuchen",
+            "weakness": "vergisst zu lachen, wenn alle um sie herum es zu erwarten scheinen",
+            "bio": "Isalin trägt ein silbern besticktes Festkleid und eine zarte Tiara aus winzigen Perlen. Hinter ihrer Krone steckt fast immer eine kleine gepresste Blume — ein eigenes Geheimnis."
+          }
+        },
+        "en": {
+          "name": "Isalin, the Princess with the Wide Sleeves",
+          "whisper": "Wears her crown by day — and a quieter wish beneath it.",
+          "persona": {
+            "name": "Isalin",
+            "pronoun": "she",
+            "strength": "chooses her words the way other people choose gifts",
+            "weakness": "forgets to laugh when everyone around her seems to expect it",
+            "bio": "Isalin wears a silver-embroidered gown and a delicate tiara of tiny pearls. There is almost always a small pressed flower tucked behind her crown — a private secret of hers."
+          }
+        }
+      },
+      "tags": [
+        "zuhause-stadt",
+        "schüchtern",
+        "klug-weise",
+        "melancholisch"
+      ]
+    },
+    {
+      "id": "hero-fox-filu",
+      "archetype": "hero",
+      "rarity": "common",
+      "symbol": "◆",
+      "tone": "orange",
+      "image_path": "cards/hero-fox-filu.webp",
+      "i18n": {
+        "de": {
+          "name": "Filu, der Fuchs mit den vielen Fragen",
+          "whisper": "Stellt zehn Fragen pro Lichtung — und behält jede Antwort.",
+          "persona": {
+            "name": "Filu",
+            "pronoun": "er",
+            "strength": "merkt sich jedes Versprechen, das ihm gegeben wurde",
+            "weakness": "kann nicht aufhören zu fragen, auch wenn es längst Schlafenszeit ist",
+            "bio": "Filu hat ein dichtes rotes Fell, helle Augen und eine Vorliebe für ungelöste Rätsel. Wenn er die Ohren spitzt, hört er auch das, was nicht gesagt wurde."
+          }
+        },
+        "en": {
+          "name": "Filu, the Fox with Many Questions",
+          "whisper": "Ten questions per clearing — and remembers every answer.",
+          "persona": {
+            "name": "Filu",
+            "pronoun": "he",
+            "strength": "remembers every promise ever made to him",
+            "weakness": "cannot stop asking questions, even past everyone's bedtime",
+            "bio": "Filu has thick red fur, bright eyes, and a soft spot for unsolved riddles. When he pricks his ears he also hears the things that weren't said."
+          }
+        }
+      },
+      "tags": [
+        "wald",
+        "neugierig",
+        "schalkhaft",
+        "klug-weise"
+      ]
+    },
+    {
+      "id": "hero-owl-hoorn",
+      "archetype": "hero",
+      "rarity": "common",
+      "symbol": "☉",
+      "tone": "green",
+      "image_path": "cards/hero-owl-hoorn.webp",
+      "i18n": {
+        "de": {
+          "name": "Hoorn, die nachtwache Eule",
+          "whisper": "Schläft tagsüber — aber niemals, wenn jemand sie braucht.",
+          "persona": {
+            "name": "Hoorn",
+            "pronoun": "sie",
+            "strength": "sieht im Dunkeln, was tagsüber niemand bemerkt hat",
+            "weakness": "muss vor jedem Flug mindestens dreimal blinzeln",
+            "bio": "Hoorn ist klein, mausgrau und hat einen sehr ernsten Blick. Ihre Lieblings-Stunde ist die zwischen den Sternen, wenn die Welt einen Moment lang ganz still wird."
+          }
+        },
+        "en": {
+          "name": "Hoorn, the Night-Watch Owl",
+          "whisper": "Sleeps by day — but never when someone needs her.",
+          "persona": {
+            "name": "Hoorn",
+            "pronoun": "she",
+            "strength": "sees in the dark what no one noticed by daylight",
+            "weakness": "must blink at least three times before every flight",
+            "bio": "Hoorn is small, mouse-grey, and has a very serious expression. Her favourite hour is the one between the stars, when the world goes briefly quiet."
+          }
+        }
+      },
+      "tags": [
+        "wald",
+        "still-leise",
+        "geduldig",
+        "klug-weise",
+        "fürsorglich"
+      ]
+    },
+    {
+      "id": "hero-tailor-halvar",
+      "archetype": "hero",
+      "rarity": "common",
+      "symbol": "⌬",
+      "tone": "amber",
+      "image_path": "cards/hero-tailor-halvar.webp",
+      "i18n": {
+        "de": {
+          "name": "Halvar, der Schneider mit den geheimen Knöpfen",
+          "whisper": "Näht keinen Knopf, ohne einen kleinen Wunsch hineinzulegen.",
+          "persona": {
+            "name": "Halvar",
+            "pronoun": "er",
+            "strength": "näht Risse so sauber, dass niemand sie später wiederfindet",
+            "weakness": "behält manchmal die schönsten Stoffe für sich selbst — und entschuldigt sich danach",
+            "bio": "Halvar trägt eine Brille auf der Stirn, einen Faden hinter dem Ohr und Schere und Maßband im Gürtel. Seine Werkstatt riecht nach Lavendel und neuer Wolle."
+          }
+        },
+        "en": {
+          "name": "Halvar, the Tailor with the Secret Buttons",
+          "whisper": "Never sews a button without sneaking a small wish into it.",
+          "persona": {
+            "name": "Halvar",
+            "pronoun": "he",
+            "strength": "sews tears so cleanly no one ever finds them again",
+            "weakness": "sometimes keeps the prettiest fabrics for himself — and apologises later",
+            "bio": "Halvar carries spectacles on his forehead, a thread behind his ear, and scissors and a measuring tape at his belt. His workshop smells of lavender and new wool."
+          }
+        }
+      },
+      "tags": [
+        "werkstatt-bau",
+        "gemütlich",
+        "kreativ",
+        "freundlich"
+      ]
+    },
+    {
+      "id": "hero-blacksmith-bregor",
+      "archetype": "hero",
+      "rarity": "common",
+      "symbol": "❋",
+      "tone": "red",
+      "image_path": "cards/hero-blacksmith-bregor.webp",
+      "i18n": {
+        "de": {
+          "name": "Bregor, der Schmied mit der ruhigen Hand",
+          "whisper": "Schwingt seinen Hammer so leise, dass selbst die Funken sich wundern.",
+          "persona": {
+            "name": "Bregor",
+            "pronoun": "er",
+            "strength": "kann jedes verbogene Ding wieder geradebiegen — auch Worte",
+            "weakness": "redet so wenig, dass manche denken, er habe nichts zu sagen",
+            "bio": "Bregor ist groß, ruhig und hat Hände wie warme Steine. In seiner Schmiede klingt der Hammer wie eine sehr langsame Uhr — und am Ende des Tages summt er leise mit dem Feuer."
+          }
+        },
+        "en": {
+          "name": "Bregor, the Smith with the Quiet Hand",
+          "whisper": "Swings his hammer so softly even the sparks are surprised.",
+          "persona": {
+            "name": "Bregor",
+            "pronoun": "he",
+            "strength": "can straighten anything bent — including words",
+            "weakness": "speaks so little some think he has nothing to say",
+            "bio": "Bregor is large, calm, and has hands like warm stones. In his forge the hammer sounds like a very slow clock — and at the end of each day he hums along with the fire."
+          }
+        }
+      },
+      "tags": [
+        "werkstatt-bau",
+        "still-leise",
+        "geduldig",
+        "freundlich"
+      ]
+    },
+    {
+      "id": "hero-baker-greta",
+      "archetype": "hero",
+      "rarity": "common",
+      "symbol": "◊",
+      "tone": "orange",
+      "image_path": "cards/hero-baker-greta.webp",
+      "i18n": {
+        "de": {
+          "name": "Greta, die Bäckerin mit dem warmen Ofen",
+          "whisper": "Backt Brot, das vergessenen Geschmack zurückbringt.",
+          "persona": {
+            "name": "Greta",
+            "pronoun": "sie",
+            "strength": "erinnert sich an den Lieblingsbrot-Geschmack jedes Kindes im Dorf",
+            "weakness": "vergisst die Zeit, wenn der Teig zu schön aufgeht",
+            "bio": "Greta hat Mehl in den Augenbrauen, ein rotes Kopftuch und Hände, die immer warm sind. Ihre Backstube ist klein, aber riecht nach mehr als nur Brot."
+          }
+        },
+        "en": {
+          "name": "Greta, the Baker with the Warm Oven",
+          "whisper": "Bakes loaves that bring back forgotten flavours.",
+          "persona": {
+            "name": "Greta",
+            "pronoun": "she",
+            "strength": "remembers every village child's favourite bread",
+            "weakness": "loses track of time when the dough rises too beautifully",
+            "bio": "Greta has flour on her eyebrows, a red kerchief, and hands that are always warm. Her bakery is small but smells of more than just bread."
+          }
+        }
+      },
+      "tags": [
+        "zuhause-stadt",
+        "gemütlich",
+        "fürsorglich",
+        "freundlich"
+      ]
+    },
+    {
+      "id": "hero-twins-lin-lev",
+      "archetype": "hero",
+      "rarity": "magic",
+      "symbol": "◈",
+      "tone": "cyan",
+      "image_path": "cards/hero-twins-lin-lev.webp",
+      "i18n": {
+        "de": {
+          "name": "Lin und Lev, die unzertrennlichen Geschwister",
+          "whisper": "Sprechen oft denselben Satz — manchmal beginnen sie ihn aber unterschiedlich.",
+          "persona": {
+            "name": "Lin und Lev",
+            "pronoun": "sie",
+            "strength": "weiß einer etwas, weiß es kurz darauf auch der andere — ohne ein Wort",
+            "weakness": "können keine Geheimnisse voreinander haben, nicht mal einen halben Nachmittag lang",
+            "bio": "Lin und Lev sind klein, immer zu zweit und teilen sich denselben abgenutzten Schal. Wenn sie streiten, wenden sie sich nur einen halben Schritt voneinander ab — länger schaffen sie es nie."
+          }
+        },
+        "en": {
+          "name": "Lin & Lev, the Inseparable Twins",
+          "whisper": "Often start the same sentence — but rarely end it the same way.",
+          "persona": {
+            "name": "Lin & Lev",
+            "pronoun": "they",
+            "strength": "if one of them knows it, the other knows it moments later — without a word",
+            "weakness": "cannot keep secrets from each other, not even for a single afternoon",
+            "bio": "Lin and Lev are small, always paired, and share the same worn scarf. When they quarrel they turn only half a step apart — never further."
+          }
+        }
+      },
+      "tags": [
+        "zuhause-stadt",
+        "freundlich",
+        "verspielt",
+        "schalkhaft"
+      ]
+    },
+    {
+      "id": "setting-cloud-island",
+      "archetype": "setting",
+      "rarity": "legendary",
+      "symbol": "◆",
+      "tone": "cyan",
+      "image_path": "cards/setting-cloud-island.webp",
+      "i18n": {
+        "de": {
+          "name": "Die Insel zwischen den Wolken",
+          "whisper": "Erreichbar nur, wenn man dreimal die richtige Frage stellt.",
+          "persona": {
+            "strength": "öffnet sich für Reisende, die wissen, was sie wirklich fragen wollen",
+            "weakness": "verschwindet wieder, sobald jemand sie zu hart sucht",
+            "bio": "Eine kleine, schwebende Insel mit drei Eichen und einem leeren Krug am Ufer. Wer den Krug füllen kann, ohne ihn anzufassen, darf bleiben."
+          }
+        },
+        "en": {
+          "name": "The Island Between the Clouds",
+          "whisper": "Reachable only by asking the right question three times.",
+          "persona": {
+            "strength": "opens for travellers who know what they truly want to ask",
+            "weakness": "vanishes again the moment someone hunts it too hard",
+            "bio": "A small, drifting island with three oak trees and an empty pitcher at its shore. Whoever can fill the pitcher without touching it may stay."
+          }
+        }
+      },
+      "tags": [
+        "himmel",
+        "geheimnisvoll",
+        "traumhaft",
+        "magisch"
+      ]
+    },
+    {
+      "id": "setting-high-mountain",
+      "archetype": "setting",
+      "rarity": "epic",
+      "symbol": "◈",
+      "tone": "violet",
+      "image_path": "cards/setting-high-mountain.webp",
+      "i18n": {
+        "de": {
+          "name": "Der hohe Berg ohne Gipfel",
+          "whisper": "Wer den Gipfel sucht, geht für immer.",
+          "persona": {
+            "strength": "schenkt jedem Wanderer eine Antwort — selten die, die er gesucht hat",
+            "weakness": "lässt seine Pfade über Nacht ihren Verlauf ändern",
+            "bio": "Ein Berg, dessen Spitze niemand je gesehen hat. Auf halber Höhe gibt es eine kleine Hütte mit warmem Tee und einer Tür, die immer offen steht."
+          }
+        },
+        "en": {
+          "name": "The High Mountain Without a Peak",
+          "whisper": "Those who hunt for the summit walk forever.",
+          "persona": {
+            "strength": "grants every traveller an answer — rarely the one they asked for",
+            "weakness": "lets its paths change course overnight",
+            "bio": "A mountain whose summit no one has ever seen. Halfway up stands a small hut with hot tea inside and a door that is always open."
+          }
+        }
+      },
+      "tags": [
+        "berg",
+        "geheimnisvoll",
+        "mutig-heldenhaft",
+        "nebel-dämmer"
+      ]
+    },
+    {
+      "id": "setting-mirror-lake",
+      "archetype": "setting",
+      "rarity": "magic",
+      "symbol": "❀",
+      "tone": "cyan",
+      "image_path": "cards/setting-mirror-lake.webp",
+      "i18n": {
+        "de": {
+          "name": "Der Spiegelsee",
+          "whisper": "Zeigt nicht das Gesicht — sondern, was darunter wartet.",
+          "persona": {
+            "strength": "zeigt jedem genau das, was er gerade braucht zu sehen",
+            "weakness": "kann nicht zwischen Wahrheit und Erinnerung unterscheiden",
+            "bio": "Ein stiller See in einer Mulde aus weichem Moos. Sein Wasser bewegt sich nie — auch dann nicht, wenn ein Stein hineinfällt."
+          }
+        },
+        "en": {
+          "name": "The Mirror Lake",
+          "whisper": "Shows not the face — but what waits beneath it.",
+          "persona": {
+            "strength": "shows each visitor exactly what they need to see right now",
+            "weakness": "cannot tell truth from memory",
+            "bio": "A still lake in a hollow of soft moss. Its water never moves — not even when a stone falls in."
+          }
+        }
+      },
+      "tags": [
+        "wasser",
+        "geheimnisvoll",
+        "still-leise",
+        "traumhaft"
+      ]
+    },
+    {
+      "id": "setting-storm-peak",
+      "archetype": "setting",
+      "rarity": "magic",
+      "symbol": "❋",
+      "tone": "violet",
+      "image_path": "cards/setting-storm-peak.webp",
+      "i18n": {
+        "de": {
+          "name": "Der Sturm-Berg",
+          "whisper": "Hier oben wohnt der Wind — und er hat Meinungen.",
+          "persona": {
+            "strength": "trägt jeden, der bittet, mit einem freundlichen Stoß ins Tal",
+            "weakness": "ändert seine Stimmung schneller als das Wetter selbst",
+            "bio": "Ein zerklüfteter Berg, auf dessen Spitze immer Wind weht — manchmal sanft, manchmal so laut, dass die Sterne sich die Ohren zuhalten."
+          }
+        },
+        "en": {
+          "name": "The Storm Peak",
+          "whisper": "The wind lives here — and it has opinions.",
+          "persona": {
+            "strength": "carries anyone who asks back down to the valley with a friendly gust",
+            "weakness": "changes mood faster than the weather itself",
+            "bio": "A jagged peak where wind always blows — sometimes gentle, sometimes loud enough that the stars cover their ears."
+          }
+        }
+      },
+      "tags": [
+        "berg",
+        "himmel",
+        "mutig-heldenhaft",
+        "klang-musik"
+      ]
+    },
+    {
+      "id": "conflict-forgotten-song",
+      "archetype": "conflict",
+      "rarity": "legendary",
+      "symbol": "⌬",
+      "tone": "mint",
+      "image_path": "cards/conflict-forgotten-song.webp",
+      "i18n": {
+        "de": {
+          "name": "Das vergessene Lied der Welt",
+          "whisper": "Solange einer es noch summt, bleibt die Welt im Takt.",
+          "persona": {
+            "strength": "kehrt zurück, sobald zwei Menschen es gemeinsam zu suchen beginnen",
+            "weakness": "verstummt für immer, wenn niemand sich mehr an es erinnert",
+            "bio": "Ein altes Lied, das die Welt zusammenhält. Niemand weiß, wie es geht. Aber wenn jemand zu summen anfängt, fallen andere ein — als hätten sie es schon immer gekannt."
+          }
+        },
+        "en": {
+          "name": "The Forgotten Song of the World",
+          "whisper": "As long as one person still hums it, the world stays in tune.",
+          "persona": {
+            "strength": "returns the moment two people begin searching for it together",
+            "weakness": "falls silent forever once no one remembers it at all",
+            "bio": "An old song that holds the world together. No one knows how it goes. But once someone starts humming, others join in — as if they had always known it."
+          }
+        }
+      },
+      "tags": [
+        "klang-musik",
+        "geheimnisvoll",
+        "melancholisch",
+        "magisch"
+      ]
+    },
+    {
+      "id": "conflict-sea-monster",
+      "archetype": "conflict",
+      "rarity": "epic",
+      "symbol": "◈",
+      "tone": "red",
+      "image_path": "cards/conflict-sea-monster.webp",
+      "i18n": {
+        "de": {
+          "name": "Das Seeungeheuer mit den weichen Augen",
+          "whisper": "Riesig, ja — aber niemand hat ihn jemals fragen hören, ob er bleiben darf.",
+          "persona": {
+            "strength": "schwimmt nur dorthin, wo es wirklich gebraucht wird",
+            "weakness": "möchte gefragt werden, ist aber zu groß, um klein zu fragen",
+            "bio": "Ein riesiges Wesen aus dunkelblauem Schuppenleder mit erstaunlich freundlichen Augen. Es taucht selten auf — und wenn, dann meistens, weil es Hilfe braucht, nicht weil es welche bringt."
+          }
+        },
+        "en": {
+          "name": "The Sea Monster with Gentle Eyes",
+          "whisper": "Huge, yes — but no one has ever heard him ask whether he may stay.",
+          "persona": {
+            "strength": "swims only to places where it is truly needed",
+            "weakness": "wants to be asked, but is too large to ask quietly",
+            "bio": "An enormous creature of deep blue scales with surprisingly gentle eyes. He surfaces rarely — and when he does, usually because he needs help, not because he brings any."
+          }
+        }
+      },
+      "tags": [
+        "wasser",
+        "mutig-heldenhaft",
+        "schüchtern",
+        "fürsorglich"
+      ]
+    },
+    {
+      "id": "conflict-lost-path",
+      "archetype": "conflict",
+      "rarity": "common",
+      "symbol": "◆",
+      "tone": "amber",
+      "image_path": "cards/conflict-lost-path.webp",
+      "i18n": {
+        "de": {
+          "name": "Der verlorene Weg",
+          "whisper": "Eben war er noch da — jetzt schauen alle Bäume gleich aus.",
+          "persona": {
+            "strength": "zeigt sich wieder, sobald jemand stehen bleibt und tief Atem holt",
+            "weakness": "verschwindet, wenn drei Leute gleichzeitig andere Richtungen vorschlagen",
+            "bio": "Ein Pfad, der manchmal einfach abreißt. Niemand weiß, ob er irgendwo neu anfängt — meistens schon, manchmal aber auch nicht."
+          }
+        },
+        "en": {
+          "name": "The Lost Path",
+          "whisper": "It was here a moment ago — now every tree looks the same.",
+          "persona": {
+            "strength": "appears again the moment someone stops and takes a deep breath",
+            "weakness": "vanishes when three people simultaneously suggest different directions",
+            "bio": "A trail that sometimes simply ends. No one knows whether it starts again somewhere — usually yes, sometimes no."
+          }
+        }
+      },
+      "tags": [
+        "wald",
+        "geheimnisvoll",
+        "geduldig"
+      ]
+    },
+    {
+      "id": "conflict-false-shadow",
+      "archetype": "conflict",
+      "rarity": "magic",
+      "symbol": "♜",
+      "tone": "violet",
+      "image_path": "cards/conflict-false-shadow.webp",
+      "i18n": {
+        "de": {
+          "name": "Der falsche Schatten",
+          "whisper": "Er gehört zu niemandem hier — und folgt trotzdem jemandem.",
+          "persona": {
+            "strength": "verschwindet, sobald jemand ihn ehrlich fragt, zu wem er gehört",
+            "weakness": "macht alle nervös, die nicht wissen, dass er fremd ist",
+            "bio": "Ein Schatten, der zu keinem der Anwesenden passt. Er wirkt höflich, fast freundlich — aber er ist klar nicht von hier."
+          }
+        },
+        "en": {
+          "name": "The False Shadow",
+          "whisper": "He belongs to no one here — and yet follows someone.",
+          "persona": {
+            "strength": "vanishes the moment someone honestly asks whom he belongs to",
+            "weakness": "makes everyone nervous who doesn't realise he's a stranger",
+            "bio": "A shadow that doesn't match anyone present. He seems polite, almost friendly — but he is clearly not from here."
+          }
+        }
+      },
+      "tags": [
+        "geheimnisvoll",
+        "nebel-dämmer",
+        "aussenseiter"
+      ]
+    },
+    {
+      "id": "object-compass-sirius",
+      "archetype": "object",
+      "rarity": "magic",
+      "symbol": "⚓",
+      "tone": "amber",
+      "image_path": "cards/object-compass-sirius.webp",
+      "i18n": {
+        "de": {
+          "name": "Sirius, der ehrliche Kompass",
+          "whisper": "Zeigt nicht nach Norden — sondern dorthin, wo du gebraucht wirst.",
+          "persona": {
+            "strength": "zeigt die Richtung dorthin, wo gerade jemand auf dich wartet",
+            "weakness": "die Nadel bleibt stehen, wenn man bei der Richtungs-Frage lügt",
+            "bio": "Ein kleiner polierter Messing-Kompass. Seine Nadel zittert manchmal kurz, bevor sie sich dreht. Auf der Rückseite ist ein Wort eingraviert, das niemand mehr lesen kann."
+          }
+        },
+        "en": {
+          "name": "Sirius, the Honest Compass",
+          "whisper": "Points not to north — but to where you are needed.",
+          "persona": {
+            "strength": "shows the direction where someone is currently waiting for you",
+            "weakness": "the needle stops still when someone lies about the direction they want",
+            "bio": "A small polished brass compass. Its needle sometimes trembles briefly before it turns. On the back, a word is engraved that nobody can read anymore."
+          }
+        }
+      },
+      "tags": [
+        "mutig-heldenhaft",
+        "klug-weise",
+        "fürsorglich",
+        "magisch"
+      ]
+    },
+    {
+      "id": "object-wand-filidor",
+      "archetype": "object",
+      "rarity": "epic",
+      "symbol": "✧",
+      "tone": "violet",
+      "image_path": "cards/object-wand-filidor.webp",
+      "i18n": {
+        "de": {
+          "name": "Filidor, der höfliche Zauberstab",
+          "whisper": "Wirkt nur, wenn vor der Verwandlung „Bitte\" gesprochen wurde.",
+          "persona": {
+            "strength": "verwandelt nur, was wirklich gemeint war — nicht das versehentlich gesagte Wort",
+            "weakness": "bleibt einen Tag lang stumm, wenn jemand ohne „Bitte\" zaubert",
+            "bio": "Ein Zauberstab aus dunklem Holz mit einer kleinen silbernen Spitze. Er wiegt fast nichts; in der Hand summt es leise im Holz, kaum spürbar."
+          }
+        },
+        "en": {
+          "name": "Filidor, the Polite Wand",
+          "whisper": "Works only when the word 'please' is spoken before the transformation.",
+          "persona": {
+            "strength": "transforms only what was truly meant — not the word said by accident",
+            "weakness": "stays silent for a day when someone casts without 'please'",
+            "bio": "A wand of dark wood with a small silver tip. It weighs almost nothing; in the hand, the wood hums faintly, barely felt."
+          }
+        }
+      },
+      "tags": [
+        "magisch",
+        "freundlich",
+        "geduldig",
+        "schalkhaft"
+      ]
+    },
+    {
+      "id": "object-spectacles-klar",
+      "archetype": "object",
+      "rarity": "common",
+      "symbol": "◊",
+      "tone": "cyan",
+      "image_path": "cards/object-spectacles-klar.webp",
+      "i18n": {
+        "de": {
+          "name": "Klar, die geduldige Brille",
+          "whisper": "Zeigt nicht schärfer — sondern langsamer.",
+          "persona": {
+            "strength": "macht jedes durcheinander geratene Buch wieder lesbar",
+            "weakness": "rutscht ständig die Nase hinunter — knistert dabei leise",
+            "bio": "Eine runde Brille mit dünnen Messing-Bügeln und kristallklarem Glas. Sie ist warm in der Hand und beschlägt nie — auch nicht bei der ersten Suppe."
+          }
+        },
+        "en": {
+          "name": "Klar, the Patient Spectacles",
+          "whisper": "Shows things not sharper — but slower.",
+          "persona": {
+            "strength": "makes any jumbled book legible again",
+            "weakness": "keeps slipping down the nose — crackling softly each time",
+            "bio": "Round spectacles with thin brass frames and crystal-clear glass. They feel warm in the hand and never fog up — not even over the first bowl of soup."
+          }
+        }
+      },
+      "tags": [
+        "werkstatt-bau",
+        "geduldig",
+        "klug-weise",
+        "gemütlich"
+      ]
+    },
+    {
+      "id": "object-walkie-talkie-echo",
+      "archetype": "object",
+      "rarity": "common",
+      "symbol": "⌬",
+      "tone": "orange",
+      "image_path": "cards/object-walkie-talkie-echo.webp",
+      "i18n": {
+        "de": {
+          "name": "Echo, das Funkgerät",
+          "whisper": "Gibt jede empfangene Stimme wieder — manchmal die von gestern.",
+          "persona": {
+            "strength": "verbindet zwei Kinder, die voneinander nichts mehr gehört haben",
+            "weakness": "spielt manchmal Gespräche vom Vortag ab — als wären sie heute",
+            "bio": "Ein abgewetztes oranges Funkgerät mit einer Antenne, die immer leicht schief steht. Es brummt selbst dann leise, wenn es ausgeschaltet ist."
+          }
+        },
+        "en": {
+          "name": "Echo, the Walkie-Talkie",
+          "whisper": "Plays back every voice it received — sometimes yesterday's.",
+          "persona": {
+            "strength": "connects two children who have lost touch with each other",
+            "weakness": "occasionally plays back conversations from the day before — as if they were today",
+            "bio": "A worn orange walkie-talkie with an antenna that always sits a little crooked. It hums quietly even when switched off."
+          }
+        }
+      },
+      "tags": [
+        "zuhause-stadt",
+        "klang-musik",
+        "schalkhaft",
+        "freundlich"
+      ]
+    },
+    {
+      "id": "object-paintbox-pinselo",
+      "archetype": "object",
+      "rarity": "magic",
+      "symbol": "◈",
+      "tone": "green",
+      "image_path": "cards/object-paintbox-pinselo.webp",
+      "i18n": {
+        "de": {
+          "name": "Pinselo, der Tuschkasten",
+          "whisper": "Mischt nur Farben, die der Maler wirklich braucht.",
+          "persona": {
+            "strength": "hat immer genau die Farbe vorrätig, die gerade fehlt",
+            "weakness": "die Farbnäpfchen bleiben leer, wenn der Maler in böser Absicht greift",
+            "bio": "Ein hölzerner Tuschkasten mit zwölf Näpfchen, einem winzigen Pinsel und einem Stück Schmirgelpapier. Er riecht leicht nach Nelken."
+          }
+        },
+        "en": {
+          "name": "Pinselo, the Paintbox",
+          "whisper": "Mixes only colours the painter truly needs.",
+          "persona": {
+            "strength": "always has exactly the colour that is missing",
+            "weakness": "the wells stay empty when the painter reaches with ill intent",
+            "bio": "A wooden paintbox with twelve little wells, a tiny brush, and a square of sandpaper. It smells faintly of cloves."
+          }
+        }
+      },
+      "tags": [
+        "werkstatt-bau",
+        "kreativ",
+        "magisch",
+        "eigensinnig"
+      ]
+    },
+    {
+      "id": "object-telescope-weit",
+      "archetype": "object",
+      "rarity": "common",
+      "symbol": "☉",
+      "tone": "cyan",
+      "image_path": "cards/object-telescope-weit.webp",
+      "i18n": {
+        "de": {
+          "name": "Weit, das geduldige Fernrohr",
+          "whisper": "Zeigt nicht das Nächste — sondern das, was sich nähert.",
+          "persona": {
+            "strength": "macht erkennbar, was sich noch nicht entschieden hat zu kommen",
+            "weakness": "die Linse vernebelt, sobald der Blick zu lange auf einem einzigen Stern ruht",
+            "bio": "Ein Fernrohr aus Messing und weichem Leder. Wer hindurchsieht, hört für einen Moment lang nichts — als hätte die Welt kurz die Luft angehalten."
+          }
+        },
+        "en": {
+          "name": "Weit, the Patient Telescope",
+          "whisper": "Shows not what is nearest — but what is approaching.",
+          "persona": {
+            "strength": "makes visible what has not yet decided to arrive",
+            "weakness": "the lens fogs the moment the gaze rests too long on a single star",
+            "bio": "A telescope of brass and soft leather. Whoever looks through it hears nothing at all for a moment — as if the world had briefly held its breath."
+          }
+        }
+      },
+      "tags": [
+        "himmel",
+        "geduldig",
+        "klug-weise",
+        "neugierig"
+      ]
+    },
+    {
+      "id": "object-treasure-chest-goldon",
+      "archetype": "object",
+      "rarity": "epic",
+      "symbol": "✦",
+      "tone": "amber",
+      "image_path": "cards/object-treasure-chest-goldon.webp",
+      "i18n": {
+        "de": {
+          "name": "Goldon, die alte Schatzkiste",
+          "whisper": "Enthält keinen Schatz — sondern alles, was du je verlieren wirst.",
+          "persona": {
+            "strength": "öffnet sich für den, der nichts haben will — sondern nur erinnern",
+            "weakness": "bleibt zu, wenn jemand sie gierig anstarrt",
+            "bio": "Eine kleine eichene Truhe mit Messing-Beschlägen und einem Schloss, das keinen Schlüssel zu haben scheint. Sie wiegt mal viel, mal nichts — je nachdem, wer sie trägt."
+          }
+        },
+        "en": {
+          "name": "Goldon, the Old Treasure Chest",
+          "whisper": "Holds no treasure — but everything you'll one day lose.",
+          "persona": {
+            "strength": "opens for those who want nothing — only to remember",
+            "weakness": "stays shut for anyone staring at it greedily",
+            "bio": "A small oak chest with brass fittings and a lock that seems to have no key. It weighs much one day, nothing the next — depending who carries it."
+          }
+        }
+      },
+      "tags": [
+        "geheimnisvoll",
+        "melancholisch",
+        "klug-weise",
+        "geduldig"
+      ]
+    },
+    {
+      "id": "object-secret-letter-faltli",
+      "archetype": "object",
+      "rarity": "common",
+      "symbol": "✿",
+      "tone": "orange",
+      "image_path": "cards/object-secret-letter-faltli.webp",
+      "i18n": {
+        "de": {
+          "name": "Faltli, der Geheimnis-Brief",
+          "whisper": "Lässt sich nur lesen, wenn die richtige Person ihn aufmacht.",
+          "persona": {
+            "strength": "kommt immer rechtzeitig an — auch wenn der Postweg weit war",
+            "weakness": "die Schrift verblasst, sobald jemand Falsches ihn aufschlägt",
+            "bio": "Ein zusammengefalteter Briefumschlag aus dünnem Pergament, mit einem winzigen roten Siegel. Eine Seite trägt Schrift — die andere ist leer, aber nicht ganz."
+          }
+        },
+        "en": {
+          "name": "Faltli, the Secret Letter",
+          "whisper": "Lets itself be read only by the right pair of hands.",
+          "persona": {
+            "strength": "always arrives in time — however long the postal route",
+            "weakness": "the writing fades the moment the wrong person opens it",
+            "bio": "A folded envelope of thin parchment with a tiny red seal. One side carries writing — the other is blank, but not quite empty."
+          }
+        }
+      },
+      "tags": [
+        "geheimnisvoll",
+        "freundlich",
+        "fürsorglich"
+      ]
+    },
+    {
+      "id": "virtue-strength",
+      "archetype": "virtue",
+      "rarity": "common",
+      "symbol": "❋",
+      "tone": "red",
+      "image_path": "cards/virtue-strength.webp",
+      "i18n": {
+        "de": {
+          "name": "Die Stärke",
+          "whisper": "Trägt nichts schwer, was sich teilen lässt.",
+          "persona": {
+            "strength": "hebt auf, was anderen zu schwer ist — und reicht es weiter",
+            "weakness": "vergisst manchmal, dass sie auch ruhen darf",
+            "bio": "Stärke ist nicht laut und nicht groß. Sie ist meist sehr ruhig und steht da, wenn andere Knie zittern."
+          }
+        },
+        "en": {
+          "name": "Strength",
+          "whisper": "Carries nothing heavily that can be shared.",
+          "persona": {
+            "strength": "lifts what others find too heavy — and passes it onward",
+            "weakness": "sometimes forgets she may also rest",
+            "bio": "Strength is not loud and not large. She is mostly very quiet and stands there when other knees tremble."
+          }
+        }
+      },
+      "tags": [
+        "mutig-heldenhaft",
+        "still-leise",
+        "fürsorglich"
+      ]
+    },
+    {
+      "id": "virtue-hope",
+      "archetype": "virtue",
+      "rarity": "magic",
+      "symbol": "❀",
+      "tone": "mint",
+      "image_path": "cards/virtue-hope.webp",
+      "i18n": {
+        "de": {
+          "name": "Die Hoffnung",
+          "whisper": "Klein, aber immer schon wach, bevor es hell wird.",
+          "persona": {
+            "strength": "leuchtet leise weiter, auch wenn keiner mehr hinschaut",
+            "weakness": "wird flüchtig, wenn ihr keiner mehr zuhört",
+            "bio": "Hoffnung ist klein, leicht, fast unsichtbar. Sie sitzt gerne in einer Innentasche und wartet — manchmal jahrelang."
+          }
+        },
+        "en": {
+          "name": "Hope",
+          "whisper": "Small, but always awake before the dawn.",
+          "persona": {
+            "strength": "keeps glowing quietly even when no one is looking anymore",
+            "weakness": "grows faint when no one listens to her any longer",
+            "bio": "Hope is small, light, almost invisible. She likes to sit in an inner pocket and wait — sometimes for years."
+          }
+        }
+      },
+      "tags": [
+        "licht-strahlend",
+        "geduldig",
+        "fürsorglich"
+      ]
+    }
+  ]
+}

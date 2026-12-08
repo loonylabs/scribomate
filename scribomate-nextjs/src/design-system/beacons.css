@@ -1,0 +1,149 @@
+/**
+ * Beacon System CSS Animations
+ *
+ * Visual highlighting effects for the Judy contextual assistant.
+ * All colors use CSS variables from tokens.css for theming support.
+ *
+ * Beacon Types:
+ * - softPulse: Gentle pulsing glow (violet, 2s cycle) - Secondary suggestions
+ * - strongPulse: Attention-grabbing pulse (red, 1s cycle) - Primary CTA
+ * - spotlight: Soft glow effect (cyan, 2.5s cycle) - Help/Celebration
+ * - dimmed: Grayscale + opacity reduction - Unavailable items
+ */
+
+/* ============================================================================
+   SOFT PULSE - Secondary Suggestions (Violet)
+   ============================================================================ */
+
+@keyframes softPulse {
+  0% {
+    box-shadow: 0 0 0 0 var(--color-violet-500);
+    opacity: 0.7;
+  }
+  70% {
+    box-shadow: 0 0 0 15px transparent;
+    opacity: 0.4;
+  }
+  100% {
+    box-shadow: 0 0 0 0 transparent;
+    opacity: 0.7;
+  }
+}
+
+.beacon-soft {
+  animation: softPulse 2s infinite;
+  border-radius: var(--radius-md, 8px);
+  background-color: var(--color-violet-500);
+  opacity: 0.3;
+}
+
+/* ============================================================================
+   STRONG PULSE - Primary CTA (Red/Danger)
+   ============================================================================ */
+
+@keyframes strongPulse {
+  0% {
+    box-shadow: 0 0 0 0 var(--color-red-500);
+    opacity: 0.9;
+  }
+  50% {
+    box-shadow: 0 0 0 20px transparent;
+    opacity: 0.4;
+  }
+  100% {
+    box-shadow: 0 0 0 0 transparent;
+    opacity: 0.9;
+  }
+}
+
+.beacon-strong {
+  animation: strongPulse 1s infinite;
+  transform: scale(1.02);
+  border-radius: var(--radius-md, 8px);
+  background-color: var(--color-red-500);
+  opacity: 0.35;
+}
+
+/* ============================================================================
+   SPOTLIGHT - Help/Celebration (Cyan)
+   ============================================================================ */
+
+@keyframes spotlight {
+  0%,
+  100% {
+    box-shadow:
+      0 0 4px 2px var(--color-cyan-400),
+      0 0 8px 4px transparent;
+    transform: scale(1);
+    opacity: 0.5;
+  }
+  50% {
+    box-shadow:
+      0 0 12px 6px var(--color-cyan-400),
+      0 0 24px 12px transparent;
+    transform: scale(1.01);
+    opacity: 0.7;
+  }
+}
+
+.beacon-spotlight {
+  animation: spotlight 2.5s ease-in-out infinite;
+  border-radius: var(--radius-md, 8px);
+  background-color: var(--color-cyan-400);
+  opacity: 0.25;
+}
+
+/* ============================================================================
+   DIMMED - Disabled/Not Available
+   ============================================================================ */
+
+.beacon-dimmed {
+  opacity: 0.4;
+  filter: grayscale(100%);
+  pointer-events: none;
+}
+
+/* ============================================================================
+   FADE OUT ANIMATION
+   ============================================================================ */
+
+@keyframes beaconFadeOut {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+.beacon-fade-out {
+  animation: beaconFadeOut 0.5s ease-out forwards;
+}
+
+/* ============================================================================
+   REDUCED MOTION SUPPORT
+   ============================================================================ */
+
+@media (prefers-reduced-motion: reduce) {
+  .beacon-soft,
+  .beacon-strong,
+  .beacon-spotlight {
+    animation: none;
+  }
+
+  .beacon-soft {
+    box-shadow: 0 0 0 4px var(--color-violet-500);
+    opacity: 0.5;
+  }
+
+  .beacon-strong {
+    box-shadow: 0 0 0 4px var(--color-red-500);
+    opacity: 0.5;
+    transform: none;
+  }
+
+  .beacon-spotlight {
+    box-shadow: 0 0 8px 4px var(--color-cyan-400);
+    opacity: 0.5;
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "pwa": {
+    "install": {
+      "banner": {
+        "title": "Install Scribomate for offline stories (read & listen)",
+        "action": "Install",
+        "dismiss": "Dismiss"
+      },
+      "settingsButton": {
+        "title": "Install app",
+        "description": "Add Scribomate to your home screen — offline reading + listening.",
+        "alreadyInstalled": "Already installed",
+        "notReady": "The browser only offers install after some usage. You can also install via the browser menu.",
+        "notSupported": "Not available in this browser (e.g. iOS Chrome — please use Safari)"
+      },
+      "ios": {
+        "title": "Install Scribomate on iOS",
+        "intro": "Apple doesn't allow automatic installation. But you can add the app to your home screen in 3 steps:",
+        "step1": "Tap the share icon at the bottom of Safari (square with an arrow up).",
+        "step2": "Scroll down the menu and choose 'Add to Home Screen'.",
+        "step3": "Tap 'Add' in the top right.",
+        "close": "Got it",
+        "browserHint": "Note: On iOS this only works in Safari, not Chrome or Firefox."
+      }
+    },
+    "offline": {
+      "banner": {
+        "title": "You're offline",
+        "description": "Some features are currently unavailable."
+      },
+      "toast": {
+        "mutationBlocked": "This action requires an internet connection.",
+        "navigationBlocked": "This page requires an internet connection."
+      },
+      "reconnected": {
+        "title": "Connection restored"
+      },
+      "aiButtonTooltip": "Internet connection required",
+      "disabled": {
+        "navigation": "Not available offline — internet connection required",
+        "mutation": "Action unavailable — internet connection required",
+        "bookNotDownloaded": "Download this book first to use it offline",
+        "bookNotCached": "Open this book online once, then it's readable offline",
+        "cardNotCached": "Open the card online once, then it's available offline",
+        "pricingUnavailable": "Pricing is not available offline"
+      },
+      "read": {
+        "available": "Readable offline",
+        "notAvailable": "Open online once, then readable offline",
+        "cacheHint": "Books you've opened online — kept fresh in the background.",
+        "updatedBanner": {
+          "title": "Book has been updated",
+          "action": "Reload"
+        }
+      },
+      "fallback": {
+        "title": "Not available offline",
+        "body": "This page requires an internet connection. Once you're back online you can open it.",
+        "back": "Back"
+      }
+    },
+    "update": {
+      "banner": {
+        "title": "New version available",
+        "action": "Update"
+      },
+      "modal": {
+        "title": "Update required",
+        "description": "A new version of Scribomate is available. Please reload the app to continue.",
+        "cta": "Reload now"
+      }
+    },
+    "download": {
+      "idle": "Make available offline",
+      "downloading": "Loading {{current}}/{{total}}…",
+      "done": "Available offline",
+      "failed": "Download failed — try again?",
+      "removeConfirm": {
+        "title": "Remove download?",
+        "description": "You'll free up ~{{size}}.",
+        "confirm": "Remove",
+        "cancel": "Cancel"
+      },
+      "notSupported": "Offline download not available on iOS.",
+      "notAvailableOffline": {
+        "title": "Not available offline",
+        "description": "This book has not been downloaded for offline listening."
+      }
+    },
+    "settings": {
+      "title": "Offline books",
+      "subtitle": "Books you've downloaded for offline listening.",
+      "empty": "You haven't made any books available offline yet.",
+      "totalSize": "Total: {{size}} of ~{{quota}} available",
+      "quotaWarning": "Your offline storage is nearly full. Remove old books to free up space.",
+      "bookSize": "{{size}}",
+      "remove": "Remove",
+      "addedAt": "Downloaded on {{date}}"
+    }
+  }
+}

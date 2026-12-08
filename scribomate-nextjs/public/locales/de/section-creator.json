@@ -1,0 +1,314 @@
+{
+  "section": {
+    "field": {
+      "name": "Titel",
+      "name.placeholder": "Abschnitt-Titel …",
+      "description": "Beschreibung",
+      "description.placeholder": "Abschnitt-Beschreibung …"
+    },
+    "step": {
+      "inputTitle": "15. Abschnitte entwickeln",
+      "inputDescription": "Beschreibe kurz, welche Abschnitte oder Spannungsbögen du brauchst.",
+      "description": "Organisiere deine Buchkapitel",
+      "selectionTitle": "16. Abschnitte auswählen",
+      "selectionDescription": "Wähle einen oder mehrere Abschnitte für dein Buch.",
+      "inputPlaceholder": "z. B. Drei zentrale Abschnitte …",
+      "generateButtonText": "Abschnitte generieren"
+    },
+    "panel": {
+      "title": "Abschnitte"
+    }
+  },
+  "beat": {
+    "field": {
+      "title": "Name",
+      "title.placeholder": "Beat-Name...",
+      "description": "Beschreibung",
+      "description.placeholder": "Was passiert in diesem Beat?",
+      "goal": "Ziel",
+      "goal.placeholder": "Was soll diese Szene erreichen?",
+      "conflict": "Konflikt",
+      "conflict.placeholder": "Welche Spannung oder welcher Konflikt treibt diese Szene an?",
+      "turn": "Wendepunkt",
+      "turn.placeholder": "Was ist der Wendepunkt oder die Veränderung?",
+      "location": "Ort",
+      "location.placeholder": "Wo spielt diese Szene?",
+      "transition": "Übergang",
+      "transition.placeholder": "Wie geht dieser Abschnitt zum nächsten über?",
+      "characters": "Charaktere",
+      "characters.placeholder": "Wer ist in diese Szene involviert?",
+      "contentBullets": "Inhaltspunkte",
+      "contentBullets.placeholder": "Zentrale Inhaltspunkte...",
+      "scenePacing": "Szenen-Tempo",
+      "scenePacing.placeholder": "z.B. langsam und kontemplativ, schnelllebig",
+      "sceneDetailLevel": "Detailgrad",
+      "sceneDetailLevel.placeholder": "z.B. sensorisch reich, fokussiert auf Dialog",
+      "sceneEmotionalTone": "Emotionale Stimmung",
+      "sceneEmotionalTone.placeholder": "z.B. melancholisch, hoffnungsvoll, angespannt",
+      "sceneApproach": "Szenen-Ansatz",
+      "sceneApproach.placeholder": "z.B. innerer Monolog, dialoggetrieben",
+      "sceneFocus": "Szenen-Fokus",
+      "sceneFocus.placeholder": "Was soll diese Szene betonen?",
+      "sceneProseStyle": "Prosa-Stil",
+      "sceneProseStyle.placeholder": "Satzstruktur, Sprachrhythmus, Vokabular"
+    },
+    "step": {
+      "inputTitle": "Story-Beats generieren",
+      "inputDescription": "Erstelle Story-Beats, um deine Abschnitts-Szenen zu strukturieren",
+      "selectionTitle": "Beat auswählen",
+      "selectionDescription": "Wähle den Beat, der am besten zu deiner Abschnitts-Story passt",
+      "inputPlaceholder": "Optional: Zusätzliche Anweisungen für Beat-Generierung...",
+      "generateButtonText": "Beats generieren",
+      "nextButtonText": "Weiter zu Entwürfen"
+    },
+    "panel": {
+      "title": "Story-Beats"
+    }
+  },
+  "draft": {
+    "field": {
+      "title": "Titel",
+      "title.placeholder": "Abschnitts-Titel eingeben...",
+      "content": "Inhalt",
+      "content.placeholder": "Abschnitts-Inhalt...",
+      "generatedAt": "Generiert",
+      "approach": "Ansatz"
+    },
+    "contentViewer": {
+      "readButton": "Inhalt ansehen",
+      "writeButton": "Inhalt bearbeiten"
+    },
+    "step": {
+      "inputTitle": "Abschnitts-Entwürfe generieren",
+      "inputDescription": "Erstelle mehrere Entwurfsversionen deines Abschnitts basierend auf dem gewählten Beat",
+      "selectionTitle": "Entwurf auswählen",
+      "selectionDescription": "Wähle den Entwurf, der deine Vision für diesen Abschnitt am besten einfängt",
+      "inputPlaceholder": "Optional: Zusätzliche Anweisungen für Entwurfs-Generierung...",
+      "generateButtonText": "Entwürfe generieren",
+      "nextButtonText": "Weiter zum Feinschliff"
+    },
+    "panel": {
+      "title": "Abschnitts-Entwürfe"
+    }
+  },
+  "polish": {
+    "field": {}
+  },
+  "refine": {
+    "field": {}
+  },
+  "critiqueCategory": {
+    "field": {
+      "score": "Qualitätsbewertung",
+      "issues": "Gefundene Probleme",
+      "examples": "Beispiele aus dem Text",
+      "explanation": "Warum diese Bewertung?",
+      "suggestions": "Verbesserungsvorschläge"
+    },
+    "step": {
+      "inputTitle": "Entwurf analysieren",
+      "inputDescription": "Die KI analysiert deinen Entwurf in 5 Qualitätskategorien. Optional: Präzisiere, worauf geachtet werden soll.",
+      "selectionTitle": "Kategorie zum Verbessern wählen",
+      "selectionDescription": "Wähle GENAU EINE Kategorie aus, die in der Überarbeitung gezielt verbessert werden soll.",
+      "inputPlaceholder": "Optional: Spezifische Analysewünsche (z. B. \"Dialogqualität fokussieren\")...",
+      "generateButtonText": "Entwurf analysieren",
+      "nextButtonText": "Weiter zur Überarbeitung"
+    },
+    "panel": {
+      "title": "Qualitätsanalyse"
+    }
+  },
+  "sectionCreator": {
+    "title": "Abschnitts-Editor",
+    "section": "Abschnitt",
+    "sections": "Abschnitte",
+    "noSections": "Keine Abschnitte verfügbar",
+    "jumpToSection": "Zum Abschnitt springen",
+    "jumpToStep": "Zum Schritt springen",
+    "currentStep": "Aktueller Schritt",
+    "promptPlaceholder": "Zusätzliche Anweisungen hinzufügen...",
+    "results": "Ergebnisse",
+    "noBeats": "Generiere Beats um Vorschläge zu sehen",
+    "noDrafts": "Generiere Entwürfe um Vorschläge zu sehen",
+    "noCritique": "Generiere Kritik um Analyse zu sehen",
+    "noSummary": "Generiere Zusammenfassung um Abschnitt abzuschließen",
+    "generating": "Generiere...",
+    "selectCategoryFirst": "Wähle eine Kritikkategorie zum Fokussieren",
+    "success": {
+      "beats": "Beats erfolgreich generiert",
+      "drafts": "Entwürfe erfolgreich generiert",
+      "critique": "Kritik erfolgreich generiert",
+      "rewrite": "Überarbeitung erfolgreich abgeschlossen",
+      "summary": "Zusammenfassung erfolgreich generiert"
+    },
+    "basedOnBeat": "Basierend auf Beat:",
+    "generate": "Entwurf generieren",
+    "beatSelected": "Beat gewählt",
+    "draftSelected": "Entwurf gewählt",
+    "sectionDrafts": "Abschnitts-Entwürfe",
+    "storyBeats": "Story-Beats",
+    "characters": "Zeichen",
+    "beat": {
+      "goal": "Ziel",
+      "conflict": "Konflikt",
+      "turn": "Wendepunkt",
+      "contentBullets": "Inhaltspunkte",
+      "location": "Ort",
+      "transition": "Übergang",
+      "characters": "Charaktere"
+    },
+    "draft": {
+      "title": "Titel",
+      "approach": "Ansatz",
+      "content": "Entwurfsinhalt"
+    },
+    "tabs": {
+      "wizard": "Assistent",
+      "exportPublishing": "Export & Veröffentlichung"
+    },
+    "steps": {
+      "beats": {
+        "label": "Story Beats",
+        "description": "Wichtige Handlungsmomente definieren",
+        "generate": "Beats generieren"
+      },
+      "drafts": {
+        "label": "Entwurf",
+        "description": "Entwurfsinhalt generieren",
+        "generate": "Entwurf generieren"
+      },
+      "draft": {
+        "label": "Entwurf"
+      },
+      "critique": {
+        "label": "Kritik",
+        "description": "Entwurfsqualität analysieren",
+        "generate": "Kritik generieren"
+      },
+      "rewrite": {
+        "label": "Überarbeitung",
+        "description": "Basierend auf Feedback verbessern",
+        "generate": "Überarbeitung generieren"
+      },
+      "summary": {
+        "label": "Zusammenfassung",
+        "description": "Abschnittszusammenfassung erstellen",
+        "generate": "Zusammenfassung generieren"
+      },
+      "summaryDescription": "Generiere eine Zusammenfassung deines fertigen Abschnitts"
+    },
+    "beats": {
+      "beatNumber": "Beat {{number}}",
+      "characters": "Charaktere",
+      "conflict": "Konflikt",
+      "emptyState": "Noch keine Beats generiert",
+      "generating": "Beats werden generiert...",
+      "goal": "Ziel",
+      "keyMoments": "Schlüsselmomente",
+      "location": "Ort",
+      "placeholder": "Beschreibe den Story-Beat...",
+      "promptLabel": "Beat-Prompt",
+      "resultsTitle": "Generierte Beats",
+      "subtitle": "Definiere die Schlüsselmomente deines Abschnitts",
+      "title": "Story-Beats",
+      "turn": "Wendung"
+    },
+    "drafts": {
+      "clickToSeeMore": "Klicken für mehr",
+      "draftTitle": "Entwurf {{number}}",
+      "emptyState": "Noch keine Entwürfe generiert",
+      "generateButton": "Entwürfe generieren",
+      "generated": "Entwurf generiert",
+      "generating": "Entwürfe werden generiert...",
+      "iterations": "Iterationen",
+      "qualityScore": "Qualitätswertung",
+      "resultsTitle": "Generierte Entwürfe",
+      "selectBeatFirst": "Bitte zuerst einen Beat auswählen",
+      "selectedBeat": "Ausgewählter Beat",
+      "subtitle": "Generiere Entwurfsversionen deines Abschnitts",
+      "title": "Entwürfe"
+    },
+    "critique": {
+      "analyzeButton": "Analysieren",
+      "analyzing": "Analysiere...",
+      "currentDraft": "Aktueller Entwurf",
+      "description": "KI-Analyse deiner Entwurfsqualität",
+      "issues": "Gefundene Probleme",
+      "noDraft": "Kein Entwurf ausgewählt",
+      "promptLabel": "Kritik-Prompt",
+      "promptPlaceholder": "Zusätzliche Kritik-Anweisungen...",
+      "results": "Kritik-Ergebnisse",
+      "selectedForRewrite": "Für Überarbeitung ausgewählt",
+      "suggestions": "Vorschläge",
+      "title": "Kritik"
+    },
+    "rewrite": {
+      "approach": "Ansatz",
+      "description": "Verbessere deinen Entwurf basierend auf dem Kritik-Feedback",
+      "focusArea": "Fokusbereich",
+      "focusedOn": "Fokussiert auf",
+      "generatedAt": "Generiert",
+      "issues": "Probleme",
+      "noCategory": "Keine Kategorie ausgewählt",
+      "noDraft": "Kein Entwurf ausgewählt",
+      "originalDraft": "Original-Entwurf",
+      "promptLabel": "Überarbeitungs-Prompt",
+      "promptPlaceholder": "Zusätzliche Überarbeitungsanweisungen...",
+      "result": "Überarbeitungsergebnis",
+      "rewriteButton": "Überarbeiten",
+      "rewriting": "Überarbeite...",
+      "suggestions": "Vorschläge",
+      "title": "Überarbeitung"
+    },
+    "summary": {
+      "characters": "Charaktere",
+      "locations": "Orte",
+      "timeframe": "Zeitrahmen",
+      "mood": "Stimmung",
+      "plotProgression": "Handlungsverlauf",
+      "newInformation": "Neue Informationen",
+      "importantDetails": "Wichtige Details",
+      "specificDetails": "Spezifische Details",
+      "endState": "Endzustand",
+      "continuityNotes": "Kontinuitätsnotizen",
+      "openQuestions": "Offene Fragen"
+    },
+    "sectionComplete": "Abschnitt abgeschlossen",
+    "summaryAvailable": "Zusammenfassung verfügbar",
+    "wordCount": "{{count}} Wörter",
+    "backToBook": "Zurück zum Book Creator",
+    "bookPreview": {
+      "button": "Buch-Vorschau",
+      "title": "Buch-Vorschau - Alle Abschnitte",
+      "export": "Als Markdown exportieren",
+      "noData": "Keine Buchdaten geladen. Bitte erstellen oder laden Sie zuerst ein Buch.",
+      "noContent": "Noch keine Abschnitte fertiggestellt. Bitte schließen Sie mindestens einen Abschnitt im Section Creator ab.",
+      "error": "Fehler beim Generieren der Buch-Vorschau"
+    },
+    "actions": {
+      "completeSection": "Abschnitt abschließen",
+      "generateSummary": "Zusammenfassung generieren"
+    },
+    "empty": {
+      "noDraftSelected": "Kein Entwurf ausgewählt"
+    },
+    "error": {
+      "beatsFailed": "Beats konnten nicht generiert werden",
+      "critiqueFailed": "Kritik konnte nicht generiert werden",
+      "draftsFailed": "Entwürfe konnten nicht generiert werden",
+      "noContent": "Kein Inhalt verfügbar",
+      "noDraft": "Kein Entwurf verfügbar",
+      "rewriteFailed": "Überarbeitung fehlgeschlagen",
+      "summaryFailed": "Zusammenfassung konnte nicht generiert werden"
+    },
+    "floatingMenu": {
+      "generating": "Generiere..."
+    },
+    "focusOn": "Fokus auf",
+    "needContent": "Inhalt erforderlich",
+    "noRewrite": "Keine Überarbeitung verfügbar",
+    "score": "Wertung",
+    "selectBeatFirst": "Bitte zuerst einen Beat auswählen",
+    "selectDraftFirst": "Bitte zuerst einen Entwurf auswählen"
+  }
+}

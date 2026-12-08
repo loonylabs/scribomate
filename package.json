@@ -1,0 +1,43 @@
+{
+  "name": "scribomate",
+  "version": "1.0.0",
+  "description": "AI-assisted children's book and audiobook studio (Next.js, Supabase, Vertex AI). Discontinued December 2026; published as a reference project.",
+  "private": true,
+  "scripts": {
+    "dev": "cd scribomate-nextjs && npm run dev",
+    "dev:clean": "cd scribomate-nextjs && npm run dev:clean",
+    "dev:local": "cd scribomate-nextjs && npm run dev:local",
+    "dev:cloud": "cd scribomate-nextjs && npm run dev:cloud",
+    "dev:prod": "cd scribomate-nextjs && npm run build && npm run start",
+    "build": "cd scribomate-nextjs && npm run build",
+    "start": "cd scribomate-nextjs && npm start",
+    "lint": "cd scribomate-nextjs && npm run lint",
+    "test": "cd scribomate-nextjs && npm test",
+    "test:unit": "cd scribomate-nextjs && npm run test:unit",
+    "test:api": "cd scribomate-nextjs && npm run test:api",
+    "test:e2e": "cd scribomate-nextjs && npm run test:e2e",
+    "install:app": "cd scribomate-nextjs && npm install",
+    "clean": "cd scribomate-nextjs && rm -rf node_modules .next"
+  },
+  "engines": {
+    "node": ">=20.9.0",
+    "npm": ">=10.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/loonylabs/scribomate"
+  },
+  "keywords": [
+    "ai",
+    "book-generation",
+    "children-books",
+    "audiobook",
+    "tts",
+    "llm",
+    "nextjs",
+    "supabase",
+    "typescript"
+  ],
+  "author": "Martin Loreck (https://github.com/loonylabs)",
+  "license": "MIT"
+}

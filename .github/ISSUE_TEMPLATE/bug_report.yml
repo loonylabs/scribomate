@@ -1,0 +1,38 @@
+name: Bug report
+description: Something does not work when running Scribomate locally.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Scribomate is a discontinued portfolio project, looked after on a best-effort basis. Fixes are made in a
+        private repository and arrive here with the next snapshot (see CONTRIBUTING.md). Please do not post
+        secrets, API keys or personal data.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. npx supabase start
+        2. npm run dev
+        3. ...
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, Node version, Docker version, browser.
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Relevant console or server output (remove secrets first).
+      render: shell

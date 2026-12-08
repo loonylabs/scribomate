@@ -1,0 +1,605 @@
+{
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Manage your account, preferences, and more",
+    "account": {
+      "title": "Account",
+      "manage": {
+        "title": "Account",
+        "desc": "Manage your account and authentication"
+      },
+      "preferences": {
+        "title": "Preferences",
+        "desc": "Customize your application experience"
+      },
+      "status": "Account Status",
+      "email": "Email",
+      "displayName": "Display Name",
+      "signedIn": "You are signed in",
+      "notSignedIn": "You are not currently signed in",
+      "deleteWarning": "Deleting your account is permanent and cannot be undone."
+    },
+    "preferences": {
+      "privacy": "Privacy Settings",
+      "analyticsConsent": "Analytics Consent",
+      "analyticsDesc": "Help us improve by sharing anonymous usage data",
+      "marketingConsent": "Marketing Consent",
+      "marketingDesc": "Receive updates about new features and offers",
+      "personalizedAds": "Personalized Ads",
+      "personalizedAdsDesc": "Allow personalized advertising based on your usage"
+    },
+    "billing": {
+      "title": "Billing & Usage",
+      "credits": {
+        "title": "Billing & Credits",
+        "desc": "View your current plan and credits",
+        "creditsBalance": "Credits Balance",
+        "remaining": "REMAINING",
+        "used": "USED",
+        "loadError": "Unable to load credits information",
+        "usageTitle": "Detailed Usage",
+        "usageDesc": "View your complete usage history with detailed information about each operation.",
+        "viewUsage": "View Usage History",
+        "currentPlan": "Current Plan",
+        "registeredAccount": "Registered Account",
+        "unregisteredAccount": "Unregistered",
+        "registeredDesc": "You have full access to all features with your credit balance.",
+        "unregisteredDesc": "Sign up to purchase credits and start creating.",
+        "manageDesc": "Manage your subscription and track your credit usage"
+      },
+      "usage": {
+        "title": "Usage History",
+        "desc": "Track your operations and usage"
+      },
+      "costAnalysis": {
+        "title": "Cost Analysis",
+        "desc": "Analyze AI costs per book and module"
+      },
+      "orders": {
+        "title": "Orders",
+        "loading": "Loading orders …",
+        "empty": "No orders yet.",
+        "credits": "credits",
+        "includingTax": "including VAT",
+        "refunded": "refunded",
+        "notDelivered": "The order confirmation could not be delivered by email. You can download it here.",
+        "download": "Download order confirmation",
+        "withdrawal": "Withdrawal instruction & form"
+      }
+    },
+    "costAnalysis": {
+      "notice": "Cost tracking is available for operations performed after the context logging feature was deployed. Older entries may not appear here.",
+      "selectBook": "Select a book",
+      "choosePlaceholder": "— Choose a book —",
+      "placeholder": "Select a book above to see its cost breakdown.",
+      "totalCredits": "Total Credits Used",
+      "byModule": "By Module (Where?)",
+      "byOperation": "By Technology (What?)",
+      "breakdown": "Full Breakdown"
+    },
+    "admin": {
+      "title": "Admin Dashboard",
+      "desc": "Manage partners, commissions, and payouts",
+      "section": "Administration"
+    },
+    "legal": {
+      "title": "Legal Information",
+      "desc": "Terms of Service, Privacy Policy and Imprint",
+      "terms": {
+        "title": "Terms of Service",
+        "desc": "Our terms and conditions and withdrawal policy",
+        "read": "Read Terms of Service"
+      },
+      "privacy": {
+        "title": "Privacy Policy",
+        "desc": "Learn how we collect, use, and protect your personal data",
+        "read": "Read Privacy Policy"
+      },
+      "imprint": {
+        "title": "Imprint",
+        "desc": "Company information and legal details about Scribomate",
+        "view": "View Imprint"
+      },
+      "privacyMatters": {
+        "title": "Your Privacy Matters",
+        "desc": "Placeholder – insert your own legal text here."
+      }
+    },
+    "manage": "Manage",
+    "usageHistory": "Usage History",
+    "usageHistoryDesc": "Track your AI operations and credit usage. All data is real-time and updated as you generate content.",
+    "usageHistoryError": "Failed to load usage history",
+    "badges": {
+      "new": "NEW",
+      "partner": "PARTNER",
+      "admin": "ADMIN"
+    },
+    "images": {
+      "title": "Image Gallery",
+      "desc": "View and download your generated images",
+      "subtitle": "Your generated images are kept for 180 days",
+      "refresh": "Refresh",
+      "totalImages": "Total Images",
+      "expiringSoon": "Expiring Soon",
+      "retention": "Retention",
+      "days": "days",
+      "booksWithImages": "Books",
+      "loadMore": "Load More",
+      "showing": "Showing {{count}} of {{total}}",
+      "allBooks": "All Books",
+      "download": "Download",
+      "details": "Details",
+      "noImages": "No images yet",
+      "noImagesForBook": "No images for this book",
+      "noImagesHint": "Generate protagonist or section images in your books to see them here.",
+      "type": {
+        "character": "Character",
+        "section": "Section"
+      },
+      "source": {
+        "uploaded": "Uploaded",
+        "generated": "Generated"
+      }
+    },
+    "audio": {
+      "download": "Download",
+      "rename": "Rename",
+      "delete": "Delete"
+    },
+    "media": {
+      "title": "Media Gallery",
+      "desc": "Manage your generated images and videos",
+      "subtitle": "Manage your generated images and videos",
+      "refresh": "Refresh",
+      "tabImages": "Images",
+      "tabAudio": "Audio",
+      "tabVideos": "Videos",
+      "errorImages": "Failed to load images",
+      "errorVideos": "Failed to load videos",
+      "filterAll": "All"
+    },
+    "videos": {
+      "loadMore": "Load More",
+      "showing": "Showing {{count}} of {{total}}",
+      "noVideos": "No videos yet",
+      "noVideosForBook": "No videos for this book",
+      "noVideosHint": "Upload or generate videos in your books to see them here.",
+      "deleteTitle": "Delete Video",
+      "deleteMessage": "This will permanently delete the video from your storage. This action cannot be undone.",
+      "download": "Download",
+      "details": "Details",
+      "delete": "Delete",
+      "detailsTitle": "Video Details",
+      "book": "Book",
+      "type": {
+        "uploaded": "Uploaded",
+        "moment": "Moment",
+        "story": "Video Export",
+        "video": "Video"
+      },
+      "created": "Created",
+      "duration": "Duration",
+      "fileSize": "File Size",
+      "aspectRatio": "Aspect Ratio",
+      "scope": "Scope",
+      "scopeGlobal": "Global",
+      "scopeBook": "Book",
+      "willDelete": "Will be deleted",
+      "deleteGDrive": "Video file from Google Drive",
+      "deleteRecord": "Export record",
+      "usagesTitle": "Timeline usages ({{count}})",
+      "usagesHint": "Selected clips will be removed from the timeline.",
+      "clipCount": "{{count}} clip(s)",
+      "confirmDelete": "Delete permanently",
+      "typeLabel": "Type",
+      "format": "Format"
+    },
+    "referrals": {
+      "title": "Referral Program",
+      "desc": "Share Scribomate and earn credits",
+      "pageTitle": "Referral Program",
+      "pageSubtitle": "Share Scribomate with friends and earn credits",
+      "howItWorks": "How It Works",
+      "step1Title": "Share Your Code",
+      "step1Desc": "Create your unique referral code and share it with friends",
+      "step2Title": "They Get 15% Off",
+      "step2Desc": "Your friends save 15% on their first credit purchase",
+      "step3Title": "You Earn 15%",
+      "step3Desc": "Get 15% of their purchased credits as bonus",
+      "firstPurchaseOnly": "Referral codes can only be used for the buyer's first purchase. You cannot use your own code.",
+      "yourCode": "Your Referral Code",
+      "shareThisCode": "Share This Code",
+      "discountLabel": "Buyer Discount",
+      "yourRewardLabel": "Your Reward",
+      "noCodeYet": "No Referral Code Yet",
+      "createCodeDesc": "Create your code to start earning credits from referrals",
+      "customCodeLabel": "Custom Code (Optional)",
+      "customCodeHint": "4-20 alphanumeric characters. Leave empty for auto-generated code.",
+      "createButton": "Create Code",
+      "generateCode": "Generate Code",
+      "chooseCustom": "Choose Custom Code",
+      "statistics": "Your Statistics",
+      "totalReferrals": "Total Referrals",
+      "creditsEarned": "Credits Earned",
+      "rewardsHistory": "Rewards History",
+      "referralReward": "Referral Reward",
+      "noRewardsYet": "No rewards yet. Share your code to start earning!",
+      "copied": "Code copied to clipboard!",
+      "copyError": "Failed to copy",
+      "createSuccess": "Referral code created!",
+      "createError": "Failed to create code",
+      "loadError": "Failed to load referral data"
+    }
+  },
+  "profile": {
+    "accountActions": "Account Actions",
+    "signOut": "Sign Out",
+    "deleteAccount": "Delete Account",
+    "signOutConfirmTitle": "Sign Out",
+    "signOutConfirmMessage": "Are you sure you want to sign out?",
+    "deleteAccountConfirmMessage": "Are you sure you want to delete your account? This action cannot be undone. All your books and data will be permanently deleted.",
+    "signingOut": "Signing Out...",
+    "deleting": "Deleting...",
+    "signingIn": "Signing In...",
+    "accountDeleted": "Account deleted successfully",
+    "deleteError": "Failed to delete account",
+    "signInError": "Sign in failed",
+    "signOutError": "Sign out failed"
+  },
+  "quota": {
+    "creditsUsed": "Credits Used",
+    "creditsLeft": "Credits Left",
+    "creditsRequired": "Credits Required",
+    "unit": "credits"
+  },
+  "usage": {
+    "operationType": {
+      "llmCall": "AI Request",
+      "tts": "Text-to-Speech",
+      "imageGen": "Image Generation",
+      "pdfExport": "PDF Export",
+      "other": "Other"
+    },
+    "model": {
+      "pdfExport": "PDF Export",
+      "tts": "Text-to-Speech",
+      "imageGen": "Image Generation",
+      "other": "Internal",
+      "unknown": "Unknown"
+    },
+    "columnModelTier": "Model Tier",
+    "tier": {
+      "superBudget": "Budget",
+      "allround": "Allround",
+      "premium": "Premium"
+    }
+  },
+  "judy": {
+    "name": "Judy",
+    "welcome": {
+      "title": "Welcome to Scribomate! 🦊",
+      "content": "Hey! I'm Judy, your creative guide.\n\nStart your first book — I'll show you exactly where to click and walk you through the first steps!",
+      "cta": "Got it",
+      "dismiss": "Don't show tips"
+    },
+    "modelSelector": {
+      "title": "AI Model Tip",
+      "content": "Choose your AI model for different results:\n\n• **Flash**: Fast & Budget-friendly\n• **Pro**: Higher quality (recommended)\n\nTry switching models to see what works best for you!",
+      "cta": "Got it"
+    },
+    "errorEmptyInput": {
+      "title": "Oops!",
+      "content": "I need a bit more to work with. How about trying:\n\n\"A detective solving a cold case in a small town\"",
+      "cta": "Use this example",
+      "dismiss": "I'll write my own"
+    },
+    "whiteboardStuck": {
+      "title": "Stuck?",
+      "content": "No worries! Try these Quick Actions to spark some ideas:\n\n• Develop a character\n• Add a plot twist\n• Describe a setting",
+      "cta": "Show me",
+      "dismiss": "I've got this"
+    },
+    "whiteboardCompletion": {
+      "title": "Great conversation!",
+      "content": "I've extracted your characters, settings, and plot elements.\n\nThey're ready to use in Book Creator!",
+      "cta": "View Ideas",
+      "dismiss": "Continue chatting"
+    },
+    "modeSelectionFirstVisit": {
+      "title": "Which path to choose? ✨",
+      "content": "For children's books we recommend **Mira Cards** — collect cards daily and turn them into personalized stories!\n\nWhiteboard works better if you already have a rough idea you want to develop.",
+      "cta": "Got it"
+    },
+    "sectionDraftStart": {
+      "title": "This is where the magic happens!",
+      "content": "The Draft step generates your actual story content.\n\nThe AI will write based on your beats, characters, and plot.\n\nThis might take a moment - great stories take time!",
+      "cta": "Got it"
+    },
+    "tours": {
+      "whiteboard": {
+        "step1": {
+          "title": "Welcome to Whiteboard!",
+          "content": "This is your creative brainstorming space.\n\nType your story idea in the input field below."
+        },
+        "step2": {
+          "title": "Quick Actions",
+          "content": "Not sure what to write? Use these shortcuts!\n\nThey help you develop characters, plots, and conflict."
+        },
+        "step3": {
+          "title": "Send Your Message",
+          "content": "Click Send to start the conversation.\n\nTip: Press Enter to send even faster!"
+        },
+        "step4": {
+          "title": "Track Your Progress",
+          "content": "This indicator shows how ready your ideas are for extraction.\n\nKeep chatting until it reaches at least 50%!"
+        },
+        "step5": {
+          "title": "Extract Ideas",
+          "content": "When you have enough ideas, use this button to extract them.\n\nYour ideas will be ready to use in Book Creator!"
+        },
+        "completionTitle": "You're all set!",
+        "completion": "Great! You now know how the Whiteboard works.\n\nTip: The more details you share, the better the AI can help you!"
+      },
+      "bookCreator": {
+        "step1": {
+          "title": "Welcome to Book Creator!",
+          "content": "Build your book step by step!\n\nStart by choosing the type of book you want to create."
+        },
+        "step2": {
+          "title": "Choose a Genre",
+          "content": "Describe your vision or leave it empty for suggestions.\n\nClick Generate to see AI-created options, then pick one!"
+        },
+        "step3": {
+          "title": "Define the Setting",
+          "content": "Where does your story take place?\n\nThe setting creates the atmosphere and world for your characters."
+        },
+        "step4": {
+          "title": "Choose Your Audience",
+          "content": "Who is your book for?\n\nThis helps tailor the language and themes to your readers."
+        },
+        "step5": {
+          "title": "Select the Narrative",
+          "content": "First person, third person, or something else?\n\nThe narrative perspective shapes how readers experience your story."
+        },
+        "step6": {
+          "title": "Define Your Style",
+          "content": "Poetic, humorous, suspenseful?\n\nYour writing style sets the tone for the entire book."
+        },
+        "step7": {
+          "title": "Create Characters",
+          "content": "Add the people (or creatures!) who drive your story.\n\nYou can add multiple characters here!"
+        },
+        "step8": {
+          "title": "Design the Plot",
+          "content": "What happens in your story?\n\nThe plot is the backbone that holds everything together."
+        },
+        "step9": {
+          "title": "Plan Your Chapters",
+          "content": "Break your story into chapters or sections.\n\nYou can add multiple sections here!"
+        },
+        "step10": {
+          "title": "Review Your Book",
+          "content": "Almost done! Review all your choices.\n\nWhen ready, continue to the Section Creator to start writing!"
+        },
+        "completionTitle": "You're ready to write!",
+        "completion": "Your book structure is complete!\n\nHead to the Section Creator to bring your chapters to life."
+      },
+      "sectionCreator": {
+        "step1": {
+          "title": "Welcome to Section Creator!",
+          "content": "This is where you bring your chapters to life!\n\nGood news: No need to type anything here. Just click Generate and let the AI create Story Beats for you!"
+        },
+        "step2": {
+          "title": "This is where the magic happens!",
+          "content": "The AI transforms your beats into flowing narrative.\n\nThis might take a moment - great stories take time!"
+        },
+        "step3": {
+          "title": "Time for feedback!",
+          "content": "The AI analyzes your draft and gives you helpful tips.\n\nThis will make your text even better!"
+        },
+        "step4": {
+          "title": "Almost there!",
+          "content": "Create a summary of your chapter.\n\nThis helps the AI keep track of the story thread for upcoming chapters."
+        },
+        "completionTitle": "Well done!",
+        "completion": "You now know the Section Creator workflow.\n\nRepeat these steps for each chapter - I'm always here if you need help!"
+      },
+      "skip": "Skip Tour",
+      "continue": "Continue",
+      "gotIt": "Got it!",
+      "stepOf": "Step {{current}} of {{total}}"
+    },
+    "settings": {
+      "title": "Judy Assistant",
+      "description": "Show contextual tips and guided tours from Judy",
+      "tipsEnabled": "Show Judy",
+      "tipsDescription": "Displays Judy with tips and guided tours while you write.",
+      "enabled": "Tips enabled",
+      "disabled": "Tips disabled"
+    },
+    "manual": {
+      "title": "How can I help?",
+      "content": "I'm Judy, your creative assistant. Click on me anytime you need guidance!",
+      "features": {
+        "whiteboard": "Try the Whiteboard to brainstorm ideas",
+        "bookCreator": "Use Book Creator to structure your book",
+        "sectionCreator": "Write chapters in Section Creator"
+      }
+    },
+    "help": {
+      "title": "How can I help?",
+      "close": "Close",
+      "restartTour": {
+        "title": "Restart Tour",
+        "description": "Start the introduction for this page again"
+      },
+      "tipForThisPage": {
+        "title": "Tip for this page",
+        "description": "Show the last hint again"
+      },
+      "disableTips": {
+        "title": "Disable tips",
+        "description": "Judy will stop showing tips automatically"
+      },
+      "contactSupport": {
+        "title": "Contact Support",
+        "description": "Get help from our team"
+      }
+    },
+    "faq": {
+      "title": "Frequently asked",
+      "back": "Back"
+    },
+    "showMe": "Show me",
+    "notNow": "Later",
+    "aria": {
+      "openButton": "Open Judy Assistant",
+      "closeButton": "Close Judy",
+      "fox": "Fox"
+    }
+  },
+  "admin": {
+    "title": "Admin Dashboard",
+    "subtitle": "Manage referral partners and commissions",
+    "overview": "Overview",
+    "management": "Management",
+    "manage": "Manage",
+    "loadError": "Failed to load admin data",
+    "stats": {
+      "totalPartners": "Total Partners",
+      "pendingBetaUsers": "Pending Beta",
+      "pendingApproval": "Pending Approval",
+      "pendingCommissions": "Pending Commissions",
+      "readyForPayout": "Ready for Payout"
+    },
+    "demoBooks": {
+      "title": "Demo Books",
+      "desc": "Manage public books for the landing page"
+    },
+    "coupons": {
+      "title": "Coupons",
+      "desc": "Manage discount codes and referral rewards",
+      "subtitle": "Manage discount codes and referral rewards",
+      "addNew": "Create Coupon",
+      "search": "Search by code, email, or description...",
+      "filterAllTypes": "All Types",
+      "filterUser": "User Codes",
+      "filterAdmin": "Admin Codes",
+      "filterAllStatus": "All Status",
+      "filterActive": "Active",
+      "filterInactive": "Inactive",
+      "createTitle": "Create New Coupon",
+      "editTitle": "Edit Coupon",
+      "codeLabel": "Code",
+      "typeLabel": "Type",
+      "discountLabel": "Discount %",
+      "creditsLabel": "Credits Amount",
+      "referrerCreditLabel": "Referrer Credit %",
+      "maxUsesLabel": "Max Total Uses",
+      "maxUsesPerUserLabel": "Max Uses Per User",
+      "expiresLabel": "Expires At",
+      "descriptionLabel": "Description",
+      "firstPurchaseOnly": "First purchase only",
+      "isActive": "Active",
+      "codeRequired": "Code is required",
+      "discountRequired": "Discount percent is required",
+      "creditsRequired": "Credits amount is required",
+      "createSuccess": "Coupon created successfully",
+      "updateSuccess": "Coupon updated successfully",
+      "loadError": "Failed to load coupons",
+      "noCoupons": "No coupons found",
+      "noCouponsDesc": "Create your first coupon to get started",
+      "deactivateTitle": "Deactivate Coupon",
+      "deactivateMessage": "Are you sure you want to deactivate this coupon?",
+      "deactivateSuccess": "Coupon deactivated"
+    },
+    "partners": {
+      "title": "Partners",
+      "desc": "Manage referral partners and approvals",
+      "subtitle": "Manage affiliate and influencer partnerships",
+      "addNew": "Add Partner",
+      "search": "Search by name or email...",
+      "filterAll": "All Status",
+      "filterPending": "Pending",
+      "filterApproved": "Approved",
+      "filterSuspended": "Suspended",
+      "filterTerminated": "Terminated",
+      "loadError": "Failed to load partners",
+      "noPartners": "No partners found",
+      "noPartnersDesc": "Create your first referral partner to get started",
+      "createTitle": "Create New Partner",
+      "selectUser": "Select Registered User",
+      "searchUser": "Search by email or name...",
+      "noUsersFound": "No users found",
+      "userMustRegister": "User must be registered in the app first",
+      "name": "Partner Name",
+      "commission": "Commission %",
+      "approveTitle": "Approve Partner",
+      "approveMessage": "Are you sure you want to approve this partner? They will be able to earn commissions.",
+      "approveSuccess": "Partner approved successfully",
+      "approveError": "Failed to approve partner",
+      "suspendTitle": "Suspend Partner",
+      "suspendMessage": "Are you sure you want to suspend this partner? They will no longer earn commissions.",
+      "suspendSuccess": "Partner suspended",
+      "suspendError": "Failed to suspend partner",
+      "createSuccess": "Partner created successfully",
+      "createValidation": "Name is required"
+    },
+    "commissions": {
+      "title": "Commissions",
+      "subtitle": "Review and approve partner commissions",
+      "desc": "Review and approve partner commissions",
+      "filterAll": "All Status",
+      "filterPending": "Pending",
+      "filterApproved": "Approved",
+      "filterRejected": "Rejected",
+      "filterPaid": "Paid",
+      "noCommissions": "No commissions found"
+    },
+    "payouts": {
+      "title": "Payouts",
+      "subtitle": "Process and track partner payouts",
+      "desc": "Process partner payout requests",
+      "filterAll": "All Status",
+      "filterPending": "Pending",
+      "filterProcessing": "Processing",
+      "filterCompleted": "Completed",
+      "filterFailed": "Failed",
+      "noPayouts": "No payouts found"
+    },
+    "betaUsers": {
+      "title": "Beta Users",
+      "subtitle": "Manage beta access for registered users",
+      "desc": "Manage beta access for registered users",
+      "searchPlaceholder": "Search by email or name...",
+      "approve": "Approve",
+      "filterAll": "All",
+      "filterPending": "Pending",
+      "filterApproved": "Approved"
+    },
+    "audioAssets": {
+      "title": "Audio Assets",
+      "desc": "Generate and manage SFX & music for the timeline"
+    },
+    "accessDenied": "Access Denied",
+    "accessDeniedDesc": "You do not have permission to access this page. Admin privileges are required.",
+    "cms": {
+      "title": "Content Management",
+      "desc": "Manage channels and public book assignments",
+      "description": "Manage channels and assign books for public content discovery.",
+      "noteTitle": "Note:",
+      "noteText": "Books assigned to active channels are visible to the public. Toggle the active status to control channel visibility. Use the featured flag to highlight books on the landing page.",
+      "deactivate": "Deactivate",
+      "editLinks": "Platform Links",
+      "booksInChannel": "Books in this channel",
+      "addBook": "Add Book",
+      "noChannelBooks": "No books assigned to this channel yet.",
+      "platformLinks": "Channel Platform Links",
+      "channelUpdated": "Channel updated",
+      "editBook": "Edit Book Assignment",
+      "featured": "Featured on Landing Page",
+      "featuredHint": "Show this book prominently on the landing page",
+      "bookUpdated": "Book updated"
+    }
+  }
+}

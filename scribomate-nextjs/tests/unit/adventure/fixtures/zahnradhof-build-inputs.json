@@ -1,0 +1,578 @@
+{
+  "beatsResult": {
+    "schemaVersion": 1,
+    "winCondition": {
+      "de": "Gerwin hat jede Uhr der Werkstatt auf den Glockenschlag genau gestellt und das Durcheinander im Museum gebändigt, bevor die Abendführung am Uferweg beginnt."
+    },
+    "failCondition": {
+      "de": "Die Uhren laufen weiter auseinander, der Zahnradhof verpasst seinen Glockenschlag und die Abendführung fällt ins Wasser."
+    },
+    "startBeatId": 1,
+    "beats": [
+      {
+        "id": 1,
+        "type": "HOOK",
+        "title": {
+          "de": "Der verstimmte Glockenschlag"
+        },
+        "summary": {
+          "de": "Gerwin, die mechanische Museumseule, erwacht auf ihrer Stange in der Werkstatt. Sie muss die Werkbänke überblicken und Greta zu verstehen geben, dass das große Pendel heute Vorrang hat."
+        },
+        "completionCriteria": "Gerwin hat die Werkstatt überflogen und Greta auf sich aufmerksam gemacht.",
+        "completion": {
+          "kind": "visited-location",
+          "locationIds": [
+            "zahnradhof_werkstatt"
+          ]
+        },
+        "requiredItems": []
+      },
+      {
+        "id": 2,
+        "type": "DISCOVERY",
+        "title": {
+          "de": "Spurensuche im Räderwerk"
+        },
+        "summary": {
+          "de": "Bevor Gerwin etwas richten kann, braucht sie zwei Befunde: warum das Pendel schief hängt und weshalb sich die Besucher im Foyer stauen."
+        },
+        "completionCriteria": "Beide Befunde zum Zustand der Werkstatt sind gesammelt.",
+        "completion": {
+          "kind": "has-knowledge",
+          "factIds": [
+            "fakt_pendel_schieflage",
+            "fakt_besucher_gedraenge"
+          ]
+        },
+        "requiredItems": []
+      },
+      {
+        "id": 3,
+        "type": "OBSTACLE",
+        "title": {
+          "de": "Der vertauschte Zeiger"
+        },
+        "summary": {
+          "de": "Jemand hat an der Turmuhr-Attrappe den Minutenzeiger auf die Stundenachse gesteckt. Gerwin muss Greta dazu bewegen, den Fehler zu beheben, ohne selbst vom Sockel zu flattern."
+        },
+        "completionCriteria": "Greta wurde direkt eingeweiht oder mit einem Tauschgeschäft zum Handeln gebracht.",
+        "completion": {
+          "kind": "any-of",
+          "triggers": [
+            {
+              "kind": "all-of",
+              "triggers": [
+                {
+                  "kind": "npc-status",
+                  "npcId": "greta_lehrling",
+                  "status": "friendly"
+                },
+                {
+                  "kind": "has-knowledge",
+                  "factIds": [
+                    "fakt_zeiger_stellung"
+                  ]
+                }
+              ]
+            },
+            {
+              "kind": "all-of",
+              "triggers": [
+                {
+                  "kind": "has-item",
+                  "itemIds": [
+                    "zuckerstange_tausch"
+                  ]
+                },
+                {
+                  "kind": "has-knowledge",
+                  "factIds": [
+                    "fakt_zeiger_stellung"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "requiredItems": []
+      },
+      {
+        "id": 4,
+        "type": "HELP",
+        "title": {
+          "de": "Zwei Hände, ein Uhrwerk"
+        },
+        "summary": {
+          "de": "Greta nickt der Eule zu. Zusammen richten sie das Pendel aus, doch dafür muss erst der Werkstattschlüssel aus dem Foyer her, der den Glaskasten öffnet."
+        },
+        "completionCriteria": "Greta hilft bereitwillig und Gerwin hat den Werkstattschlüssel beschafft.",
+        "completion": {
+          "kind": "all-of",
+          "triggers": [
+            {
+              "kind": "npc-status",
+              "npcId": "greta_lehrling",
+              "status": "friendly"
+            },
+            {
+              "kind": "has-item",
+              "itemIds": [
+                "werkstattschluessel"
+              ]
+            }
+          ]
+        },
+        "requiredItems": []
+      },
+      {
+        "id": 5,
+        "type": "COMBAT",
+        "title": {
+          "de": "Duell am Ölkännchen"
+        },
+        "summary": {
+          "de": "Hausmeister Konrad will das Pendel mit einem kräftigen Schubs anwerfen, statt es sanft zu justieren. Gerwin baut sich auf der Werkbank auf und fordert ihn zu einem Takt-Wettstreit heraus."
+        },
+        "completionCriteria": "Der Hausmeister hat eingesehen, dass das Pendel behutsam gestellt werden muss.",
+        "completion": {
+          "kind": "combat-won",
+          "opponentNpcId": "hausmeister_konrad"
+        },
+        "opponentNpcId": "hausmeister_konrad",
+        "requiredSuccesses": 2,
+        "maxAttempts": 5,
+        "difficulty": "medium",
+        "combatMinigame": {
+          "kind": "simon-says",
+          "difficulty": "medium"
+        }
+      },
+      {
+        "id": 6,
+        "type": "RESOLUTION",
+        "title": {
+          "de": "Alle Glocken im Gleichklang"
+        },
+        "summary": {
+          "de": "Die Uhren schlagen gemeinsam sechs. Gerwin dreht noch eine Runde unter der Werkstattdecke und gleitet dann hinaus zum Uferweg, wo die Abendführung wartet."
+        },
+        "completionCriteria": "Gerwin hat die gestimmte Werkstatt verlassen und den Uferweg erreicht.",
+        "completion": {
+          "kind": "visited-location",
+          "locationIds": [
+            "zahnradhof_uferweg"
+          ]
+        },
+        "requiredItems": []
+      }
+    ],
+    "worldOutlineHints": "Gebraucht werden die Uhrmacherwerkstatt des Museums (Zahnradhof_Werkstatt) und der Weg hinaus zum Ufer. Als NPCs treten Greta (hilfsbereiter Lehrling) und der Hausmeister (grobmotorischer Gegenspieler) auf. Gegenstände sollen das Justieren von Uhrwerken ermöglichen.",
+    "manifest": {
+      "npcs": [
+        {
+          "id": "greta_lehrling",
+          "roleHint": "Uhrmacherlehrling, der Gerwins Flügelzeichen lesen kann."
+        },
+        {
+          "id": "hausmeister_konrad",
+          "roleHint": "Ein ungeduldiger Hausmeister, der Uhrwerke lieber mit Kraft als mit Gefühl behandelt."
+        }
+      ],
+      "locations": [
+        {
+          "id": "zahnradhof_werkstatt",
+          "biomeHint": "Eine Uhrmacherwerkstatt voller Werkbänke, Lupen und tickender Gehäuse."
+        },
+        {
+          "id": "zahnradhof_uferweg",
+          "biomeHint": "Ein Weg aus Kopfsteinen am Fluss, gesäumt von Gaslaternen."
+        }
+      ],
+      "items": [
+        {
+          "id": "zuckerstange_tausch",
+          "purposeHint": "Ein Tauschobjekt, mit dem Greta zum Mitmachen überredet wird."
+        },
+        {
+          "id": "werkstattschluessel",
+          "purposeHint": "Ein Schlüssel, der den Glaskasten mit dem Pendelgewicht öffnet."
+        }
+      ],
+      "facts": [
+        {
+          "id": "fakt_pendel_schieflage",
+          "summaryHint": "Der Befund, dass das große Pendel an einer verbogenen Aufhängung hängt."
+        },
+        {
+          "id": "fakt_besucher_gedraenge",
+          "summaryHint": "Die Beobachtung, warum sich die Besucherströme im Foyer verknoten."
+        },
+        {
+          "id": "fakt_zeiger_stellung",
+          "summaryHint": "Die Entdeckung eines vertauschten Zeigers an der Turmuhr-Attrappe."
+        }
+      ]
+    }
+  },
+  "castResult": {
+    "npcs": [
+      {
+        "id": "greta_lehrling",
+        "name": {
+          "de": "Greta"
+        },
+        "role": {
+          "de": "Uhrmacherlehrling"
+        },
+        "bookEntityId": "00000000-0000-4000-8000-000000000201",
+        "dialogueHints": {
+          "de": "Redet in kurzen, präzisen Sätzen; trägt stets eine Lupe auf der Stirn; deutet Gerwins Flügelschläge wie eine Geheimsprache."
+        },
+        "initialStatus": "friendly"
+      },
+      {
+        "id": "hausmeister_konrad",
+        "name": {
+          "de": "Hausmeister Konrad"
+        },
+        "role": {
+          "de": "Grobmotorischer Pragmatiker"
+        },
+        "dialogueHints": {
+          "de": "Laut und gutmütig; klappert ständig mit seinem Werkzeuggürtel; hält Feinmechanik für Zeitverschwendung und schwört auf den Hammer."
+        },
+        "initialStatus": "neutral"
+      },
+      {
+        "id": "npc_kuckuck_zwirbel",
+        "name": {
+          "de": "Zwirbel"
+        },
+        "role": {
+          "de": "Entlaufener Kuckuck"
+        },
+        "bookEntityId": "00000000-0000-4000-8000-000000000202",
+        "dialogueHints": {
+          "de": "Ruft zur falschen Zeit 'Kuckuck'; flattert von Ast zu Ast; behauptet, die Zeit selbst erfunden zu haben."
+        },
+        "initialStatus": "hostile"
+      },
+      {
+        "id": "npc_zunftmeister",
+        "name": {
+          "de": "Zunftmeister Gravius von Unruh"
+        },
+        "role": {
+          "de": "Eitler Zunftvorsteher"
+        },
+        "dialogueHints": {
+          "de": "Zitiert bei jeder Gelegenheit die Zunftordnung von 1704; misst Wert an Goldkronen; spricht nur durch ein silbernes Hörrohr."
+        },
+        "initialStatus": "hostile"
+      },
+      {
+        "id": "npc_gutachterin_spindel",
+        "name": {
+          "de": "Gutachterin Spindel"
+        },
+        "role": {
+          "de": "Verfechterin der Digitaluhr"
+        },
+        "dialogueHints": {
+          "de": "Trägt drei Digitaluhren an einem Arm; nennt Pendel 'museale Altlast'; tippt beim Reden ungeduldig mit dem Kugelschreiber."
+        },
+        "initialStatus": "hostile"
+      },
+      {
+        "id": "npc_laternenwaerterin_irmel",
+        "name": {
+          "de": "Laternenwärterin Irmel"
+        },
+        "role": {
+          "de": "Hüterin der Gaslaternen"
+        },
+        "dialogueHints": {
+          "de": "Summt Seemannslieder; zündet Laternen nach eigenem Kalender an; beschwert sich über jede Minute Verspätung der Museumsglocke."
+        },
+        "initialStatus": "neutral"
+      },
+      {
+        "id": "npc_bote_kasimir",
+        "name": {
+          "de": "Bote Kasimir"
+        },
+        "role": {
+          "de": "Gelassener Zaungast"
+        },
+        "dialogueHints": {
+          "de": "Lehnt am Treppengeländer und kaut auf einem Grashalm; kommentiert alles mit einem trockenen 'Soso'; bewundert Gerwins Ordnungssinn, ohne es zuzugeben."
+        },
+        "initialStatus": "friendly"
+      }
+    ]
+  },
+  "mapResult": {
+    "locations": [
+      {
+        "id": "zahnradhof_werkstatt",
+        "name": {
+          "de": "Uhrmacherwerkstatt"
+        },
+        "description": {
+          "de": "Hier tickt es aus jeder Ecke. Auf Filzmatten liegen zerlegte Uhrwerke, und über allem schwingt das große Pendel, Gerwins ganzer Stolz."
+        },
+        "connectionIds": [
+          "loc_zahnradhof_foyer"
+        ],
+        "interactableIds": [
+          "pendel",
+          "werkbank",
+          "lupenlampe"
+        ],
+        "biome": "urban",
+        "requiredBeatId": 1
+      },
+      {
+        "id": "loc_zahnradhof_foyer",
+        "name": {
+          "de": "Museumsfoyer"
+        },
+        "description": {
+          "de": "Eine Eingangshalle mit Kassenhäuschen und Garderobe. Eine Standuhr aus Nussholz begrüßt jeden Gast mit einem tiefen Gong."
+        },
+        "connectionIds": [
+          "zahnradhof_werkstatt",
+          "loc_zahnradhof_innenhof",
+          "loc_zahnradhof_gasse"
+        ],
+        "interactableIds": [
+          "zunft_aushang",
+          "standuhr"
+        ],
+        "biome": "urban"
+      },
+      {
+        "id": "loc_zahnradhof_innenhof",
+        "name": {
+          "de": "Innenhof mit Sonnenuhr"
+        },
+        "description": {
+          "de": "Ein gepflasterter Hof, in dessen Mitte eine moosige Sonnenuhr steht. Ein alter Birnbaum wirft seinen Schatten quer über das Zifferblatt."
+        },
+        "connectionIds": [
+          "loc_zahnradhof_foyer",
+          "loc_zahnradhof_turmstube"
+        ],
+        "interactableIds": [
+          "sonnenuhr",
+          "birnbaum"
+        ],
+        "biome": "plains"
+      },
+      {
+        "id": "loc_zahnradhof_turmstube",
+        "name": {
+          "de": "Turmstube"
+        },
+        "description": {
+          "de": "Ein enges Zimmer unter dem Glockenstuhl. Durch das Rundfenster sieht man über die Dächer bis zum Fluss, und auf dem Tisch liegen Zeichnungen von Zahnrädern."
+        },
+        "connectionIds": [
+          "loc_zahnradhof_innenhof"
+        ],
+        "interactableIds": [
+          "zeichentisch",
+          "glockenseil"
+        ],
+        "biome": "plains"
+      },
+      {
+        "id": "loc_zahnradhof_gasse",
+        "name": {
+          "de": "Messinggasse"
+        },
+        "description": {
+          "de": "Eine schmale Gasse mit Werkstattschildern aus Blech. Aus jedem Schaufenster blinkt eine andere Taschenuhr."
+        },
+        "connectionIds": [
+          "loc_zahnradhof_foyer",
+          "zahnradhof_uferweg",
+          "loc_zunfthaus_platz"
+        ],
+        "interactableIds": [
+          "gaslaterne"
+        ],
+        "biome": "urban"
+      },
+      {
+        "id": "zahnradhof_uferweg",
+        "name": {
+          "de": "Uferweg"
+        },
+        "description": {
+          "de": "Kopfsteine entlang des Flusses, beleuchtet von flackernden Laternen. Hier versammeln sich abends die Gäste der Führung."
+        },
+        "connectionIds": [
+          "loc_zahnradhof_gasse",
+          "loc_hafen_mole"
+        ],
+        "interactableIds": [
+          "anlegepoller"
+        ],
+        "biome": "plains",
+        "requiredBeatId": 6
+      },
+      {
+        "id": "loc_hafen_mole",
+        "name": {
+          "de": "Hafenmole"
+        },
+        "description": {
+          "de": "Eine steinerne Mole mit Blick aufs Wasser. Ein Schild kündigt an, dass hier bald eine digitale Zeitanzeige die alte Hafenuhr ersetzen soll."
+        },
+        "connectionIds": [
+          "zahnradhof_uferweg"
+        ],
+        "interactableIds": [
+          "hafenuhr_schild"
+        ],
+        "biome": "plains"
+      },
+      {
+        "id": "loc_zunfthaus_platz",
+        "name": {
+          "de": "Platz vor dem Zunfthaus"
+        },
+        "description": {
+          "de": "Ein runder Platz vor dem Haus der Uhrmacherzunft. Über dem Portal prangt ein vergoldetes Zahnrad."
+        },
+        "connectionIds": [
+          "loc_zahnradhof_gasse",
+          "loc_zunfthaus_kammer"
+        ],
+        "interactableIds": [
+          "zierbrunnen"
+        ],
+        "biome": "urban"
+      },
+      {
+        "id": "loc_zunfthaus_kammer",
+        "name": {
+          "de": "Zunftkammer"
+        },
+        "description": {
+          "de": "Ein Saal mit Ahnenbildern bärtiger Meister. Auf dem langen Tisch liegen Pläne, die über die Zukunft des Museums entscheiden."
+        },
+        "connectionIds": [
+          "loc_zunfthaus_platz"
+        ],
+        "interactableIds": [
+          "umbau_entwuerfe",
+          "zunftbuch"
+        ],
+        "biome": "urban",
+        "requiredBeatId": 5
+      }
+    ],
+    "startLocationId": "zahnradhof_werkstatt",
+    "npcPlacements": {
+      "greta_lehrling": "loc_zahnradhof_turmstube",
+      "hausmeister_konrad": "zahnradhof_werkstatt",
+      "npc_kuckuck_zwirbel": "loc_zahnradhof_innenhof",
+      "npc_zunftmeister": "loc_zunfthaus_kammer",
+      "npc_gutachterin_spindel": "loc_hafen_mole",
+      "npc_laternenwaerterin_irmel": "loc_zahnradhof_gasse",
+      "npc_bote_kasimir": "loc_zahnradhof_foyer"
+    }
+  },
+  "itemsResult": {
+    "items": [
+      {
+        "id": "zuckerstange_tausch",
+        "name": {
+          "de": "Rote Zuckerstange"
+        },
+        "description": {
+          "de": "Eine rot-weiß geringelte Zuckerstange aus dem Museumsladen. Als Tauschware unschlagbar, solange niemand vorher daran knabbert."
+        },
+        "purpose": "critical",
+        "requiredForBeat": 3,
+        "pickupable": true,
+        "initialLocation": "zahnradhof_werkstatt"
+      },
+      {
+        "id": "werkstattschluessel",
+        "name": {
+          "de": "Werkstattschlüssel"
+        },
+        "description": {
+          "de": "Ein langer Messingschlüssel mit einem Bart in Zahnradform. Er passt nur in das Schloss des Glaskastens, in dem das Pendelgewicht ruht."
+        },
+        "purpose": "critical",
+        "requiredForBeat": 4,
+        "pickupable": true,
+        "initialLocation": "loc_zahnradhof_foyer"
+      },
+      {
+        "id": "item_zunft_verfuegung",
+        "name": {
+          "de": "Verfügung der Uhrmacherzunft"
+        },
+        "description": {
+          "de": "Ein gesiegeltes Pergament, das die Prüfung aller Museumsuhren anordnet. Das Wachssiegel ist so groß wie ein Taler."
+        },
+        "purpose": "optional",
+        "pickupable": true,
+        "initialLocation": "loc_zahnradhof_foyer"
+      },
+      {
+        "id": "item_skizzenheft_greta",
+        "name": {
+          "de": "Skizzenheft (liniert)"
+        },
+        "description": {
+          "de": "Ein abgegriffenes Heft voller Zahnradzeichnungen und Rechnungen zu Übersetzungsverhältnissen. Am Rand stehen Fragezeichen neben dem Wort 'Pendel'."
+        },
+        "purpose": "optional",
+        "pickupable": true,
+        "initialLocation": "loc_zahnradhof_turmstube"
+      },
+      {
+        "id": "item_messingfeder",
+        "name": {
+          "de": "Lose Messingfeder"
+        },
+        "description": {
+          "de": "Eine kleine Spiralfeder, die aus einem Uhrwerk gesprungen ist. Zwirbel hält sie für einen Schatz und verteidigt sie entsprechend."
+        },
+        "purpose": "optional",
+        "pickupable": true,
+        "initialLocation": "loc_zahnradhof_innenhof"
+      },
+      {
+        "id": "item_umbauplan",
+        "name": {
+          "de": "Umbauplan 'Zeitzentrum Digital'"
+        },
+        "description": {
+          "de": "Eine gerollte Zeichnung, die das Museum in eine Halle voller Bildschirme verwandeln will. Das Papier ist laminiert und lässt sich kaum knicken."
+        },
+        "purpose": "optional",
+        "pickupable": true,
+        "initialLocation": "loc_zunfthaus_platz"
+      },
+      {
+        "id": "item_zahnrad_orden",
+        "name": {
+          "de": "Orden vom Goldenen Zahnrad"
+        },
+        "description": {
+          "de": "Eine kleine Medaille, die Greta aus einem ausgedienten Zahnrad gefeilt hat. Sie hängt an einem Band und glänzt im Laternenlicht."
+        },
+        "purpose": "reward",
+        "pickupable": true,
+        "initialLocation": "zahnradhof_uferweg"
+      }
+    ]
+  }
+}

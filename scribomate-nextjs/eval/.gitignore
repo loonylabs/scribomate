@@ -1,0 +1,3 @@
+# Transiente Lauf-Daten (bei jedem Eval-Lauf neu erzeugt) — nicht versionieren.
+outputs/
+results/

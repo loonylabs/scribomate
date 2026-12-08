@@ -1,0 +1,537 @@
+{
+  "home": {
+    "welcome": "Willkommen bei Scribomate",
+    "welcomeUser": "Willkommen zurück, {{name}}!",
+    "subtitle": "KI-gestützte Bucherstellung und intelligente Schreibassistenz.",
+    "bookCreatorTitle": "Buchersteller",
+    "bookCreatorDesc": "Erstellen Sie professionelle Bücher mit KI-gestützten Schreibwerkzeugen und automatisierter Formatierung.",
+    "aiAssistantTitle": "KI-Assistent",
+    "aiAssistantDesc": "Intelligenter Schreibbegleiter für Recherche, Lektorat und kreative Inspiration.",
+    "previewBadge": "Vorschau"
+  },
+  "atelier": {
+    "eyebrow": {
+      "lastWritten": "● Zuletzt geschrieben"
+    },
+    "hero": {
+      "protagonistWith": "eine Geschichte mit {{name}}",
+      "generating": {
+        "miraNamed": "Mira erstellt eine neue Geschichte für {{name}}…",
+        "mira": "Mira erstellt eine neue Geschichte…",
+        "whiteboard": "Deine Geschichte entsteht…"
+      },
+      "wordsLabel": "Wörter",
+      "audioSuffix": "Audio",
+      "continueWriting": "weiter schreiben",
+      "duration": {
+        "full": "{{h}} Std {{m}} Min",
+        "minutesOnly": "{{m}} Min"
+      }
+    },
+    "footer": {
+      "library": "Bibliothek",
+      "newBook": "Neues Buch"
+    },
+    "newBook": {
+      "title": "Neues Buch anlegen",
+      "subtitle": "leere Seite — von hier aus beginnen"
+    },
+    "empty": {
+      "title": "Dein Atelier ist noch leer.",
+      "subtitle": "Hier wartet eine erste Seite auf dich.",
+      "cta": "Erstes Buch anlegen"
+    },
+    "actions": {
+      "open": "öffnen",
+      "rename": "umbenennen",
+      "delete": "löschen"
+    },
+    "search": {
+      "placeholder": "nach Titel oder Abschnitt …"
+    },
+    "list": {
+      "title": "Meine Bücher",
+      "activeLabel": "● Aktiv"
+    }
+  },
+  "landing": {
+    "meta": {
+      "title": "Scribomate – Die Geschichte, die nur für dein Kind gemacht wurde",
+      "description": "Dein Kind als Hauptfigur, in Minuten fertig – illustriert und vorgelesen.",
+      "og": {
+        "headlinePrefix": "Die Geschichte, die\nnur für",
+        "headlineHighlight": "dein Kind",
+        "headlineSuffix": "gemacht wurde.",
+        "subline": "In Minuten fertig — illustriert und vorgelesen."
+      }
+    },
+    "hero": {
+      "badge": "KI-gestützte Bucherstellung",
+      "headline": "Erstelle wunderschöne Bücher mit KI",
+      "subheadline": "Verwandle deine Ideen in professionell geschriebene Bücher. Generiere Kapitel, erstelle Audio-Versionen und exportiere als PDF & EPUB.",
+      "ctaPrimary": "Jetzt starten",
+      "ctaSecondary": "Beispiele ansehen"
+    },
+    "demo": {
+      "title": "Sieh was du erstellen kannst",
+      "subtitle": "Entdecke Demo-Bücher, die mit Scribomate erstellt wurden. Klicke, um Audio-Beispiele anzuhören.",
+      "noBooks": "Demo-Bücher kommen bald!",
+      "createdWith": "Erstellt mit Scribomate",
+      "listenSample": "Hörprobe anhören",
+      "noAudio": "Audio-Vorschau kommt bald",
+      "audioError": "Audio nicht verfügbar"
+    },
+    "auth": {
+      "greeting": "Willkommen zurück, {{name}}!",
+      "subtitle": "Was möchtest du heute erstellen?",
+      "books": {
+        "title": "Weiterschreiben",
+        "empty": "Noch keine Bücher. Erstelle dein erstes!",
+        "createFirst": "Buch erstellen"
+      }
+    },
+    "features": {
+      "bookCreator": {
+        "title": "Neues Buch starten",
+        "description": "Beginne ein frisches Projekt"
+      },
+      "plotManagement": {
+        "title": "Plot-Verwaltung",
+        "description": "Plane und organisiere deine Buchideen"
+      },
+      "aiAssistant": {
+        "title": "KI-Assistent",
+        "description": "Erhalte intelligente Hilfe beim Schreiben"
+      }
+    },
+    "featuredShowcase": {
+      "title": "Entdecke Beispielgeschichten",
+      "subtitle": "Sieh dir an, was mit Scribomate möglich ist",
+      "viewAll": "Alle Geschichten"
+    },
+    "featured": {
+      "withAudio": "Mit Audio"
+    },
+    "marketing": {
+      "heroEyebrow": "Text · Bild · Stimme — aus einer Hand",
+      "headlinePart1": "Aus deiner Idee",
+      "headlinePart2": "wird eine",
+      "headlineGradient": "Geschichte",
+      "subheadline": "Personalisierte Geschichten mit Text, Bild und Stimme — in Minuten fertig oder gemeinsam entwickelt — Schritt für Schritt nach deiner Vorstellung.",
+      "finalCta": {
+        "title": "Bereit für deine erste Geschichte?"
+      },
+      "cta": {
+        "register": "Jetzt registrieren",
+        "subtext": "Ohne Abo. Flexibles Guthaben. Sofort loslegen.",
+        "explore": "Channels entdecken",
+        "pendingSubtext": "Dein Konto steht auf der Warteliste. Entdecke unsere Inhalte, während du wartest!"
+      },
+      "trifecta": {
+        "eyebrow": "Alles aus einer Hand",
+        "headline": "Text · Bild · Stimme",
+        "sectionTitle": "Funktionen",
+        "text": {
+          "title": "Text",
+          "description": "Aus einer Idee wird die Geschichte — in der Länge, die du brauchst."
+        },
+        "image": {
+          "title": "Illustration",
+          "description": "Charaktere und Szenen visuell zum Leben erweckt — Bild für Bild gestaltbar."
+        },
+        "audio": {
+          "title": "Stimme",
+          "description": "Vorgelesen wie ein Hörbuch — oder inszeniert mit mehreren Sprechern."
+        }
+      },
+      "trust": {
+        "title": "Platzhalter – hier eigene Aussagen zu Datenschutz und Sicherheit einsetzen.",
+        "subtitle": "Platzhalter – hier eigene Rechtstexte einsetzen.",
+        "pills": {
+          "euHosting": "[Eigene Aussage]",
+          "noTraining": "[Eigene Aussage]",
+          "gdpr": "[Eigene Aussage]"
+        },
+        "privacyLink": "Datenschutzerklärung lesen"
+      },
+      "bands": {
+        "miraCards": {
+          "eyebrow": "Mira Cards",
+          "headline1": "Sammle täglich Karten —",
+          "headline2": "und mach Geschichten daraus.",
+          "subline": "Jeden Morgen wartet ein neues Päckchen auf dich. Helden, Orte und Konflikte landen in deinem Mira Deck — und du entscheidest, wann und mit welchen Karten ihr eine Geschichte erzählt.",
+          "cta": "Päckchen kostenlos abholen",
+          "freeLine1": "Immer kostenlos.",
+          "freeLine2": "Nicht erwerbbar — kein In-App-Kauf.",
+          "hand": {
+            "fromOf": "Aus deinen Karten wählst du 3",
+            "tagline": "„Du bestimmst die Geschichte.\"",
+            "chosen": "Beispielauswahl",
+            "handEyebrow": "… und viele weitere in deinem Deck",
+            "labels": {
+              "held": "Held",
+              "ort": "Ort",
+              "konflikt": "Konflikt"
+            }
+          }
+        },
+        "whiteboard": {
+          "eyebrow": "Whiteboard",
+          "headline1": "Deine eigene Geschichte —",
+          "headline2": "im Dialog entwickelt",
+          "subline": "Ein Funke einer Idee reicht. Die KI fragt nach, schlägt vor, inspiriert — und entwickelt gemeinsam mit dir Plot, Charaktere und Setting. Du bist nicht allein. Mit einem Klick wird daraus deine Story.",
+          "cta": "Idee entwickeln",
+          "mock": {
+            "header": "Whiteboard",
+            "userInitials": "D",
+            "msg1User": "Ich hab so eine vage Idee — eine Detektivin im Berlin der 1920er, vielleicht mit was Übernatürlichem? Oder was meinst du?",
+            "msg2AiIntro": "Spannende Richtung! Hier zwei Möglichkeiten, wie das Übernatürliche reinspielen könnte:",
+            "msg2AiOption1Bold": "Sie sieht Geister",
+            "msg2AiOption1": "Berlin nach dem Krieg ist voll davon, niemand glaubt ihr.",
+            "msg2AiOption2Bold": "Sie liest Erinnerungen",
+            "msg2AiOption2": "durch Berührung sieht sie die letzten Momente eines Toten.",
+            "msg2AiOutro": "Welche Richtung zieht dich mehr an?",
+            "msg3User": "Die mit den Geistern! Aber sie muss es unbedingt verbergen — sonst landet sie in der Anstalt.",
+            "statusReady": "Bereit für deine Story",
+            "statusButton": "Story erstellen"
+          }
+        }
+      }
+    }
+  },
+  "faq": {
+    "title": "Häufig gestellte Fragen",
+    "subtitle": "Hier findest du Antworten auf häufige Fragen zu Scribomate",
+    "stillHaveQuestions": "Noch Fragen?",
+    "contactUs": "Wir helfen dir gerne. Kontaktiere uns jederzeit.",
+    "emailUs": "E-Mail senden",
+    "categories": {
+      "general": "Allgemein",
+      "bookCreation": "Bucherstellung",
+      "payment": "Guthaben & Zahlung",
+      "dataPrivacy": "Daten & Datenschutz",
+      "technical": "Technisches"
+    },
+    "general": {
+      "q1": "Was ist Scribomate?",
+      "a1": "Scribomate ist eine KI-gestützte Plattform zur Bucherstellung, die dir hilft, deine Geschichten zu schreiben, zu entwickeln und zu verfeinern. Von der ersten Ideenfindung bis zu fertigen Kapiteln unterstützt unsere KI dich während des gesamten kreativen Prozesses.",
+      "q2": "Wie hilft mir die KI beim Schreiben?",
+      "a2": "Unsere KI unterstützt dich auf vielfältige Weise: Sie hilft beim Brainstorming im Whiteboard und begleitet dich von der ersten Idee bis zu fertigen Kapiteln mit Charakteren, Handlung und Erzählstil.",
+      "q3": "Welche Bucharten kann ich erstellen?",
+      "a3": "Scribomate unterstützt verschiedene Buchtypen, darunter Kinderbücher, Jugendbücher und Romane. Jeder Typ ist mit entsprechender Sprachkomplexität und Erzählmustern optimiert.",
+      "q4": "Gehören mir die erstellten Inhalte?",
+      "a4": "Platzhalter – hier eigene Rechtstexte einsetzen.",
+      "q5": "Kann ich Scribomate auf mehreren Geräten nutzen?",
+      "a5": "Ja! Scribomate ist eine webbasierte Anwendung, du kannst also von jedem Gerät mit einem modernen Browser auf dein Konto und alle deine Bücher zugreifen. Deine Arbeit wird automatisch zwischen allen Geräten synchronisiert.",
+      "q6": "Gibt es ein Limit für die Anzahl der Bücher?",
+      "a6": "Nein, es gibt kein Limit für die Anzahl der Bücher, die du erstellen kannst. Du kannst an so vielen Projekten arbeiten, wie du möchtest. Die einzige Einschränkung ist dein Guthaben für KI-gestützte Funktionen."
+    },
+    "bookCreation": {
+      "q1": "Was ist die Whiteboard-Funktion?",
+      "a1": "Das Whiteboard ist dein kreativer Brainstorming-Bereich. Durch Gespräche mit unserer KI kannst du Ideen erkunden, Konzepte entwickeln und das Wesen deiner Geschichte entdecken, bevor du zur strukturierten Erstellung übergehst.",
+      "q2": "Kann ich meine Bücher exportieren?",
+      "a2": "Du kannst deine Bücher als PDF oder EPUB exportieren (Guthaben erforderlich). Illustrationen (PNG) und Audiodateien (MP3) können kostenlos heruntergeladen werden.",
+      "q3": "Darf ich die Soundeffekte und Musik separat verwenden?",
+      "a3": "Platzhalter – hier eigene Rechtstexte einsetzen."
+    },
+    "payment": {
+      "q1": "Wie funktioniert das Guthaben-System?",
+      "a1": "Scribomate verwendet ein Pay-as-you-go-System ohne Abos. Jede KI-Operation verbraucht Guthaben basierend auf Komplexität und Modell. Du kannst jederzeit Guthaben kaufen und es in deinem eigenen Tempo nutzen.",
+      "q2": "Brauche ich ein Abo?",
+      "a2": "Nein! Scribomate hat keine Abos oder wiederkehrenden Zahlungen. Anders als andere Schreib-Tools kaufst du einfach Guthaben als Einmalkauf. Das bedeutet keine monatlichen Gebühren, keine automatischen Verlängerungen und keine Kündigungsprobleme. Bezahle nur, was du nutzt.",
+      "q3": "Welche Zahlungsmethoden werden akzeptiert?",
+      "a3": "Platzhalter – hier eigene Rechtstexte einsetzen.",
+      "q4": "Kann ich eine Rückerstattung erhalten?",
+      "a4": "Platzhalter – hier eigene Rechtstexte einsetzen.",
+      "q5": "Gibt es Rabatte für Studenten oder Lehrkräfte?",
+      "a5": "Derzeit bieten wir keine speziellen Rabatte an. Unser Pay-as-you-go-Modell ohne Abos bietet jedoch bereits ein ausgezeichnetes Preis-Leistungs-Verhältnis im Vergleich zu abo-basierten Alternativen. Du zahlst nur für das, was du tatsächlich nutzt.",
+      "q6": "Was passiert, wenn mein Guthaben aufgebraucht ist?",
+      "a6": "Platzhalter – hier eigene Rechtstexte einsetzen."
+    },
+    "dataPrivacy": {
+      "q1": "Werden meine Inhalte zum Training von KI-Modellen verwendet?",
+      "a1": "Platzhalter – hier eigene Rechtstexte einsetzen.",
+      "q2": "Wo stehen eure Server?",
+      "a2": "Platzhalter – hier eigene Rechtstexte einsetzen.",
+      "q3": "Bewahren die KI-Anbieter meine Eingaben auf?",
+      "a3": "Platzhalter – hier eigene Rechtstexte einsetzen.",
+      "q4": "Wie lange werden meine Daten gespeichert?",
+      "a4": "Platzhalter – hier eigene Rechtstexte einsetzen.",
+      "q5": "Was passiert, wenn ich mein Konto lösche?",
+      "a5": "Platzhalter – hier eigene Rechtstexte einsetzen.",
+      "q6": "Kann ich alle meine Daten herunterladen?",
+      "a6": "Platzhalter – hier eigene Rechtstexte einsetzen."
+    },
+    "technical": {
+      "q1": "Sind meine Daten sicher?",
+      "a1": "Platzhalter – hier eigene Rechtstexte einsetzen.",
+      "q2": "Welche Browser werden unterstützt?",
+      "a2": "Scribomate funktioniert am besten mit modernen Browsern wie Chrome, Firefox, Safari und Edge. Wir empfehlen die Verwendung der neuesten Version für die beste Erfahrung. Die App ist vollständig responsiv und funktioniert auf Desktop, Tablet und Mobilgeräten."
+    }
+  },
+  "pricing": {
+    "loading": "Preispläne werden geladen..."
+  },
+  "legal": {
+    "lastUpdatedStatic": "Stand: 24.07.2026",
+    "imprint": "Impressum",
+    "terms": "Allgemeine Geschäftsbedingungen",
+    "consentCheckbox": {
+      "tosLabel": "Platzhalter – hier eigene Rechtstexte einsetzen. (<0>AGB</0>, <1>Datenschutzerklärung</1>)",
+      "tosRequired": "Platzhalter – hier eigene Rechtstexte einsetzen.",
+      "withdrawalLabel": "Platzhalter – hier eigene Rechtstexte einsetzen.",
+      "withdrawalRequired": "Platzhalter – hier eigene Rechtstexte einsetzen.",
+      "withdrawalDetails": "Platzhalter – hier eigene Rechtstexte einsetzen.",
+      "withdrawalShowForm": "Muster-Widerrufsformular anzeigen",
+      "withdrawalHideForm": "Weniger anzeigen",
+      "continueToGoogle": "Weiter zu Google Login",
+      "purchaseConfirmTitle": "Kauf bestätigen",
+      "purchaseConfirm": "Jetzt kaufen",
+      "purchaseCancel": "Abbrechen",
+      "digitalContentNotice": "Platzhalter – hier eigene Rechtstexte einsetzen.",
+      "withdrawalReadFull": "Vollständige Widerrufsbelehrung lesen"
+    },
+    "deleteAccount": {
+      "title": "Vertrag beenden und Konto löschen?",
+      "retainedTitle": "Platzhalter – hier eigene Rechtstexte einsetzen.",
+      "retainedList": {
+        "email": "Platzhalter – hier eigene Rechtstexte einsetzen.",
+        "ip": "Platzhalter – hier eigene Rechtstexte einsetzen.",
+        "purchases": "Platzhalter – hier eigene Rechtstexte einsetzen.",
+        "consent": "Platzhalter – hier eigene Rechtstexte einsetzen.",
+        "withdrawal": "Platzhalter – hier eigene Rechtstexte einsetzen.",
+        "refund": "Platzhalter – hier eigene Rechtstexte einsetzen."
+      },
+      "retainedNote": "Platzhalter – hier eigene Rechtstexte einsetzen.",
+      "gdriveNote": "Platzhalter – hier eigene Rechtstexte einsetzen.",
+      "balanceTitle": "Sie haben noch bezahltes Guthaben",
+      "balanceIntro": "Platzhalter – hier eigene Rechtstexte einsetzen. {{amount}}",
+      "balanceUse": "Platzhalter – hier eigene Rechtstexte einsetzen.",
+      "balanceRefund": "Platzhalter – hier eigene Rechtstexte einsetzen.",
+      "balanceWaive": "Platzhalter – hier eigene Rechtstexte einsetzen.",
+      "balanceRefundCta": "Erstattung beantragen",
+      "balanceWaiveCta": "Ohne Erstattung löschen",
+      "balanceRequested": "Platzhalter – hier eigene Rechtstexte einsetzen.",
+      "balanceAlreadyOpen": "Platzhalter – hier eigene Rechtstexte einsetzen.",
+      "balanceRequestFailed": "Platzhalter – hier eigene Rechtstexte einsetzen.",
+      "balanceBlocked": "Platzhalter – hier eigene Rechtstexte einsetzen."
+    },
+    "withdrawal": {
+      "title": "Widerrufsbelehrung",
+      "rightTitle": "Widerrufsrecht",
+      "rightIntro": "Platzhalter – hier eigene Rechtstexte einsetzen.",
+      "addressName": "[Name / Firma]",
+      "addressStreet": "[Straße Hausnr.]",
+      "addressCity": "[PLZ Ort]",
+      "addressCountry": "[Land]",
+      "addressEmail": "E-Mail: [kontakt@example.com]",
+      "rightDeclaration": "Platzhalter – hier eigene Rechtstexte einsetzen.",
+      "rightDeadline": "Platzhalter – hier eigene Rechtstexte einsetzen.",
+      "consequencesTitle": "Folgen des Widerrufs",
+      "consequencesText": "Platzhalter – hier eigene Rechtstexte einsetzen.",
+      "consequencesLemonSqueezy": "Platzhalter – hier eigene Rechtstexte einsetzen.",
+      "expiryTitle": "Platzhalter – hier eigene Rechtstexte einsetzen.",
+      "expiryIntro": "Platzhalter – hier eigene Rechtstexte einsetzen.",
+      "expiryConditions": "Platzhalter – hier eigene Rechtstexte einsetzen.",
+      "expiryCredits": "Platzhalter – hier eigene Rechtstexte einsetzen.",
+      "formTitle": "Muster-Widerrufsformular",
+      "formIntro": "Platzhalter – hier eigene Rechtstexte einsetzen.",
+      "formTo": "An",
+      "formDeclaration": "Platzhalter – hier eigene Rechtstexte einsetzen.",
+      "formOrderedAt": "Bestellt am:",
+      "formName": "Name des Verbrauchers:",
+      "formAddress": "Anschrift des Verbrauchers:",
+      "formEmail": "Platzhalter – hier eigene Rechtstexte einsetzen.",
+      "formDate": "Datum:",
+      "formSignature": "Platzhalter – hier eigene Rechtstexte einsetzen.",
+      "metaTitle": "Widerrufsbelehrung",
+      "metaDescription": "Platzhalter – hier eigene Rechtstexte einsetzen."
+    },
+    "termsDoc": {
+      "title": "Allgemeine Geschäftsbedingungen",
+      "subtitle": "für „Scribomate“",
+      "footerLines": [
+        "Platzhalter – hier eigene Rechtstexte einsetzen."
+      ],
+      "sections": [
+        {
+          "number": 1,
+          "heading": "Platzhalter",
+          "paragraphs": [
+            "Platzhalter – hier eigene Rechtstexte einsetzen."
+          ]
+        }
+      ]
+    },
+    "privacyDoc": {
+      "title": "Datenschutzerklärung für Scribomate",
+      "lastUpdated": "Platzhalter – hier eigene Rechtstexte einsetzen.",
+      "sections": [
+        {
+          "number": 1,
+          "heading": "Platzhalter",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Platzhalter – hier eigene Rechtstexte einsetzen."
+            }
+          ]
+        }
+      ]
+    },
+    "imprintDoc": {
+      "title": "Impressum",
+      "sections": [
+        {
+          "heading": "Platzhalter",
+          "lines": [
+            "Platzhalter – hier eigene Rechtstexte einsetzen.",
+            "[Name / Firma]",
+            "[Straße Hausnr.]",
+            "[PLZ Ort]",
+            "[Land]",
+            "E-Mail: [kontakt@example.com]"
+          ]
+        }
+      ]
+    }
+  },
+  "creditPromo": {
+    "hero": "Guthaben für deine nächste Geschichte",
+    "subtitle": "Wähle dein Paket — keine Abos, kein monatliches Reset, keine Verfallsdaten.",
+    "creditsLabel": "Guthaben",
+    "books": "Bücher",
+    "audioHours": "~ {{hours}} Std. Hörbuch*",
+    "createAccount": "Jetzt kostenlos registrieren",
+    "registerToBuy": "Registrieren & kaufen",
+    "ctaSubtitle": "Ohne Abo. Flexibles Guthaben. Sofort loslegen.",
+    "ctaTitle": "Bereit für deine erste Geschichte?",
+    "feature1Title": "Mira Cards",
+    "feature1Desc": "Sammle täglich Karten und mache daraus Geschichten — mit deinem Kind als Hauptfigur. Fertig in Minuten.",
+    "feature2Title": "Whiteboard",
+    "feature2Desc": "Genauso einfach — aber im Dialog. Plot, Charaktere und Setting Schritt für Schritt mit der KI entwickeln.",
+    "feature3Title": "Illustration & Export",
+    "feature3Desc": "Charaktere und Szenen Bild für Bild. PDF und EPUB für Print-on-Demand oder eBook.",
+    "feature4Title": "Vertonung",
+    "feature4Desc": "Vorgelesen wie ein Hörbuch — oder inszeniert mit mehreren Sprechern (Multi-Voice).",
+    "whyTitle": "Warum Scribomate?",
+    "audioDisclaimer": "* Ungefähre Hörbuchlänge. Tatsächliche Dauer hängt von Buchlänge, Stimme und Tempo ab."
+  },
+  "creditPackages": {
+    "title": "Guthaben-Pakete",
+    "haveCoupon": "Haben Sie einen Gutscheincode?",
+    "couponPlaceholder": "Gutscheincode eingeben",
+    "applyCoupon": "Anwenden",
+    "couponValid": "Coupon gültig",
+    "couponInvalid": "Ungültiger Coupon",
+    "discount": "Rabatt",
+    "recommended": "Empfohlen",
+    "vatDisclaimerShort": "* Inkl. 19% MwSt. für DE. Finaler Preis im Checkout.",
+    "audioHoursLabel": "≈ {{hours}} Std. Hörbuch",
+    "audioDisclaimer": "** Ungefähre Hörbuchlänge. Tatsächliche Dauer hängt von Buchlänge, Stimme und Tempo ab.",
+    "credits": "Guthaben",
+    "books": "Bücher",
+    "book": "Buch",
+    "processing": "Verarbeitung...",
+    "buyNow": "Jetzt kaufen",
+    "comingSoon": "Demnächst",
+    "priceComingSoon": "Preis folgt",
+    "successMessage": "Kauf erfolgreich! Das Guthaben wurde deinem Konto hinzugefügt.",
+    "errorMessage": "Zahlung konnte nicht verarbeitet werden. Bitte versuche es erneut.",
+    "redirecting": "Weiterleitung zur Zahlung...",
+    "loginRequired": "Bitte melde dich an, um Guthaben zu kaufen",
+    "subtitle": "Wähle das Paket, das zu dir passt",
+    "features": {
+      "miraCardsWhiteboard": "Mira Cards & Whiteboard",
+      "miraCards": "Mira Cards",
+      "whiteboard": "Whiteboard",
+      "bookWizard": "Buch-Wizard",
+      "imageGeneration": "KI-Bildgenerierung",
+      "audioForContent": "Audio für Hörbücher & Videos",
+      "timelineVideoExport": "Timeline-Editor & Video-Export",
+      "pdfEpubExport": "PDF- & EPUB-Export"
+    }
+  },
+  "payment": {
+    "success": {
+      "title": "Zahlung erfolgreich!",
+      "message": "Dein Guthaben wurde gutgeschrieben.",
+      "newBalance": "Dein neues Guthaben",
+      "backToApp": "Zurück zur App",
+      "receiptNote": "Eine Rechnung wurde an deine E-Mail-Adresse gesendet.",
+      "startCreating": "Jetzt starten"
+    }
+  },
+  "showcase": {
+    "title": "Showcase",
+    "subtitle": "{{count}} Geschichten zum Entdecken",
+    "sections": "Kapitel",
+    "words": "Wörter",
+    "language": "Sprache",
+    "allLanguages": "Alle",
+    "noBooks": "Keine Geschichten in dieser Sprache verfügbar.",
+    "hasAudio": "Audio verfügbar",
+    "audio": "Audio",
+    "listenAudio": "Audio abspielen",
+    "tableOfContents": "Inhaltsverzeichnis",
+    "backToOverview": "Zurück zum Showcase",
+    "ctaCreateSimilar": "Ähnliche Geschichte erstellen",
+    "ctaDownloadPdf": "Als PDF herunterladen",
+    "bottomCta": {
+      "title": "Hat dir diese Geschichte gefallen?",
+      "subtitle": "Erstelle deine eigene Geschichte in wenigen Minuten!",
+      "button": "Jetzt kostenlos registrieren"
+    }
+  },
+  "channels": {
+    "title": "Scribomate Channels",
+    "subtitle": "Entdecke unsere Audio-Geschichten auf YouTube und Spotify",
+    "series": "Serien",
+    "episodes": "Episoden",
+    "episodeList": "Episoden",
+    "listenOn": "Anhören auf",
+    "backToChannels": "Alle Channels",
+    "backToLine": "Zurück",
+    "comingSoon": "Kommt bald...",
+    "sections": "Kapitel",
+    "description": "Über diese Geschichte",
+    "keywords": "Themen",
+    "audio": "Audio",
+    "audioLabel": "Audio",
+    "books": "Bücher",
+    "explore": "Entdecken",
+    "filter": {
+      "all": "Alle"
+    },
+    "lines": {
+      "kids": {
+        "title": "Kids",
+        "description": "Magische Abenteuer und Gute-Nacht-Geschichten für kleine Zuhörer"
+      },
+      "teens": {
+        "title": "Teens",
+        "description": "Spannende Geschichten und packende Abenteuer für junge Erwachsene"
+      },
+      "classics": {
+        "title": "Classics",
+        "description": "Zeitlose Meisterwerke der Literatur, neu erzählt als Hörbuch"
+      },
+      "romance": {
+        "title": "Romance",
+        "description": "Herzerwärmende Liebesgeschichten zum Träumen"
+      }
+    },
+    "cta": {
+      "title": "Gefällt dir diese Geschichte?",
+      "subtitle": "Erstelle deine eigenen Hörbücher mit Scribomate!",
+      "button": "Jetzt starten",
+      "createOwn": "Eigene Geschichte erstellen",
+      "discoverMore": "Mehr Geschichten entdecken"
+    },
+    "teaser": {
+      "title": "Hör dir unsere Geschichten an",
+      "subtitle": "Audio-Geschichten auf YouTube und Spotify — erstellt mit Scribomate",
+      "viewAll": "Alle Channels"
+    }
+  }
+}

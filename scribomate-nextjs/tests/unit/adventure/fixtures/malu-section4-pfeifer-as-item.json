@@ -1,0 +1,112 @@
+{
+  "_meta": {
+    "source": "invented fixture reproducing the recorded regression shape",
+    "book": "Malu und der Tee für den Eismarkt",
+    "section": 4,
+    "section_name": "Tee für den ganzen Eismarkt",
+    "regression": "extract-section-context misclassified the talking-kettle NPC 'Der Pfeifer' as a passive item (purpose='Steht als Requisit am Teestand')",
+    "knownCharacterNamesInBook": [
+      "Malu",
+      "Der Pfeifer",
+      "Herr Knauserich"
+    ]
+  },
+  "plotProgression": "Auf dem Eismarkt eröffnet Malu ihren Teestand auf einer Fischkiste, während Bolle geschenktes Holz zu jedem Haus bringt. Der Pfeifer gibt den Gästen Teeratschläge, Frau Ohlsen bedankt sich für ihren warmen Ofen, und zuletzt bittet Herr Knauserich um einen Becher und bietet seine Hilfe an.",
+  "innerMotivation": "Malu will, dass niemand im Dorf mehr friert. Aus ihrem Wunsch, mit dem Teestand zu glänzen, wird die Freude daran, allen etwas abzugeben.",
+  "startMood": "peaceful",
+  "endMood": "peaceful",
+  "moodTransitionTrigger": "Herr Knauserich fragt nach dem Preis eines Bechers und erfährt, dass der Tee für alle umsonst ist.",
+  "characters": [
+    {
+      "name": "Malu",
+      "role": "Protagonist",
+      "voiceSamples": [
+        "Pfefferminz oder Hagebutte?",
+        "Nichts. Steht doch auf dem Schild."
+      ],
+      "speakingStyle": "Schnell, munter und geschäftig hinter ihrer Fischkiste.",
+      "actionInSection": "Sie schenkt Tee aus, gibt Frau Ohlsen den größten Becher und reicht Herrn Knauserich Tee und eine Waffel."
+    },
+    {
+      "name": "Herr Knauserich",
+      "role": "Antagonist",
+      "voiceSamples": [
+        "Was kostet ein Becher?",
+        "Ich kann Holz hacken."
+      ],
+      "speakingStyle": "Leise, verlegen, ohne das frühere Rechnen in Talern.",
+      "actionInSection": "Er hat sein Holz verschenkt, steht zuletzt am Teestand und bietet für den nächsten Tag seine Hilfe an."
+    },
+    {
+      "name": "Frau Ohlsen",
+      "role": "Nebenfigur",
+      "voiceSamples": [
+        "Mein Ofen brennt."
+      ],
+      "speakingStyle": "Dankbar und gerührt.",
+      "actionInSection": "Sie kommt auf ihren Stock gestützt über das Eis und erzählt vom Hund, der ihr Holz gebracht hat."
+    }
+  ],
+  "locations": [
+    {
+      "name": "Eismarkt vor Weidenfurt",
+      "atmosphere": "Ein fröhlicher Markt auf dem zugefrorenen Fluss, der durch das geschenkte Holz endlich warm wird.",
+      "sensoryAnchors": [
+        "Duft nach Zimt und gebrannten Mandeln",
+        "schiefes Akkordeonspiel",
+        "großes Feuer in der Mitte",
+        "schlitternde Kinder zwischen den Buden",
+        "dampfende Becher"
+      ],
+      "interactionHints": [
+        "Kann Gästen Tee einschenken",
+        "Kann den Pfeifer nach der richtigen Teesorte fragen",
+        "Kann beobachten, wer am Feuer noch friert"
+      ]
+    },
+    {
+      "name": "Malus Teestand",
+      "atmosphere": "Eine kleine, improvisierte Ecke voller Dampf und Gelächter.",
+      "sensoryAnchors": [
+        "umgedrehte Fischkiste mit karierter Tischdecke",
+        "Schild TEE VOM HAUSBOOT KRINGEL"
+      ],
+      "interactionHints": [
+        "Kann die Glutschale nachlegen",
+        "Kann das Schild betrachten"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "name": "Die Hagebuttendose",
+      "description": "Eine Blechdose voller getrockneter Hagebutten, aus der Malu jeden Becher füllt.",
+      "purpose": "Lässt Malu Tee für alle Gäste aufbrühen.",
+      "symbolism": "Wärme, die man teilen kann."
+    },
+    {
+      "name": "Der Pfeifer (Wasserkessel)",
+      "description": "Ein frisch polierter, verbeulter Kupferkessel auf einem Eisenrost.",
+      "purpose": "Steht als Requisit am Teestand.",
+      "symbolism": "Der Mittelpunkt des Markttreibens."
+    }
+  ],
+  "diceMomentSeeds": [
+    "Die lange Schlange schnell und ohne Verschütten bedienen (Geschicklichkeits-Probe)",
+    "Erkennen, welcher Gast am meisten friert (Wahrnehmungs-Probe)",
+    "Herrn Knauserich freundlich an den Stand bitten (Charisma-Probe)"
+  ],
+  "knowledgeFacts": [
+    "Hagebuttentee wird aus den Früchten der Heckenrose gemacht.",
+    "Auf dünnem Eis verteilt man sein Gewicht, indem man sich flach hinlegt.",
+    "Ein Kessel pfeift, weil Dampf durch eine enge Öffnung strömt."
+  ],
+  "themes": [
+    "Großzügigkeit",
+    "Gemeinschaft",
+    "Wärme"
+  ],
+  "emotionalTurningPoint": "Als Herr Knauserich ohne Notizbuch um einen Becher bittet und Hilfe anbietet, wird aus dem Gegenspieler ein Teil des Dorfes.",
+  "setsUpForNext": "Der Teestand soll am nächsten Markttag wieder öffnen, diesmal mit Knauserich als Holzhacker.",
+  "paysBackFromPrevious": "Das Holz von der Schilfinsel, das Malu nach der Rettung verbrennen durfte, wärmt jetzt das ganze Dorf."
+}

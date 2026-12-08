@@ -1,0 +1,1886 @@
+{
+  "schemaVersion": 1,
+  "beats": [
+    {
+      "id": 1,
+      "type": "HOOK",
+      "title": {
+        "de": "Text 1: Glocke faden korb."
+      },
+      "summary": {
+        "de": "Text 2: Mühle ast wind weg bach kiesel stufe brücke krug stein tür glocke faden korb funke schatten licht feder moos nebel mühle ast wind weg bach kiesel stufe."
+      },
+      "completionCriteria": "Text 3: Stein tür glocke faden korb funke.",
+      "completion": {
+        "kind": "visited-location",
+        "locationIds": [
+          "start_bau_innen"
+        ]
+      },
+      "requiredItems": []
+    },
+    {
+      "id": 2,
+      "type": "DISCOVERY",
+      "title": {
+        "de": "Text 4: Moos nebel mühle."
+      },
+      "summary": {
+        "de": "Text 5: Brücke krug stein tür glocke faden korb funke schatten licht feder moos nebel mühle ast wind weg bach kiesel."
+      },
+      "completionCriteria": "Text 6: Licht feder moos nebel mühle ast wind weg bach.",
+      "completion": {
+        "kind": "has-knowledge",
+        "factIds": [
+          "rezept_notiz",
+          "wissen_schalldaempfung"
+        ]
+      },
+      "requiredItems": []
+    },
+    {
+      "id": 3,
+      "type": "OBSTACLE",
+      "title": {
+        "de": "Text 7: Kiesel stufe brücke."
+      },
+      "summary": {
+        "de": "Text 8: Funke schatten licht feder moos nebel mühle ast wind weg bach kiesel stufe brücke krug stein tür glocke faden korb funke schatten licht feder."
+      },
+      "completionCriteria": "Text 9: Weg bach kiesel stufe brücke krug stein.",
+      "completion": {
+        "kind": "has-item",
+        "itemIds": [
+          "klebriger_lehm",
+          "trockene_farnwedel"
+        ]
+      },
+      "requiredItems": [
+        "klebriger_lehm",
+        "trockene_farnwedel"
+      ]
+    },
+    {
+      "id": 4,
+      "type": "HELP",
+      "title": {
+        "de": "Text 10: Faden korb funke."
+      },
+      "summary": {
+        "de": "Text 11: Ast wind weg bach kiesel stufe brücke krug stein tür glocke faden korb funke schatten licht feder moos nebel mühle ast wind weg bach kiesel stufe brücke krug stein tür."
+      },
+      "completionCriteria": "Text 12: Tür glocke faden korb funke schatten licht feder moos nebel.",
+      "completion": {
+        "kind": "all-of",
+        "triggers": [
+          {
+            "kind": "npc-status",
+            "npcId": "fia_eidechse",
+            "status": "friendly"
+          },
+          {
+            "kind": "has-knowledge",
+            "factIds": [
+              "uhu_patrouillenweg"
+            ]
+          }
+        ]
+      },
+      "requiredItems": []
+    },
+    {
+      "id": 5,
+      "type": "RESOLUTION",
+      "title": {
+        "de": "Text 13: Nebel mühle ast."
+      },
+      "summary": {
+        "de": "Text 14: Krug stein tür glocke faden korb funke schatten licht feder moos nebel mühle ast wind weg bach kiesel stufe brücke krug stein tür glocke faden korb."
+      },
+      "completionCriteria": "Text 15: Feder moos nebel mühle ast wind weg.",
+      "completion": {
+        "kind": "visited-location",
+        "locationIds": [
+          "schattige_lichtung"
+        ]
+      },
+      "requiredItems": [
+        "klebriger_lehm",
+        "trockene_farnwedel"
+      ]
+    }
+  ],
+  "npcs": [
+    {
+      "id": "fia_eidechse",
+      "name": {
+        "de": "Zottel16"
+      },
+      "role": {
+        "de": "Text 17: Schatten licht feder."
+      },
+      "bookEntityId": "00000000-0000-4000-8000-000000000301",
+      "dialogueHints": {
+        "de": "Text 18: Bach kiesel stufe brücke krug stein tür glocke faden korb funke schatten licht feder moos nebel mühle ast."
+      },
+      "initialStatus": "neutral"
+    },
+    {
+      "id": "npc_professor_uhu",
+      "name": {
+        "de": "Text 19: Korb funke schatten."
+      },
+      "role": {
+        "de": "Text 20: Wind weg bach."
+      },
+      "bookEntityId": "00000000-0000-4000-8000-000000000302",
+      "dialogueHints": {
+        "de": "Text 21: Glocke faden korb funke schatten licht feder moos nebel mühle ast wind weg bach kiesel stufe brücke krug."
+      },
+      "initialStatus": "hostile"
+    },
+    {
+      "id": "npc_grummel_dachs",
+      "name": {
+        "de": "Mops22"
+      },
+      "role": {
+        "de": "Text 23: Stein tür glocke."
+      },
+      "dialogueHints": {
+        "de": "Text 24: Moos nebel mühle ast wind weg bach kiesel stufe brücke krug stein tür glocke faden korb funke schatten."
+      },
+      "initialStatus": "neutral"
+    },
+    {
+      "id": "npc_mimi_eichhorn",
+      "name": {
+        "de": "Rubo25"
+      },
+      "role": {
+        "de": "Text 26: Licht feder moos."
+      },
+      "dialogueHints": {
+        "de": "Text 27: Kiesel stufe brücke krug stein tür glocke faden korb funke schatten licht feder moos nebel mühle ast wind weg bach."
+      },
+      "initialStatus": "neutral"
+    },
+    {
+      "id": "npc_barnabas_kaefer",
+      "name": {
+        "de": "Pelle28"
+      },
+      "role": {
+        "de": "Text 29: Weg bach kiesel."
+      },
+      "dialogueHints": {
+        "de": "Text 30: Faden korb funke schatten licht feder moos nebel mühle ast wind weg bach kiesel stufe brücke krug stein tür."
+      },
+      "initialStatus": "friendly"
+    }
+  ],
+  "locations": [
+    {
+      "id": "start_bau_innen",
+      "name": {
+        "de": "Text 31: Ast wind weg."
+      },
+      "description": {
+        "de": "Text 32: Tür glocke faden korb funke schatten licht feder moos nebel mühle ast wind weg bach kiesel stufe brücke krug stein tür glocke."
+      },
+      "npcIds": [
+        "npc_barnabas_kaefer"
+      ],
+      "connectionIds": [
+        "loc_wurzelgang_des_schreckens"
+      ],
+      "interactables": [
+        {
+          "id": "ix_alchemie_kessel",
+          "name": {
+            "de": "Text 33: Nebel mühle ast."
+          },
+          "look": {
+            "text": {
+              "de": "Text 34: Krug stein tür glocke faden korb funke schatten licht feder moos nebel mühle ast wind."
+            }
+          },
+          "useCombinations": {
+            "item_verbogenes_ruehrstueck": {
+              "narration": {
+                "de": "Text 35: Feder moos nebel mühle ast wind weg bach kiesel stufe brücke krug stein tür glocke faden korb funke schatten licht feder moos nebel mühle ast wind weg bach kiesel. [[item_verbogenes_ruehrstueck|Verweis]]"
+              },
+              "events": [
+                {
+                  "type": "knowledgeGained",
+                  "factId": "rezept_notiz",
+                  "summary": {
+                    "de": "Text 36: Stufe brücke krug stein tür glocke."
+                  }
+                },
+                {
+                  "type": "knowledgeGained",
+                  "factId": "wissen_schalldaempfung",
+                  "summary": {
+                    "de": "Text 37: Schatten licht feder moos nebel mühle ast."
+                  }
+                },
+                {
+                  "type": "sfx",
+                  "key": "magic"
+                }
+              ]
+            }
+          },
+          "removeAfterUse": false,
+          "tier": "chain",
+          "defaultGateMessage": {
+            "de": "Text 38: Bach kiesel stufe brücke krug stein tür glocke faden korb."
+          },
+          "dare": {
+            "kind": "minigame",
+            "minigame": {
+              "kind": "simon-says",
+              "difficulty": "easy",
+              "narrativeHook": {
+                "de": "Text 39: Korb funke schatten licht feder moos nebel mühle ast wind weg bach kiesel stufe brücke krug stein tür glocke faden korb funke. [[ix_alchemie_kessel|Verweis]]"
+              }
+            },
+            "onSuccess": {
+              "narration": {
+                "de": "Text 40: Wind weg bach kiesel stufe brücke krug stein tür glocke faden korb funke schatten licht feder moos nebel mühle ast wind weg bach."
+              },
+              "events": [
+                {
+                  "type": "knowledgeGained",
+                  "factId": "rezept_notiz",
+                  "summary": {
+                    "de": "Text 41: Glocke faden korb funke schatten licht feder moos nebel."
+                  }
+                },
+                {
+                  "type": "knowledgeGained",
+                  "factId": "wissen_schalldaempfung",
+                  "summary": {
+                    "de": "Text 42: Mühle ast wind weg bach kiesel stufe brücke krug stein."
+                  }
+                },
+                {
+                  "type": "sfx",
+                  "key": "magic"
+                }
+              ]
+            },
+            "onPartial": {
+              "narration": {
+                "de": "Text 43: Stein tür glocke faden korb funke schatten licht feder moos nebel mühle ast wind weg bach."
+              },
+              "events": []
+            },
+            "onFail": {
+              "narration": {
+                "de": "Text 44: Moos nebel mühle ast wind weg bach kiesel stufe brücke krug stein tür glocke faden korb funke schatten."
+              },
+              "events": []
+            }
+          }
+        },
+        {
+          "id": "ix_start_bett",
+          "name": {
+            "de": "Text 45: Brücke krug stein."
+          },
+          "look": {
+            "text": {
+              "de": "Text 46: Licht feder moos nebel mühle ast wind weg bach kiesel stufe brücke krug stein tür glocke faden korb."
+            }
+          },
+          "useCombinations": {
+            "item_stinkige_alchemie_socke": {
+              "narration": {
+                "de": "Text 47: Kiesel stufe brücke krug stein tür glocke faden korb funke schatten licht feder moos nebel. [[item_stinkige_alchemie_socke|Verweis]]"
+              },
+              "events": [
+                {
+                  "type": "inventoryRemove",
+                  "itemId": "item_stinkige_alchemie_socke"
+                },
+                {
+                  "type": "sfx",
+                  "key": "item_pickup"
+                }
+              ]
+            }
+          },
+          "removeAfterUse": false,
+          "tier": "chain",
+          "defaultGateMessage": {
+            "de": "Text 48: Funke schatten licht feder moos nebel mühle."
+          }
+        },
+        {
+          "id": "ix_bau_wand_risse",
+          "name": {
+            "de": "Text 49: Weg bach kiesel."
+          },
+          "look": {
+            "text": {
+              "de": "Text 50: Faden korb funke schatten licht feder moos nebel mühle ast wind weg bach kiesel stufe."
+            }
+          },
+          "removeAfterUse": false,
+          "tier": "flavor",
+          "defaultGateMessage": {
+            "de": "Text 51: Ast wind weg bach kiesel stufe brücke krug."
+          }
+        },
+        {
+          "id": "ix_easter_egg_kaefer",
+          "name": {
+            "de": "Text 52: Tür glocke faden."
+          },
+          "look": {
+            "text": {
+              "de": "Text 53: Nebel mühle ast wind weg bach kiesel stufe brücke krug stein tür glocke faden."
+            }
+          },
+          "useCombinations": {
+            "item_stinkige_alchemie_socke": {
+              "narration": {
+                "de": "Text 54: Krug stein tür glocke faden korb funke schatten licht feder moos nebel mühle ast wind weg bach kiesel stufe brücke krug. [[item_stinkige_alchemie_socke|Verweis]]"
+              },
+              "events": [
+                {
+                  "type": "sfx",
+                  "key": "success"
+                }
+              ]
+            }
+          },
+          "removeAfterUse": false,
+          "tier": "easter-egg",
+          "defaultGateMessage": {
+            "de": "Text 55: Feder moos nebel mühle ast."
+          }
+        }
+      ],
+      "biome": "forest"
+    },
+    {
+      "id": "loc_wurzelgang_des_schreckens",
+      "name": {
+        "de": "Text 56: Stufe brücke krug."
+      },
+      "description": {
+        "de": "Text 57: Schatten licht feder moos nebel mühle ast wind weg bach kiesel stufe brücke krug stein tür glocke faden korb funke schatten licht feder moos."
+      },
+      "npcIds": [],
+      "connectionIds": [
+        "start_bau_innen",
+        "loc_ausgang_am_stumpf"
+      ],
+      "interactables": [
+        {
+          "id": "ix_wurzel_stolperfalle",
+          "name": {
+            "de": "Text 58: Bach kiesel stufe."
+          },
+          "look": {
+            "text": {
+              "de": "Text 59: Korb funke schatten licht feder moos nebel mühle ast wind weg bach kiesel."
+            }
+          },
+          "useCombinations": {
+            "item_verbogenes_ruehrstueck": {
+              "narration": {
+                "de": "Text 60: Wind weg bach kiesel stufe brücke krug stein tür glocke faden korb funke schatten licht. [[item_verbogenes_ruehrstueck|Verweis]]"
+              },
+              "events": [
+                {
+                  "type": "sfx",
+                  "key": "door_open"
+                }
+              ]
+            }
+          },
+          "removeAfterUse": true,
+          "tier": "chain",
+          "defaultGateMessage": {
+            "de": "Text 61: Glocke faden korb funke schatten licht."
+          }
+        },
+        {
+          "id": "ix_dunkle_nische",
+          "name": {
+            "de": "Text 62: Mühle ast wind."
+          },
+          "look": {
+            "text": {
+              "de": "Text 63: Stein tür glocke faden korb funke schatten licht feder. [[npc_professor_uhu|Verweis]]"
+            }
+          },
+          "useCombinations": {
+            "item_stinkige_alchemie_socke": {
+              "narration": {
+                "de": "Text 64: Moos nebel mühle ast wind weg bach kiesel stufe brücke krug stein tür glocke. [[item_stinkige_alchemie_socke|Verweis]]"
+              },
+              "events": [
+                {
+                  "type": "inventoryRemove",
+                  "itemId": "item_stinkige_alchemie_socke"
+                },
+                {
+                  "type": "moodChange",
+                  "mood": "mysterious"
+                }
+              ]
+            }
+          },
+          "removeAfterUse": false,
+          "tier": "chain",
+          "defaultGateMessage": {
+            "de": "Text 65: Brücke krug stein tür glocke."
+          }
+        },
+        {
+          "id": "ix_gang_echo",
+          "name": {
+            "de": "Text 66: Licht feder moos."
+          },
+          "look": {
+            "text": {
+              "de": "Text 67: Kiesel stufe brücke krug stein tür glocke faden korb funke."
+            }
+          },
+          "removeAfterUse": false,
+          "tier": "flavor",
+          "defaultGateMessage": {
+            "de": "Text 68: Funke schatten licht feder moos nebel."
+          }
+        }
+      ],
+      "biome": "forest"
+    },
+    {
+      "id": "loc_ausgang_am_stumpf",
+      "name": {
+        "de": "Text 69: Weg bach kiesel."
+      },
+      "description": {
+        "de": "Text 70: Faden korb funke schatten licht feder moos nebel mühle ast wind weg bach kiesel stufe brücke krug stein."
+      },
+      "npcIds": [],
+      "connectionIds": [
+        "loc_wurzelgang_des_schreckens",
+        "loc_pfad_der_perfekten_haltung"
+      ],
+      "interactables": [
+        {
+          "id": "ix_ausgangs_siegel",
+          "name": {
+            "de": "Text 71: Ast wind weg."
+          },
+          "look": {
+            "text": {
+              "de": "Text 72: Tür glocke faden korb funke schatten licht feder moos nebel mühle ast wind weg."
+            }
+          },
+          "useCombinations": {
+            "klebriger_lehm": {
+              "narration": {
+                "de": "Text 73: Nebel mühle ast wind weg bach kiesel stufe brücke krug stein tür glocke faden korb funke schatten licht feder moos. [[klebriger_lehm|Verweis]]"
+              },
+              "events": [
+                {
+                  "type": "sfx",
+                  "key": "footsteps"
+                }
+              ]
+            }
+          },
+          "removeAfterUse": false,
+          "tier": "chain",
+          "defaultGateMessage": {
+            "de": "Text 74: Krug stein tür glocke faden korb funke schatten licht feder."
+          }
+        },
+        {
+          "id": "ix_stumpf_inschrift",
+          "name": {
+            "de": "Text 75: Feder moos nebel."
+          },
+          "look": {
+            "text": {
+              "de": "Text 76: Stufe brücke krug stein tür glocke faden korb funke schatten licht feder moos."
+            }
+          },
+          "useCombinations": {
+            "trockene_farnwedel": {
+              "narration": {
+                "de": "Text 77: Schatten licht feder moos nebel mühle ast wind weg bach kiesel stufe brücke krug stein. [[trockene_farnwedel|Verweis]]"
+              },
+              "events": [
+                {
+                  "type": "knowledgeGained",
+                  "factId": "uhu_patrouillenweg",
+                  "summary": {
+                    "de": "Text 78: Bach kiesel stufe brücke krug stein."
+                  }
+                }
+              ]
+            }
+          },
+          "removeAfterUse": false,
+          "tier": "chain",
+          "defaultGateMessage": {
+            "de": "Text 79: Korb funke schatten licht feder moos nebel."
+          }
+        },
+        {
+          "id": "ix_stumpf_pilze",
+          "name": {
+            "de": "Ori80"
+          },
+          "look": {
+            "text": {
+              "de": "Text 81: Glocke faden korb funke schatten licht feder moos nebel mühle."
+            }
+          },
+          "removeAfterUse": false,
+          "tier": "flavor",
+          "defaultGateMessage": {
+            "de": "Text 82: Mühle ast wind weg."
+          }
+        }
+      ],
+      "biome": "forest"
+    },
+    {
+      "id": "loc_pfad_der_perfekten_haltung",
+      "name": {
+        "de": "Text 83: Stein tür glocke."
+      },
+      "description": {
+        "de": "Text 84: Moos nebel mühle ast wind weg bach kiesel stufe brücke krug stein tür glocke faden korb funke."
+      },
+      "npcIds": [
+        "npc_mimi_eichhorn"
+      ],
+      "connectionIds": [
+        "loc_ausgang_am_stumpf",
+        "loc_zentrale_sprunglichtung",
+        "loc_alte_knister_eiche"
+      ],
+      "interactables": [
+        {
+          "id": "ix_mimi_spiegel",
+          "name": {
+            "de": "Text 85: Brücke krug stein."
+          },
+          "look": {
+            "text": {
+              "de": "Text 86: Licht feder moos nebel mühle ast wind weg bach kiesel stufe brücke krug stein. [[npc_mimi_eichhorn|Verweis]]"
+            }
+          },
+          "useCombinations": {
+            "trockene_farnwedel": {
+              "narration": {
+                "de": "Text 87: Kiesel stufe brücke krug stein tür glocke faden korb funke schatten licht feder moos nebel mühle ast. [[trockene_farnwedel|Verweis]] [[npc_mimi_eichhorn|Verweis]]"
+              },
+              "events": [
+                {
+                  "type": "sfx",
+                  "key": "success"
+                }
+              ]
+            }
+          },
+          "removeAfterUse": false,
+          "tier": "chain",
+          "defaultGateMessage": {
+            "de": "Text 88: Funke schatten licht feder moos nebel mühle ast wind weg bach kiesel stufe brücke."
+          }
+        },
+        {
+          "id": "ix_pfad_markierung",
+          "name": {
+            "de": "Trudo89"
+          },
+          "look": {
+            "text": {
+              "de": "Text 90: Faden korb funke schatten licht feder moos nebel mühle ast wind weg bach. [[npc_professor_uhu|Verweis]]"
+            }
+          },
+          "useCombinations": {
+            "klebriger_lehm": {
+              "narration": {
+                "de": "Text 91: Ast wind weg bach kiesel stufe brücke krug stein tür glocke faden korb funke schatten licht feder moos nebel mühle ast. [[klebriger_lehm|Verweis]]"
+              },
+              "events": [
+                {
+                  "type": "moodChange",
+                  "mood": "tense"
+                }
+              ]
+            }
+          },
+          "removeAfterUse": false,
+          "tier": "chain",
+          "defaultGateMessage": {
+            "de": "Text 92: Tür glocke faden korb funke schatten licht feder moos nebel."
+          },
+          "dare": {
+            "kind": "minigame",
+            "minigame": {
+              "kind": "imperius-resist",
+              "difficulty": "easy",
+              "narrativeHook": {
+                "de": "Text 93: Nebel mühle ast wind weg bach kiesel stufe brücke krug stein tür glocke faden korb funke schatten licht feder moos. [[ix_pfad_markierung|Verweis]] [[klebriger_lehm|Verweis]]"
+              }
+            },
+            "onSuccess": {
+              "narration": {
+                "de": "Text 94: Krug stein tür glocke faden korb funke schatten licht feder moos nebel mühle ast wind weg bach kiesel stufe brücke krug stein. [[npc_mimi_eichhorn|Verweis]]"
+              },
+              "events": [
+                {
+                  "type": "sfx",
+                  "key": "footsteps"
+                },
+                {
+                  "type": "moodChange",
+                  "mood": "tense"
+                }
+              ]
+            },
+            "onPartial": {
+              "narration": {
+                "de": "Text 95: Feder moos nebel mühle ast wind weg bach kiesel stufe brücke krug stein tür glocke."
+              },
+              "events": []
+            },
+            "onFail": {
+              "narration": {
+                "de": "Text 96: Stufe brücke krug stein tür glocke faden korb funke schatten licht feder moos nebel mühle ast wind weg bach kiesel stufe."
+              },
+              "events": []
+            }
+          }
+        },
+        {
+          "id": "ix_pfad_blumen",
+          "name": {
+            "de": "Text 97: Schatten licht feder."
+          },
+          "look": {
+            "text": {
+              "de": "Text 98: Bach kiesel stufe brücke krug stein tür glocke faden korb."
+            }
+          },
+          "removeAfterUse": false,
+          "tier": "flavor",
+          "defaultGateMessage": {
+            "de": "Text 99: Korb funke schatten licht."
+          }
+        }
+      ],
+      "biome": "forest"
+    },
+    {
+      "id": "loc_zentrale_sprunglichtung",
+      "name": {
+        "de": "Text 100: Wind weg bach."
+      },
+      "description": {
+        "de": "Text 101: Glocke faden korb funke schatten licht feder moos nebel mühle ast wind weg bach kiesel stufe."
+      },
+      "npcIds": [
+        "npc_professor_uhu"
+      ],
+      "connectionIds": [
+        "loc_pfad_der_perfekten_haltung"
+      ],
+      "interactables": [
+        {
+          "id": "ix_uhu_podest",
+          "name": {
+            "de": "Text 102: Mühle ast wind."
+          },
+          "look": {
+            "text": {
+              "de": "Text 103: Stein tür glocke faden korb funke schatten licht feder moos nebel mühle ast wind. [[npc_professor_uhu|Verweis]]"
+            }
+          },
+          "useCombinations": {
+            "item_eichel_projektil": {
+              "narration": {
+                "de": "Text 104: Moos nebel mühle ast wind weg bach kiesel stufe brücke krug stein tür glocke faden korb funke. [[item_eichel_projektil|Verweis]]"
+              },
+              "events": [
+                {
+                  "type": "inventoryRemove",
+                  "itemId": "item_eichel_projektil"
+                },
+                {
+                  "type": "sfx",
+                  "key": "combat_hit"
+                }
+              ]
+            }
+          },
+          "removeAfterUse": false,
+          "tier": "chain",
+          "defaultGateMessage": {
+            "de": "Text 105: Brücke krug stein tür glocke faden korb funke."
+          }
+        },
+        {
+          "id": "ix_sprung_marke",
+          "name": {
+            "de": "Text 106: Licht feder moos."
+          },
+          "look": {
+            "text": {
+              "de": "Text 107: Kiesel stufe brücke krug stein tür glocke faden korb funke schatten."
+            }
+          },
+          "useCombinations": {
+            "item_goldene_haselnuss": {
+              "narration": {
+                "de": "Text 108: Funke schatten licht feder moos nebel mühle ast wind weg bach kiesel stufe. [[item_goldene_haselnuss|Verweis]]"
+              },
+              "events": [
+                {
+                  "type": "inventoryRemove",
+                  "itemId": "item_goldene_haselnuss"
+                },
+                {
+                  "type": "moodChange",
+                  "mood": "peaceful"
+                }
+              ]
+            }
+          },
+          "removeAfterUse": false,
+          "tier": "chain",
+          "defaultGateMessage": {
+            "de": "Text 109: Weg bach kiesel stufe brücke krug."
+          }
+        },
+        {
+          "id": "ix_lichtung_banner",
+          "name": {
+            "de": "Nix110"
+          },
+          "look": {
+            "text": {
+              "de": "Text 111: Ast wind weg bach kiesel stufe brücke krug stein tür."
+            }
+          },
+          "removeAfterUse": false,
+          "tier": "flavor",
+          "defaultGateMessage": {
+            "de": "Text 112: Tür glocke faden korb."
+          }
+        }
+      ],
+      "biome": "plains"
+    },
+    {
+      "id": "loc_alte_knister_eiche",
+      "name": {
+        "de": "Text 113: Nebel mühle ast."
+      },
+      "description": {
+        "de": "Text 114: Krug stein tür glocke faden korb funke schatten licht feder moos nebel mühle ast wind weg bach kiesel stufe brücke krug stein."
+      },
+      "npcIds": [
+        "fia_eidechse"
+      ],
+      "connectionIds": [
+        "loc_pfad_der_perfekten_haltung",
+        "schattige_lichtung"
+      ],
+      "interactables": [
+        {
+          "id": "ix_knister_stamm",
+          "name": {
+            "de": "Text 115: Feder moos nebel."
+          },
+          "look": {
+            "text": {
+              "de": "Text 116: Stufe brücke krug stein tür glocke faden korb funke."
+            }
+          },
+          "useCombinations": {
+            "item_verbogenes_ruehrstueck": {
+              "narration": {
+                "de": "Text 117: Schatten licht feder moos nebel mühle ast wind weg bach kiesel stufe brücke krug stein tür. [[item_verbogenes_ruehrstueck|Verweis]] [[fia_eidechse|Verweis]]"
+              },
+              "events": [
+                {
+                  "type": "npcStatusChange",
+                  "npcId": "fia_eidechse",
+                  "status": "friendly"
+                },
+                {
+                  "type": "sfx",
+                  "key": "footsteps"
+                }
+              ]
+            }
+          },
+          "removeAfterUse": false,
+          "tier": "chain",
+          "defaultGateMessage": {
+            "de": "Text 118: Bach kiesel stufe brücke krug stein tür glocke faden korb."
+          },
+          "dare": {
+            "kind": "dice",
+            "difficulty": "easy",
+            "onSuccess": {
+              "narration": {
+                "de": "Text 119: Korb funke schatten licht feder moos nebel mühle ast wind weg bach kiesel stufe brücke krug stein tür glocke faden korb funke schatten licht feder moos. [[ix_knister_stamm|Verweis]] [[fia_eidechse|Verweis]]"
+              },
+              "events": [
+                {
+                  "type": "npcStatusChange",
+                  "npcId": "fia_eidechse",
+                  "status": "friendly"
+                },
+                {
+                  "type": "knowledgeGained",
+                  "factId": "uhu_patrouillenweg",
+                  "summary": {
+                    "de": "Text 120: Wind weg bach kiesel stufe brücke krug stein tür."
+                  }
+                },
+                {
+                  "type": "moodChange",
+                  "mood": "peaceful"
+                },
+                {
+                  "type": "sfx",
+                  "key": "success"
+                }
+              ]
+            },
+            "onPartial": {
+              "narration": {
+                "de": "Text 121: Glocke faden korb funke schatten licht feder moos nebel mühle ast wind weg bach kiesel stufe brücke krug stein tür glocke faden korb funke. [[fia_eidechse|Verweis]]"
+              },
+              "events": [
+                {
+                  "type": "npcStatusChange",
+                  "npcId": "fia_eidechse",
+                  "status": "friendly"
+                }
+              ]
+            },
+            "onFail": {
+              "narration": {
+                "de": "Text 122: Mühle ast wind weg bach kiesel stufe brücke krug stein tür glocke faden korb funke schatten licht feder moos nebel. [[ix_farn_gebuesch|Verweis]]"
+              },
+              "events": [
+                {
+                  "type": "sfx",
+                  "key": "failure"
+                }
+              ]
+            },
+            "recoveryOnFail": {
+              "activatesInteractableIds": [
+                "ix_farn_gebuesch",
+                "ix_knister_stamm"
+              ]
+            }
+          }
+        },
+        {
+          "id": "ix_farn_gebuesch",
+          "name": {
+            "de": "Text 123: Stein tür glocke."
+          },
+          "look": {
+            "text": {
+              "de": "Text 124: Moos nebel mühle ast wind weg bach kiesel stufe brücke krug stein tür."
+            }
+          },
+          "useCombinations": {
+            "item_verbogenes_ruehrstueck": {
+              "narration": {
+                "de": "Text 125: Brücke krug stein tür glocke faden korb funke schatten licht feder. [[item_verbogenes_ruehrstueck|Verweis]] [[trockene_farnwedel|Verweis]]"
+              },
+              "events": [
+                {
+                  "type": "inventoryAdd",
+                  "itemId": "trockene_farnwedel"
+                },
+                {
+                  "type": "sfx",
+                  "key": "item_pickup"
+                }
+              ]
+            }
+          },
+          "removeAfterUse": true,
+          "tier": "chain",
+          "defaultGateMessage": {
+            "de": "Text 126: Licht feder moos nebel mühle ast wind weg bach kiesel."
+          }
+        },
+        {
+          "id": "ix_eichen_laub",
+          "name": {
+            "de": "Text 127: Kiesel stufe brücke."
+          },
+          "look": {
+            "text": {
+              "de": "Text 128: Funke schatten licht feder moos nebel mühle ast wind weg bach kiesel stufe brücke."
+            }
+          },
+          "removeAfterUse": false,
+          "tier": "flavor",
+          "defaultGateMessage": {
+            "de": "Text 129: Weg bach kiesel stufe."
+          }
+        }
+      ],
+      "biome": "forest"
+    },
+    {
+      "id": "schattige_lichtung",
+      "name": {
+        "de": "Text 130: Faden korb funke."
+      },
+      "description": {
+        "de": "Text 131: Ast wind weg bach kiesel stufe brücke krug stein tür glocke faden korb funke schatten licht feder."
+      },
+      "npcIds": [],
+      "connectionIds": [
+        "loc_alte_knister_eiche"
+      ],
+      "interactables": [
+        {
+          "id": "ix_geheimnis_felsen",
+          "name": {
+            "de": "Text 132: Tür glocke faden."
+          },
+          "look": {
+            "text": {
+              "de": "Text 133: Nebel mühle ast wind weg bach kiesel stufe brücke krug stein tür glocke."
+            }
+          },
+          "useCombinations": {
+            "klebriger_lehm": {
+              "narration": {
+                "de": "Text 134: Krug stein tür glocke faden korb funke schatten licht feder moos nebel mühle ast. [[klebriger_lehm|Verweis]]"
+              },
+              "events": [
+                {
+                  "type": "sfx",
+                  "key": "success"
+                }
+              ]
+            }
+          },
+          "removeAfterUse": false,
+          "tier": "chain",
+          "defaultGateMessage": {
+            "de": "Text 135: Feder moos nebel mühle ast wind weg bach."
+          }
+        },
+        {
+          "id": "ix_trainings_ast",
+          "name": {
+            "de": "Text 136: Stufe brücke krug."
+          },
+          "look": {
+            "text": {
+              "de": "Text 137: Schatten licht feder moos nebel mühle ast wind weg."
+            }
+          },
+          "useCombinations": {
+            "trockene_farnwedel": {
+              "narration": {
+                "de": "Text 138: Bach kiesel stufe brücke krug stein tür glocke faden korb funke schatten licht feder. [[trockene_farnwedel|Verweis]]"
+              },
+              "events": [
+                {
+                  "type": "moodChange",
+                  "mood": "peaceful"
+                }
+              ]
+            }
+          },
+          "removeAfterUse": false,
+          "tier": "chain",
+          "defaultGateMessage": {
+            "de": "Text 139: Korb funke schatten licht feder moos."
+          }
+        },
+        {
+          "id": "ix_lichtung_schatten",
+          "name": {
+            "de": "Text 140: Wind weg bach."
+          },
+          "look": {
+            "text": {
+              "de": "Text 141: Glocke faden korb funke schatten licht feder moos nebel mühle."
+            }
+          },
+          "removeAfterUse": false,
+          "tier": "flavor",
+          "defaultGateMessage": {
+            "de": "Text 142: Mühle ast wind weg bach kiesel stufe."
+          }
+        }
+      ],
+      "biome": "forest"
+    },
+    {
+      "id": "loc_dachsbau_nebenan",
+      "name": {
+        "de": "Text 143: Stein tür glocke."
+      },
+      "description": {
+        "de": "Text 144: Moos nebel mühle ast wind weg bach kiesel stufe brücke krug stein tür glocke faden korb."
+      },
+      "npcIds": [
+        "npc_grummel_dachs"
+      ],
+      "connectionIds": [
+        "loc_ausgang_am_stumpf"
+      ],
+      "interactables": [
+        {
+          "id": "ix_grummel_haufen",
+          "name": {
+            "de": "Text 145: Brücke krug stein."
+          },
+          "look": {
+            "text": {
+              "de": "Text 146: Licht feder moos nebel mühle ast wind weg."
+            }
+          },
+          "useCombinations": {
+            "item_verbogenes_ruehrstueck": {
+              "narration": {
+                "de": "Text 147: Kiesel stufe brücke krug stein tür glocke faden korb funke schatten licht feder moos nebel mühle ast wind. [[item_verbogenes_ruehrstueck|Verweis]] [[klebriger_lehm|Verweis]]"
+              },
+              "events": [
+                {
+                  "type": "inventoryAdd",
+                  "itemId": "klebriger_lehm"
+                },
+                {
+                  "type": "sfx",
+                  "key": "item_pickup"
+                }
+              ]
+            }
+          },
+          "removeAfterUse": true,
+          "tier": "chain",
+          "defaultGateMessage": {
+            "de": "Text 148: Funke schatten licht feder moos nebel mühle ast wind."
+          }
+        },
+        {
+          "id": "ix_dachsbau_eingang",
+          "name": {
+            "de": "Text 149: Weg bach kiesel."
+          },
+          "look": {
+            "text": {
+              "de": "Text 150: Faden korb funke schatten licht feder moos nebel mühle. [[npc_grummel_dachs|Verweis]]"
+            }
+          },
+          "useCombinations": {
+            "item_stinkige_alchemie_socke": {
+              "narration": {
+                "de": "Text 151: Ast wind weg bach kiesel stufe brücke krug stein tür glocke faden korb funke schatten licht feder moos nebel mühle. [[item_stinkige_alchemie_socke|Verweis]]"
+              },
+              "events": [
+                {
+                  "type": "inventoryRemove",
+                  "itemId": "item_stinkige_alchemie_socke"
+                }
+              ]
+            }
+          },
+          "removeAfterUse": false,
+          "tier": "chain",
+          "defaultGateMessage": {
+            "de": "Text 152: Tür glocke faden korb funke schatten licht feder moos nebel."
+          }
+        },
+        {
+          "id": "ix_grummel_zaun",
+          "name": {
+            "de": "Text 153: Nebel mühle ast."
+          },
+          "look": {
+            "text": {
+              "de": "Text 154: Krug stein tür glocke faden korb funke schatten licht feder moos nebel mühle."
+            }
+          },
+          "removeAfterUse": false,
+          "tier": "flavor",
+          "defaultGateMessage": {
+            "de": "Text 155: Feder moos nebel mühle ast."
+          }
+        }
+      ],
+      "biome": "forest"
+    }
+  ],
+  "items": [
+    {
+      "id": "klebriger_lehm",
+      "name": {
+        "de": "Text 156: Stufe brücke krug."
+      },
+      "description": {
+        "de": "Text 157: Schatten licht feder moos nebel mühle ast wind weg bach kiesel stufe brücke krug stein tür glocke faden korb funke schatten licht feder moos."
+      },
+      "purpose": "critical",
+      "requiredForBeat": 3,
+      "pickupable": true,
+      "initialLocation": "loc_dachsbau_nebenan"
+    },
+    {
+      "id": "trockene_farnwedel",
+      "name": {
+        "de": "Krümel158"
+      },
+      "description": {
+        "de": "Text 159: Korb funke schatten licht feder moos nebel mühle ast wind weg bach kiesel stufe brücke krug stein tür glocke faden korb funke."
+      },
+      "purpose": "critical",
+      "requiredForBeat": 3,
+      "pickupable": true,
+      "initialLocation": "loc_alte_knister_eiche"
+    },
+    {
+      "id": "item_stinkige_alchemie_socke",
+      "name": {
+        "de": "Text 160: Wind weg bach."
+      },
+      "description": {
+        "de": "Text 161: Glocke faden korb funke schatten licht feder moos nebel mühle ast wind weg bach kiesel stufe brücke krug stein tür glocke faden korb funke schatten licht feder moos nebel."
+      },
+      "purpose": "optional",
+      "pickupable": true,
+      "initialLocation": "start_bau_innen"
+    },
+    {
+      "id": "item_goldene_haselnuss",
+      "name": {
+        "de": "Text 162: Mühle ast wind."
+      },
+      "description": {
+        "de": "Text 163: Stein tür glocke faden korb funke schatten licht feder moos nebel mühle ast wind weg bach kiesel stufe brücke krug stein tür glocke faden."
+      },
+      "purpose": "reward",
+      "pickupable": true,
+      "initialLocation": "loc_zentrale_sprunglichtung"
+    },
+    {
+      "id": "item_eichel_projektil",
+      "name": {
+        "de": "Zinna164"
+      },
+      "description": {
+        "de": "Text 165: Brücke krug stein tür glocke faden korb funke schatten licht feder moos nebel mühle ast wind weg bach kiesel stufe brücke krug stein tür."
+      },
+      "purpose": "optional",
+      "pickupable": true,
+      "initialLocation": "npc:fia_eidechse"
+    },
+    {
+      "id": "item_verbogenes_ruehrstueck",
+      "name": {
+        "de": "Text 166: Licht feder moos nebel."
+      },
+      "description": {
+        "de": "Text 167: Kiesel stufe brücke krug stein tür glocke faden korb funke schatten licht feder moos nebel mühle ast wind weg bach kiesel stufe brücke."
+      },
+      "purpose": "optional",
+      "pickupable": true,
+      "initialLocation": "start_bau_innen"
+    }
+  ],
+  "startBeatId": 1,
+  "startLocationId": "start_bau_innen",
+  "winCondition": {
+    "de": "Text 168: Funke schatten licht feder moos nebel mühle ast wind weg bach kiesel stufe brücke krug stein tür glocke faden korb funke schatten."
+  },
+  "failCondition": {
+    "de": "Text 169: Weg bach kiesel stufe brücke krug stein tür glocke faden korb funke schatten licht feder moos nebel mühle."
+  },
+  "adventureGenre": "comedy",
+  "themes": [
+    "Nix170",
+    "Ambra171"
+  ],
+  "playerSelf": {
+    "name": {
+      "de": "Klecks172"
+    },
+    "bookEntityId": "00000000-0000-4000-8000-000000000303",
+    "archetype": {
+      "de": "Text 173: Nebel mühle ast wind weg bach kiesel stufe."
+    },
+    "look": {
+      "text": {
+        "de": "Text 174: Krug stein tür glocke faden korb funke schatten licht feder moos nebel mühle ast wind weg bach."
+      }
+    },
+    "useCombinations": {
+      "knowledge:wissen_schalldaempfung": {
+        "narration": {
+          "de": "Text 175: Feder moos nebel mühle ast wind weg bach kiesel stufe brücke krug stein tür glocke faden. [[klebriger_lehm|Verweis]] [[trockene_farnwedel|Verweis]]"
+        },
+        "events": [
+          {
+            "type": "sfx",
+            "key": "success"
+          }
+        ]
+      },
+      "item_stinkige_alchemie_socke": {
+        "narration": {
+          "de": "Text 176: Stufe brücke krug stein tür glocke faden korb funke schatten licht feder moos nebel mühle ast wind weg bach. [[item_stinkige_alchemie_socke|Verweis]]"
+        },
+        "events": [
+          {
+            "type": "moodChange",
+            "mood": "tense"
+          }
+        ]
+      }
+    },
+    "dares": [
+      {
+        "kind": "minigame",
+        "id": "dare_selbstbeherrschung",
+        "triggerCondition": {
+          "currentBeatId": 1
+        },
+        "minigame": {
+          "kind": "imperius-resist",
+          "difficulty": "easy"
+        },
+        "onSuccess": {
+          "narration": {
+            "de": "Text 177: Schatten licht feder moos nebel mühle ast wind weg bach kiesel stufe brücke krug stein."
+          },
+          "events": [
+            {
+              "type": "moodChange",
+              "mood": "peaceful"
+            },
+            {
+              "type": "sfx",
+              "key": "success"
+            }
+          ]
+        },
+        "onPartial": {
+          "narration": {
+            "de": "Text 178: Bach kiesel stufe brücke krug stein tür glocke faden korb funke schatten licht."
+          },
+          "events": []
+        },
+        "onFail": {
+          "narration": {
+            "de": "Text 179: Korb funke schatten licht feder moos nebel mühle ast wind weg bach kiesel stufe brücke krug."
+          },
+          "events": [
+            {
+              "type": "sfx",
+              "key": "failure"
+            }
+          ]
+        }
+      }
+    ],
+    "talkSeeds": [
+      {
+        "id": "seed_start_mutspruch",
+        "response": {
+          "de": "Text 180: Wind weg bach kiesel stufe brücke krug stein tür glocke faden korb funke schatten licht feder moos."
+        }
+      },
+      {
+        "id": "seed_rezept_erkenntnis",
+        "triggerCondition": {
+          "currentBeatId": 2,
+          "requiredKnowledge": [
+            "rezept_notiz"
+          ]
+        },
+        "response": {
+          "de": "Text 181: Glocke faden korb funke schatten licht feder moos nebel mühle ast wind weg bach kiesel stufe brücke krug stein."
+        },
+        "revealsKnowledge": {
+          "id": "wissen_schalldaempfung",
+          "summary": {
+            "de": "Text 182: Mühle ast wind weg bach kiesel stufe brücke krug stein."
+          }
+        }
+      }
+    ]
+  },
+  "bookLore": {
+    "genre": {
+      "name": "Text 183: Stein tür glocke.",
+      "description": "Text 184: Moos nebel mühle ast wind weg bach kiesel stufe brücke krug stein tür glocke faden korb."
+    },
+    "setting": {
+      "name": "Rubo185",
+      "atmosphere": "Text 186: Licht feder moos nebel mühle ast.",
+      "description": "Text 187: Kiesel stufe brücke krug stein tür glocke faden korb funke schatten licht feder moos nebel mühle.",
+      "visualAesthetic": "Text 188: Funke schatten licht feder moos nebel mühle ast wind weg."
+    },
+    "narrativeStyle": {
+      "tone": "Text 189: Weg bach kiesel stufe.",
+      "tense": "Präsens",
+      "perspective": "Text 190: Faden korb funke schatten licht feder.",
+      "linguisticStyle": "Text 191: Ast wind weg.",
+      "sentenceComplexity": "Text 192: Tür glocke faden.",
+      "temporalStructure": "Text 193: Nebel mühle ast.",
+      "narrativeTechnique": "Text 194: Krug stein tür."
+    },
+    "writingGuidance": {
+      "avoidances": "Text 195: Feder moos nebel mühle ast wind.",
+      "descriptionDensity": "Text 196: Stufe brücke krug stein tür."
+    },
+    "plot": {
+      "premise": "Text 197: Schatten licht feder moos nebel mühle ast wind weg bach kiesel stufe brücke krug stein tür glocke faden korb funke schatten licht feder moos nebel mühle ast wind weg bach.",
+      "keyMoments": [
+        "Text 198: Bach kiesel stufe brücke krug stein.",
+        "Text 199: Korb funke schatten licht feder moos.",
+        "Text 200: Wind weg bach kiesel stufe brücke krug.",
+        "Text 201: Glocke faden korb funke schatten licht feder moos nebel.",
+        "Text 202: Mühle ast wind weg bach kiesel stufe brücke krug."
+      ]
+    },
+    "themes": [
+      "Nix170",
+      "Ambra171"
+    ],
+    "characters": [
+      {
+        "id": "00000000-0000-4000-8000-000000000301",
+        "name": {
+          "de": "Zottel16"
+        },
+        "role": {
+          "de": "Quirl203"
+        },
+        "traits": [
+          "Zinna204",
+          "Rubo205",
+          "Fenwick206",
+          "Gundel207"
+        ],
+        "speakingStyle": {
+          "de": "Text 208: Funke schatten licht."
+        },
+        "species": "Trudo209",
+        "age": "Nix210",
+        "gender": "female",
+        "isProtagonist": false
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000303",
+        "name": {
+          "de": "Klecks172"
+        },
+        "role": {
+          "de": "Ambra211"
+        },
+        "traits": [
+          "Klecks212",
+          "Brimbo213",
+          "Vilja214",
+          "Dorle215"
+        ],
+        "speakingStyle": {
+          "de": "Text 216: Stufe brücke krug stein tür glocke."
+        },
+        "species": "Mirabell217",
+        "age": "Nix210",
+        "gender": "male",
+        "isProtagonist": true
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000302",
+        "name": {
+          "de": "Text 19: Korb funke schatten."
+        },
+        "role": {
+          "de": "Krümel218"
+        },
+        "traits": [
+          "Ulme219",
+          "Ori220",
+          "Wendel221",
+          "Mops222"
+        ],
+        "speakingStyle": {
+          "de": "Text 223: Stein tür glocke."
+        },
+        "species": "Zinna224",
+        "age": "Rubo225",
+        "gender": "male",
+        "isProtagonist": false
+      }
+    ],
+    "sectionContexts": [
+      {
+        "id": "00000000-0000-4000-8000-000000000304",
+        "name": "Text 226: Licht feder moos.",
+        "items": [
+          {
+            "name": "Text 227: Kiesel stufe brücke.",
+            "purpose": "Text 228: Funke schatten licht feder moos nebel mühle ast wind weg bach.",
+            "symbolism": "Text 229: Weg bach kiesel stufe brücke krug.",
+            "description": "Text 230: Faden korb funke schatten licht feder moos nebel mühle ast."
+          },
+          {
+            "name": "Ambra231",
+            "purpose": "Text 232: Tür glocke faden korb funke schatten licht feder.",
+            "symbolism": "Text 233: Nebel mühle ast.",
+            "description": "Text 234: Krug stein tür glocke faden korb."
+          }
+        ],
+        "themes": [
+          "Dorle235",
+          "Nix170",
+          "Zottel236"
+        ],
+        "endMood": "tense",
+        "locations": [
+          {
+            "name": "Text 237: Schatten licht feder.",
+            "atmosphere": "Text 238: Bach kiesel stufe brücke krug stein tür glocke faden korb.",
+            "sensoryAnchors": [
+              "Text 239: Korb funke schatten.",
+              "Text 240: Wind weg bach.",
+              "Text 241: Glocke faden korb funke.",
+              "Text 242: Mühle ast wind weg.",
+              "Text 243: Stein tür glocke faden."
+            ],
+            "interactionHints": [
+              "Text 244: Moos nebel mühle ast wind weg.",
+              "Text 245: Brücke krug stein tür glocke faden.",
+              "Text 246: Licht feder moos nebel mühle ast wind."
+            ]
+          }
+        ],
+        "startMood": "tense",
+        "characters": [
+          {
+            "name": "Klecks172",
+            "role": "Protagonistin",
+            "voiceSamples": [
+              "Text 247: Kiesel stufe brücke krug."
+            ],
+            "speakingStyle": "Text 248: Funke schatten licht feder moos nebel mühle ast wind weg bach.",
+            "actionInSection": "Text 249: Weg bach kiesel stufe brücke krug stein tür glocke faden korb."
+          }
+        ],
+        "extractedAt": "2026-05-18T22:19:48.348Z",
+        "sectionHash": "f2f034cdefdaf7fc",
+        "sectionOrder": 0,
+        "setsUpForNext": "Text 250: Faden korb funke schatten licht feder moos nebel mühle ast wind weg bach.",
+        "knowledgeFacts": [
+          "Text 251: Ast wind weg bach kiesel stufe.",
+          "Text 252: Tür glocke faden korb funke schatten.",
+          "Text 253: Nebel mühle ast wind weg bach kiesel stufe."
+        ],
+        "combatPotential": {
+          "opponent": "Text 19: Korb funke schatten.",
+          "conflictNature": "Text 254: Krug stein tür glocke faden korb."
+        },
+        "diceMomentSeeds": [
+          "Text 255: Feder moos nebel mühle ast wind.",
+          "Text 256: Stufe brücke krug stein tür glocke faden korb funke schatten."
+        ],
+        "innerMotivation": "Text 257: Schatten licht feder moos nebel mühle ast wind weg bach kiesel stufe brücke krug stein tür glocke.",
+        "plotProgression": "Text 258: Bach kiesel stufe brücke krug stein tür glocke faden korb funke schatten licht feder moos nebel mühle ast wind weg bach kiesel stufe brücke krug stein tür glocke faden korb.",
+        "emotionalTurningPoint": "Text 259: Korb funke schatten licht feder moos nebel mühle ast wind weg bach kiesel stufe brücke.",
+        "moodTransitionTrigger": "Text 260: Wind weg bach kiesel stufe brücke krug stein tür glocke faden korb funke schatten."
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000305",
+        "name": "Text 261: Glocke faden korb funke.",
+        "items": [],
+        "themes": [
+          "Mops262",
+          "Text 263: Stein tür glocke.",
+          "Zinna264"
+        ],
+        "endMood": "tense",
+        "locations": [
+          {
+            "name": "Rubo265",
+            "atmosphere": "Text 266: Licht feder moos nebel mühle ast.",
+            "sensoryAnchors": [
+              "Text 239: Korb funke schatten.",
+              "Text 267: Kiesel stufe brücke krug stein tür.",
+              "Text 268: Funke schatten licht."
+            ],
+            "interactionHints": [
+              "Text 269: Weg bach kiesel.",
+              "Text 270: Faden korb funke schatten licht feder moos."
+            ]
+          },
+          {
+            "name": "Text 271: Ast wind weg.",
+            "atmosphere": "Text 272: Tür glocke faden korb funke schatten.",
+            "sensoryAnchors": [
+              "Text 273: Nebel mühle ast.",
+              "Text 274: Krug stein tür.",
+              "Text 275: Feder moos nebel."
+            ],
+            "interactionHints": [
+              "Text 276: Stufe brücke krug stein.",
+              "Text 277: Schatten licht feder moos nebel mühle.",
+              "Text 278: Bach kiesel stufe brücke krug stein."
+            ]
+          }
+        ],
+        "startMood": "tense",
+        "characters": [
+          {
+            "name": "Text 279: Korb funke schatten.",
+            "role": "Protagonistin",
+            "voiceSamples": [],
+            "speakingStyle": "Text 280: Wind weg bach.",
+            "actionInSection": "Text 281: Glocke faden korb funke schatten licht feder moos nebel mühle."
+          },
+          {
+            "name": "Text 19: Korb funke schatten.",
+            "role": "Antagonist",
+            "voiceSamples": [
+              "Text 282: Mühle ast wind.",
+              "Text 283: Stein tür glocke faden korb funke schatten licht feder moos nebel mühle ast.",
+              "Text 284: Moos nebel mühle ast wind."
+            ],
+            "speakingStyle": "Text 285: Brücke krug stein tür.",
+            "actionInSection": "Text 286: Licht feder moos nebel mühle ast wind weg bach kiesel stufe brücke krug stein."
+          }
+        ],
+        "extractedAt": "2026-05-18T22:20:08.584Z",
+        "sectionHash": "fcd896b3420df5fa",
+        "sectionOrder": 1,
+        "setsUpForNext": "Text 287: Kiesel stufe brücke krug stein tür glocke faden korb funke schatten licht feder moos nebel mühle ast.",
+        "knowledgeFacts": [
+          "Text 288: Funke schatten licht feder moos nebel.",
+          "Text 289: Weg bach kiesel stufe brücke krug stein tür glocke faden."
+        ],
+        "combatPotential": {
+          "opponent": "Text 19: Korb funke schatten.",
+          "conflictNature": "Text 290: Faden korb funke schatten licht feder."
+        },
+        "diceMomentSeeds": [
+          "Text 291: Ast wind weg bach kiesel stufe brücke krug stein tür.",
+          "Text 292: Tür glocke faden korb funke schatten licht feder moos nebel.",
+          "Text 293: Nebel mühle ast wind weg bach kiesel stufe."
+        ],
+        "innerMotivation": "Text 294: Krug stein tür glocke faden korb funke schatten licht feder moos nebel mühle ast wind weg bach kiesel stufe brücke krug.",
+        "plotProgression": "Text 295: Feder moos nebel mühle ast wind weg bach kiesel stufe brücke krug stein tür glocke faden korb funke schatten licht feder moos nebel mühle ast wind weg bach kiesel stufe brücke krug stein.",
+        "emotionalTurningPoint": "Text 296: Stufe brücke krug stein tür glocke faden korb funke schatten licht feder moos nebel mühle ast wind weg bach kiesel.",
+        "moodTransitionTrigger": "Text 297: Schatten licht feder moos nebel mühle ast wind weg bach kiesel stufe."
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000306",
+        "name": "Text 298: Bach kiesel stufe.",
+        "items": [
+          {
+            "name": "Ulme299",
+            "purpose": "Text 300: Wind weg bach kiesel stufe brücke krug stein tür glocke faden.",
+            "symbolism": "Text 301: Glocke faden korb funke schatten licht feder.",
+            "description": "Text 302: Mühle ast wind weg bach kiesel stufe brücke krug stein."
+          }
+        ],
+        "themes": [
+          "Quirl303",
+          "Zinna304",
+          "Rubo305"
+        ],
+        "endMood": "peaceful",
+        "locations": [
+          {
+            "name": "Text 306: Licht feder moos.",
+            "atmosphere": "Text 307: Kiesel stufe brücke krug.",
+            "sensoryAnchors": [
+              "Text 308: Funke schatten licht.",
+              "Text 309: Weg bach kiesel.",
+              "Text 310: Faden korb funke.",
+              "Text 311: Ast wind weg."
+            ],
+            "interactionHints": [
+              "Text 312: Tür glocke faden korb funke schatten.",
+              "Text 313: Nebel mühle ast."
+            ]
+          },
+          {
+            "name": "Text 314: Krug stein tür.",
+            "atmosphere": "Text 315: Feder moos nebel.",
+            "sensoryAnchors": [
+              "Zottel316",
+              "Mirabell317",
+              "Krümel318",
+              "Ulme319"
+            ],
+            "interactionHints": [
+              "Text 320: Wind weg bach.",
+              "Text 321: Glocke faden korb."
+            ]
+          }
+        ],
+        "startMood": "tense",
+        "characters": [
+          {
+            "name": "Klecks172",
+            "role": "Protagonistin",
+            "voiceSamples": [
+              "Text 322: Mühle ast wind weg bach kiesel stufe brücke krug."
+            ],
+            "speakingStyle": "Text 323: Stein tür glocke faden.",
+            "actionInSection": "Text 324: Moos nebel mühle ast wind weg bach."
+          },
+          {
+            "name": "Zottel16",
+            "role": "Helfer",
+            "voiceSamples": [
+              "Text 325: Brücke krug stein tür glocke faden korb funke schatten.",
+              "Text 326: Licht feder moos nebel mühle ast wind weg bach kiesel.",
+              "Text 327: Kiesel stufe brücke krug stein tür glocke faden korb funke schatten licht feder moos nebel.",
+              "Text 328: Funke schatten licht feder moos nebel mühle."
+            ],
+            "speakingStyle": "Text 329: Weg bach kiesel stufe brücke.",
+            "actionInSection": "Text 330: Faden korb funke schatten licht feder moos nebel mühle ast."
+          }
+        ],
+        "extractedAt": "2026-05-18T22:20:05.172Z",
+        "sectionHash": "54a082d53094edc4",
+        "sectionOrder": 2,
+        "setsUpForNext": "Text 331: Ast wind weg bach kiesel stufe brücke krug stein tür glocke faden korb funke schatten licht feder moos nebel mühle ast.",
+        "knowledgeFacts": [
+          "Text 332: Tür glocke faden korb funke schatten.",
+          "Text 333: Nebel mühle ast wind weg bach kiesel stufe.",
+          "Text 334: Krug stein tür glocke faden korb funke schatten licht feder."
+        ],
+        "combatPotential": {
+          "opponent": "Dorle335",
+          "conflictNature": "Text 336: Stufe brücke krug stein tür glocke faden korb funke schatten licht feder moos."
+        },
+        "diceMomentSeeds": [
+          "Text 337: Schatten licht feder moos nebel mühle ast wind weg.",
+          "Text 338: Bach kiesel stufe brücke krug stein tür glocke faden korb.",
+          "Text 339: Korb funke schatten licht feder moos nebel mühle ast wind."
+        ],
+        "innerMotivation": "Text 340: Wind weg bach kiesel stufe brücke krug stein tür glocke faden korb funke schatten licht feder moos nebel.",
+        "plotProgression": "Text 341: Glocke faden korb funke schatten licht feder moos nebel mühle ast wind weg bach kiesel stufe brücke krug stein tür glocke faden korb funke schatten licht feder moos nebel mühle.",
+        "paysBackFromPrevious": "Text 342: Mühle ast wind weg bach kiesel stufe brücke krug stein.",
+        "emotionalTurningPoint": "Text 343: Stein tür glocke faden korb funke schatten licht feder moos nebel mühle ast.",
+        "moodTransitionTrigger": "Text 344: Moos nebel mühle ast wind weg bach kiesel stufe brücke krug stein tür glocke."
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000307",
+        "name": "Text 345: Brücke krug stein.",
+        "items": [
+          {
+            "name": "Text 346: Licht feder moos.",
+            "purpose": "Text 347: Kiesel stufe brücke krug stein.",
+            "symbolism": "Text 348: Funke schatten licht feder moos.",
+            "description": "Text 349: Weg bach kiesel stufe brücke krug stein tür glocke faden."
+          },
+          {
+            "name": "Nix350",
+            "purpose": "Text 351: Ast wind weg bach kiesel.",
+            "symbolism": "Text 352: Tür glocke faden.",
+            "description": "Text 353: Nebel mühle ast wind weg bach kiesel stufe brücke krug."
+          }
+        ],
+        "themes": [
+          "Vilja354",
+          "Quirl303",
+          "Text 263: Stein tür glocke."
+        ],
+        "endMood": "tense",
+        "locations": [
+          {
+            "name": "Rubo185",
+            "atmosphere": "Text 355: Feder moos nebel mühle ast wind weg bach.",
+            "sensoryAnchors": [
+              "Text 356: Stufe brücke krug stein tür glocke.",
+              "Text 357: Schatten licht feder.",
+              "Text 358: Bach kiesel stufe.",
+              "Text 359: Korb funke schatten licht feder moos."
+            ],
+            "interactionHints": [
+              "Text 360: Wind weg bach kiesel stufe.",
+              "Text 361: Glocke faden korb funke schatten.",
+              "Text 362: Mühle ast wind weg bach kiesel."
+            ]
+          }
+        ],
+        "startMood": "tense",
+        "characters": [
+          {
+            "name": "Klecks172",
+            "role": "Protagonistin",
+            "voiceSamples": [
+              "Text 363: Stein tür glocke faden korb."
+            ],
+            "speakingStyle": "Text 364: Moos nebel mühle ast wind weg.",
+            "actionInSection": "Text 365: Brücke krug stein tür glocke faden korb funke schatten licht."
+          },
+          {
+            "name": "Text 19: Korb funke schatten.",
+            "role": "Antagonist",
+            "voiceSamples": [
+              "Klecks172",
+              "Text 366: Licht feder moos nebel.",
+              "Text 367: Kiesel stufe brücke krug stein.",
+              "Text 368: Funke schatten licht feder moos nebel mühle ast wind weg."
+            ],
+            "speakingStyle": "Text 369: Weg bach kiesel stufe.",
+            "actionInSection": "Text 370: Faden korb funke schatten licht feder moos nebel mühle ast."
+          },
+          {
+            "name": "Zottel16",
+            "role": "Helfer",
+            "voiceSamples": [],
+            "speakingStyle": "Text 371: Ast wind weg.",
+            "actionInSection": "Text 372: Tür glocke faden korb funke schatten licht feder moos nebel."
+          }
+        ],
+        "extractedAt": "2026-05-18T22:19:52.177Z",
+        "sectionHash": "1c5b4d613d87d44b",
+        "sectionOrder": 3,
+        "setsUpForNext": "Text 373: Nebel mühle ast wind weg bach kiesel stufe brücke krug.",
+        "knowledgeFacts": [
+          "Text 374: Krug stein tür glocke faden korb funke schatten licht feder.",
+          "Text 375: Feder moos nebel mühle ast wind weg bach kiesel stufe.",
+          "Text 376: Stufe brücke krug stein tür glocke faden korb funke schatten."
+        ],
+        "combatPotential": {
+          "opponent": "Text 19: Korb funke schatten.",
+          "conflictNature": "Text 377: Schatten licht feder moos nebel mühle ast wind weg."
+        },
+        "diceMomentSeeds": [
+          "Text 378: Bach kiesel stufe brücke krug stein.",
+          "Text 379: Korb funke schatten licht feder moos.",
+          "Text 380: Wind weg bach kiesel stufe brücke."
+        ],
+        "innerMotivation": "Text 381: Glocke faden korb funke schatten licht feder moos nebel mühle ast wind weg bach kiesel stufe brücke krug stein tür glocke faden korb funke.",
+        "plotProgression": "Text 382: Mühle ast wind weg bach kiesel stufe brücke krug stein tür glocke faden korb funke schatten licht feder moos nebel mühle ast wind weg bach kiesel stufe brücke krug stein tür glocke faden korb.",
+        "emotionalTurningPoint": "Text 383: Stein tür glocke faden korb funke schatten licht feder moos nebel mühle ast wind.",
+        "moodTransitionTrigger": "Text 384: Moos nebel mühle ast wind weg bach kiesel stufe brücke krug stein tür glocke."
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000308",
+        "name": "Text 385: Brücke krug stein.",
+        "items": [
+          {
+            "name": "Fenwick386",
+            "purpose": "Text 387: Kiesel stufe brücke krug stein tür glocke faden korb.",
+            "symbolism": "Text 388: Funke schatten licht feder moos nebel mühle.",
+            "description": "Text 389: Weg bach kiesel stufe brücke krug stein tür glocke faden korb."
+          }
+        ],
+        "themes": [
+          "Nix390",
+          "Ambra391",
+          "Text 392: Tür glocke faden."
+        ],
+        "endMood": "peaceful",
+        "locations": [
+          {
+            "name": "Text 393: Nebel mühle ast.",
+            "atmosphere": "Text 394: Krug stein tür glocke faden korb funke.",
+            "sensoryAnchors": [
+              "Text 395: Feder moos nebel.",
+              "Text 396: Stufe brücke krug.",
+              "Text 397: Schatten licht feder."
+            ],
+            "interactionHints": [
+              "Text 398: Bach kiesel stufe.",
+              "Text 399: Korb funke schatten.",
+              "Text 400: Wind weg bach kiesel."
+            ]
+          }
+        ],
+        "startMood": "tense",
+        "characters": [
+          {
+            "name": "Klecks172",
+            "role": "Protagonistin",
+            "voiceSamples": [],
+            "speakingStyle": "Text 401: Glocke faden korb.",
+            "actionInSection": "Text 402: Mühle ast wind weg bach kiesel stufe brücke krug stein."
+          },
+          {
+            "name": "Text 19: Korb funke schatten.",
+            "role": "Antagonist",
+            "voiceSamples": [
+              "Text 403: Stein tür glocke faden korb funke schatten licht feder moos nebel mühle ast."
+            ],
+            "speakingStyle": "Text 404: Moos nebel mühle.",
+            "actionInSection": "Text 405: Brücke krug stein tür glocke faden korb funke schatten licht."
+          },
+          {
+            "name": "Zottel16",
+            "role": "Begleiter",
+            "voiceSamples": [
+              "Text 406: Licht feder moos nebel mühle ast."
+            ],
+            "speakingStyle": "Text 407: Kiesel stufe brücke.",
+            "actionInSection": "Text 408: Funke schatten licht feder moos nebel mühle ast wind."
+          }
+        ],
+        "extractedAt": "2026-05-18T22:19:48.897Z",
+        "sectionHash": "3f2296d7a689f936",
+        "sectionOrder": 4,
+        "knowledgeFacts": [
+          "Text 409: Weg bach kiesel stufe brücke.",
+          "Text 410: Faden korb funke schatten licht feder."
+        ],
+        "combatPotential": {
+          "opponent": "Text 19: Korb funke schatten.",
+          "conflictNature": "Text 411: Ast wind weg bach kiesel stufe."
+        },
+        "diceMomentSeeds": [
+          "Text 412: Tür glocke faden korb funke.",
+          "Text 413: Nebel mühle ast wind weg bach kiesel stufe.",
+          "Text 414: Krug stein tür glocke faden."
+        ],
+        "innerMotivation": "Text 415: Feder moos nebel mühle ast wind weg bach kiesel stufe brücke krug stein tür glocke faden korb.",
+        "plotProgression": "Text 416: Stufe brücke krug stein tür glocke faden korb funke schatten licht feder moos nebel mühle ast wind weg bach kiesel stufe brücke krug stein tür glocke faden korb funke schatten licht.",
+        "paysBackFromPrevious": "Text 417: Schatten licht feder moos nebel mühle ast wind weg bach kiesel stufe brücke krug.",
+        "emotionalTurningPoint": "Text 418: Bach kiesel stufe brücke krug stein tür glocke faden korb funke schatten licht feder moos nebel.",
+        "moodTransitionTrigger": "Text 419: Korb funke schatten licht feder moos nebel mühle ast wind weg bach kiesel stufe brücke krug."
+      }
+    ],
+    "narrativeFraming": "side-quest"
+  },
+  "intro": {
+    "opening": {
+      "de": "Text 420: Wind weg bach kiesel stufe brücke krug stein tür glocke faden korb funke schatten licht feder moos nebel mühle ast wind weg bach kiesel stufe brücke krug stein tür glocke faden korb funke schatten licht feder moos nebel mühle ast."
+    },
+    "playerStanza": {
+      "de": "Text 421: Glocke faden korb funke schatten licht feder moos nebel mühle ast wind weg bach kiesel stufe brücke krug stein tür glocke faden korb funke schatten licht feder moos nebel mühle ast wind weg bach kiesel stufe brücke krug stein tür."
+    },
+    "situation": {
+      "de": "Text 422: Mühle ast wind weg bach kiesel stufe brücke krug stein tür glocke faden korb funke schatten licht feder moos nebel mühle ast wind weg bach kiesel stufe brücke krug stein tür glocke faden korb funke schatten licht feder moos nebel."
+    }
+  }
+}

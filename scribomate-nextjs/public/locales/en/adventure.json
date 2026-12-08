@@ -1,0 +1,370 @@
+{
+  "adventure": {
+    "card": {
+      "title": "Play Adventure",
+      "subtitle": "Step into your story",
+      "status": {
+        "pending": "Checking for adventures …",
+        "no_hooks": "No playable adventures in this book",
+        "ready_to_build": "Create adventure",
+        "building": "Creating adventure …",
+        "build_failed": "Creation failed",
+        "ready": "Play"
+      },
+      "age_gate": {
+        "tooltip_short": "Recommended age 8+",
+        "title": "Recommended age 8+",
+        "body": "This book is written for children aged {{age}}. Playing with dice and quests is more frustration than fun at that age. We recommend Adventure Mode from age 8 onward."
+      }
+    },
+    "detail": {
+      "title": "Adventures in this book",
+      "intro": "Pick an adventure and dive into your story. You don't just experience it — you shape it.",
+      "playtime": "Playtime: ~{{minutes}} min",
+      "build_button": "Create adventure",
+      "play_button": "Play",
+      "play_tooltip": "Click: play. Shift+click: rebuild the adventure.",
+      "rebuild_button": "Rebuild adventure",
+      "dead_end_hint": "This adventure seems stuck. You can rebuild it — your play progress will be lost.",
+      "retry_button": "Try again",
+      "youPlayAs": "You play as",
+      "sidePerspective": "Different perspective",
+      "extracting": "Searching for playable adventures in your book …",
+      "preparing_compress": "Reading book ({{done}}/{{total}} sections prepared) …",
+      "preparing_extract": "Searching for playable adventures in your book …",
+      "adult_support": {
+        "title": "Play with support",
+        "body": "This adventure is for ages 7-8. The child likely needs help reading or with tricky moments — best played together with an adult!"
+      }
+    },
+    "game": {
+      "verbs": {
+        "look": "Look at",
+        "talk": "Talk to",
+        "take": "Take",
+        "give": "Give",
+        "use": "Use",
+        "dare": "Dare"
+      },
+      "panels": {
+        "inventory": "Inventory",
+        "knowledge": "Knowledge",
+        "scene": "Scene",
+        "inventory_empty": "Nothing found yet.",
+        "knowledge_empty": "Nothing learned yet.",
+        "sheet_collapse_label": "Collapse or expand inventory",
+        "from_backpack": "from your pack",
+        "eyebrow_find": "Find · {{n}}",
+        "eyebrow_gift": "Gift · {{n}}",
+        "eyebrow_note": "Note · {{n}}",
+        "stamp_find": "Find",
+        "stamp_gift": "Gift",
+        "stamp_note": "Note"
+      },
+      "you_are_here": "You are here: {{location}}",
+      "look_around_here": "Look around",
+      "dare_here": "Dare here",
+      "you_label": "You",
+      "new_route_label": "New route:",
+      "freetext_placeholder": "Say it in your own words …",
+      "restart_button": "Restart",
+      "audio_controls": "Audio Settings",
+      "tts_toggle": "Read aloud",
+      "tts_cost_hint": "Reading aloud costs credits per scene",
+      "open_map": "Open map",
+      "go_to": "Paths:",
+      "pick_target": "Choose a target:",
+      "pick_verb_first": "Choose a verb first, then tap me.",
+      "location_locked": "Available after beat {{n}}",
+      "jump_to_known": "Known place — jump",
+      "bottom_panel": "Actions and inventory",
+      "expand_panel": "Expand panel",
+      "collapse_panel": "Collapse panel",
+      "dice": {
+        "rolling": "Rolling …",
+        "success": "Success!",
+        "partial": "Close call",
+        "fail": "Failure"
+      },
+      "travel": {
+        "label": "Traveling",
+        "arrived": "Arrived at {{location}}",
+        "tap_to_skip": "Tap to skip"
+      },
+      "outcome": {
+        "won": "You did it!",
+        "abandoned": "Adventure abandoned"
+      },
+      "thinking_pool": [
+        "The story is thinking …",
+        "The gamemaster is thinking …",
+        "The book turns its page …",
+        "The story gathers itself …",
+        "One moment, the world stirs …"
+      ]
+    },
+    "map": {
+      "subtitle": "Map",
+      "computing_layout": "Drawing map …",
+      "you_are_here": "You are here"
+    },
+    "errors": {
+      "age_gate_blocked": "Adventure Mode requires age 8+.",
+      "build_failed": "Adventure could not be created. Please try again.",
+      "session_load_failed": "Could not load your saved game.",
+      "not_eligible": "This book is not playable."
+    },
+    "hints": {
+      "dialogTitle": "Hint",
+      "spoilerCta": "Reveal solution",
+      "noHintAvailable": "You're on the right track. Keep going.",
+      "deadEnd": "The adventure can't proceed from here — a connection you could follow seems to be missing. Use the \"Rebuild adventure\" button to start fresh.",
+      "won": "You've finished the adventure. Nothing left to do.",
+      "lost": "The fight is lost. Use the \"Rebuild adventure\" button to start fresh."
+    },
+    "rebuild": {
+      "confirmTitle": "Rebuild adventure?",
+      "confirmBody": "Your current progress in \"{{title}}\" will be lost. The core idea of the adventure stays — locations, encounters and tasks are regenerated.",
+      "confirmCta": "Rebuild"
+    },
+    "genre": {
+      "comedy": "Comedy",
+      "comedy-snark": "Dry Wit",
+      "mystery": "Mystery",
+      "heroic-quest": "Heroic Quest",
+      "treasure-hunt": "Treasure Hunt",
+      "friendship": "Friendship"
+    },
+    "minigames": {
+      "common": {
+        "outcomeSuccess": "Nailed it!",
+        "outcomePartial": "Just barely.",
+        "outcomeFail": "Off the mark.",
+        "accept": "Accept result",
+        "retry": "Try again",
+        "cancel": "Give up",
+        "cancelConfirm": "Give up for real? It counts as a fail.",
+        "difficulty": {
+          "easy": "Easy",
+          "medium": "Medium",
+          "hard": "Hard"
+        },
+        "intro": "Ready?",
+        "starting": "Here we go …",
+        "startButton": "Let's go",
+        "howToPlayHeading": "How to play",
+        "recoveryBanner": "Schlamassel! Get yourself out of the mess."
+      },
+      "simonSays": {
+        "title": "Follow the Sequence",
+        "instruction": "Memorise the order, then tap it back.",
+        "watch": "Watching …",
+        "yourTurn": "Your turn",
+        "colorRed": "Red",
+        "colorBlue": "Blue",
+        "colorGreen": "Green",
+        "colorYellow": "Yellow"
+      },
+      "pendulumStrike": {
+        "title": "Precision Strike",
+        "instruction": "Tap when the pendulum is in the green zone.",
+        "streakLabel": "Hits: {{current}}/{{target}}"
+      },
+      "numberCracker": {
+        "title": "Number Cracker",
+        "instruction": "Guess the 3-digit code. Hints tell you too high / too low.",
+        "triesLeft": "Tries left: {{count}}",
+        "hintHigher": "↑ higher",
+        "hintLower": "↓ lower",
+        "hintCorrect": "✓ correct"
+      },
+      "wireFix": {
+        "title": "Wire Fix",
+        "instruction": "Connect each cable to its matching socket.",
+        "checkButton": "Check connection"
+      },
+      "deduction": {
+        "title": "Deduction",
+        "instruction": "Which clue applies here?",
+        "submit": "Submit answer"
+      },
+      "frequencyScan": {
+        "title": "Frequency Scanner",
+        "instruction": "Find the right frequency and hold it for 2 seconds.",
+        "signalWeak": "Weak signal",
+        "signalMedium": "Signal getting stronger …",
+        "signalStrong": "Almost! Hold!",
+        "lockingIn": "Locking: {{seconds}}s"
+      },
+      "buttonMash": {
+        "title": "Brute Force",
+        "instruction": "Hold the button, release in the green zone.",
+        "roundLabel": "Round {{current}}/{{total}}"
+      },
+      "insultDuel": {
+        "title": "Insult Duel",
+        "instruction": "Counter the insult — choose the witty comeback.",
+        "exchangeLabel": "Exchange {{current}}/{{total}}",
+        "opponentSays": "Opponent:"
+      },
+      "voodooRecipe": {
+        "title": "Voodoo Recipe",
+        "instruction": "Pick the 3 matching ingredients.",
+        "recipeLabel": "Recipe:",
+        "yourSelection": "Your choice ({{count}}/3)",
+        "submit": "Brew"
+      },
+      "imperiusResist": {
+        "title": "Will Test",
+        "instruction": "Tap on normal signals — stay still on red traps!",
+        "signalLabel": "Signal {{current}}/{{total}}",
+        "tapNow": "TAP NOW",
+        "doNotTap": "DO NOT TAP",
+        "trapMissed": "Trap avoided",
+        "trapTriggered": "Trap triggered",
+        "hit": "Hit!"
+      },
+      "swordParry": {
+        "title": "Blade Parry",
+        "instruction": "Swipe in the opposite direction to parry the swing.",
+        "swingLabel": "Swing {{current}}/{{total}}",
+        "incoming": "Incoming!",
+        "parry": "Parry!",
+        "directionUp": "↑",
+        "directionDown": "↓",
+        "directionLeft": "←",
+        "directionRight": "→"
+      },
+      "lockboxDial": {
+        "title": "Vault Dial",
+        "instruction": "Turn the dial to the number — precisely!",
+        "positionLabel": "Position {{current}}/3",
+        "targetLabel": "Target: {{value}}",
+        "currentLabel": "Current: {{value}}",
+        "triesLeft": "Tries: {{count}}",
+        "submit": "Lock in"
+      },
+      "valvePressure": {
+        "title": "Pressure Valve",
+        "instruction": "Reach the target pressure in as few clicks as possible.",
+        "targetLabel": "Target: {{value}}",
+        "currentLabel": "Current: {{value}}",
+        "clicksLeft": "Clicks left: {{count}}",
+        "overheat": "Overheated!"
+      },
+      "runeTrace": {
+        "title": "Rune Trace",
+        "instruction": "Drag the line over all waypoints — in order, without lifting.",
+        "waypointLabel": "Point {{current}}/{{total}}",
+        "tracing": "Tracing …",
+        "released": "Line broken"
+      },
+      "stealthStep": {
+        "title": "Stealth Step",
+        "instruction": "Tap steadily — not too fast, not too slow.",
+        "stepLabel": "Step {{current}}/{{total}}",
+        "tooFast": "Too loud!",
+        "tooSlow": "Too slow!",
+        "perfect": "Perfect",
+        "tap": "Step"
+      },
+      "pipeRouting": {
+        "title": "Pipe Routing",
+        "instruction": "Rotate pipes and connect start to end — before pressure builds.",
+        "timeLabel": "Time: {{seconds}}s",
+        "start": "Start",
+        "end": "End",
+        "submit": "Check connection"
+      },
+      "crankPump": {
+        "title": "Crank Pump",
+        "instruction": "Keep energy in the green zone — tap steadily.",
+        "energyLabel": "Energy",
+        "holdLabel": "Hold: {{seconds}}s",
+        "overheat": "Too fast!",
+        "depleted": "Too slow!"
+      },
+      "circuitSwitches": {
+        "title": "Circuit Switches",
+        "instruction": "Set the switches to the correct pattern.",
+        "switchLabel": "Switch {{n}}",
+        "submit": "Power on"
+      },
+      "wordleCipher": {
+        "title": "Word Cipher",
+        "instruction": "Guess the 5-letter word. Green=spot correct, yellow=letter present, gray=out.",
+        "triesLeft": "Tries: {{count}}",
+        "invalidWord": "Unknown word",
+        "submit": "Guess"
+      },
+      "whisperListen": {
+        "title": "Eavesdrop",
+        "instruction": "Memorise the pattern — pick the match.",
+        "watching": "Watching …",
+        "choose": "Which pattern was it?",
+        "roundLabel": "Round {{current}}/{{total}}"
+      },
+      "spellDuel": {
+        "title": "Spell Duel",
+        "instruction": "Counter with the right spell — quickly!",
+        "exchangeLabel": "Spell {{current}}/{{total}}",
+        "opponentCasts": "Opponent casts:"
+      },
+      "swipeJudgement": {
+        "title": "Swipe Judgement",
+        "instruction": "Swipe right if the statement matches the rule — else left.",
+        "ruleLabel": "Golden rule:",
+        "statementLabel": "Statement {{current}}/{{total}}",
+        "swipeRight": "→ matches",
+        "swipeLeft": "← doesn't"
+      },
+      "sequencePuzzle": {
+        "title": "Sequence Puzzle",
+        "instruction": "Arrange the steps in the correct order.",
+        "promptLabel": "Task:",
+        "submit": "Check sequence"
+      },
+      "liarDetector": {
+        "title": "Liar Detector",
+        "instruction": "Who's lying? Tap the liar.",
+        "promptLabel": "Situation:",
+        "selectThis": "Accuse this person"
+      },
+      "reignsDecision": {
+        "title": "Decision",
+        "instruction": "Swipe left or right — every choice has consequences.",
+        "decisionLabel": "Decision {{current}}/{{total}}",
+        "outcomeLabel": "Outcome:"
+      },
+      "mindMeld": {
+        "title": "Mind Reader",
+        "instruction": "Guess what the opponent is thinking — earlier is better.",
+        "hintLabel": "Hint {{current}}/3",
+        "guessNow": "Guess now",
+        "waitForHint": "Next hint"
+      },
+      "codeWheel": {
+        "title": "Code Wheel",
+        "instruction": "Rotate the three rings as the hint describes.",
+        "hintLabel": "Inscription:",
+        "ringLabel": "Ring {{n}}",
+        "submit": "Activate mechanism"
+      },
+      "stressMeter": {
+        "title": "Stress Meter",
+        "instruction": "Tap \"NOW!\" when stress peaks — you'll catch a lie.",
+        "tapNow": "NOW!",
+        "sentenceLabel": "Statement {{current}}/{{total}}",
+        "lieCaught": "Lie caught!",
+        "missedLie": "Missed the lie"
+      },
+      "contradictionSpotter": {
+        "title": "Contradiction",
+        "instruction": "Drag the contradicting clue onto the claim.",
+        "claimLabel": "Claim:",
+        "yourFacts": "Your clues:",
+        "submit": "Present evidence"
+      }
+    }
+  }
+}

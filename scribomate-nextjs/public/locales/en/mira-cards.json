@@ -1,0 +1,444 @@
+{
+  "miraCards": {
+    "judyFaq": {
+      "items": {
+        "whereCards": {
+          "question": "Where can I see all my cards?"
+        },
+        "howStory": {
+          "question": "How do I create a story?"
+        },
+        "tonightVsBuilder": {
+          "question": "Tonight or Builder – what's the difference?",
+          "answer": "**Tonight** suggests ready-made story ideas – perfect when you're in a hurry. In the **Builder** you pick the hero, setting and conflict yourself from your cards – for full control."
+        },
+        "whatDust": {
+          "question": "What is Magic Dust?",
+          "answer": "You collect Magic Dust whenever you draw a duplicate card. Use it to make cards prettier – purely cosmetic. Magic Dust **cannot** be bought, only earned."
+        },
+        "whenNewCards": {
+          "question": "When do I get new cards?",
+          "answer": "A new pack waits for you every day. Open it via the seal at the top – sometimes there are even two cards inside!"
+        },
+        "whyLocked": {
+          "question": "Why is a story locked?",
+          "answer": "Every story needs three specific cards (hero, setting, conflict). If you're missing one, it stays locked – the ✕ marks show which card you still need."
+        },
+        "howUnlock": {
+          "question": "How do I unlock locked stories?",
+          "answer": "Collect the missing cards from your daily pack. Once you own all three, the story becomes playable."
+        },
+        "reshuffle": {
+          "question": "Can I see other suggestions?",
+          "answer": "Yes! Tap **Shuffle** to get fresh story suggestions."
+        },
+        "freetext": {
+          "question": "What is the text field when telling a story?",
+          "answer": "There you can add your own wish – for example a character's name or a detail that should definitely appear. Completely optional."
+        },
+        "slotsMeaning": {
+          "question": "What do hero, setting and conflict mean?",
+          "answer": "These are the three building blocks of every story: the **hero** is the main character, the **setting** is where it happens, and the **conflict** is the problem to be solved."
+        },
+        "whyCantTell": {
+          "question": "Why can't I tell the story yet?",
+          "answer": "You need all three required cards (hero, setting, conflict). As long as a slot is empty, “Tell story” stays greyed out."
+        },
+        "rollAll": {
+          "question": "What does “Roll all” do?"
+        },
+        "optionalSlots": {
+          "question": "What are the optional cards?",
+          "answer": "Object and Virtue are voluntary extras that add more flavour to your story – you can leave them out or add them."
+        }
+      }
+    },
+    "brand": {
+      "name": "Mira Cards",
+      "tagline": "Stories instead of gambling"
+    },
+    "pipeline": {
+      "phaseNames": {
+        "init": "Preparing",
+        "story": "Weaving the concept",
+        "section-writing": "Writing chapters",
+        "done": "Done"
+      }
+    },
+    "hub": {
+      "title": "Your Story Deck",
+      "packWaiting": "A pack is waiting today",
+      "alreadyOpenedToday": "Already opened today — see you tomorrow",
+      "openPack": "Open pack ›",
+      "deckTeaser": "{{owned}} of {{total}} cards",
+      "viewDeck": "View all cards ›",
+      "modes": {
+        "tonight": "Tonight",
+        "tonightBlurb": "Four ready-made stories",
+        "builder": "My Deck",
+        "builderBlurb": "Build your own"
+      },
+      "waiting": {
+        "titleLead": "Your pack is",
+        "titleAccent": "waiting.",
+        "subtitle": "Slipped into your atlas overnight.",
+        "cta": "Break the seal"
+      },
+      "opened": {
+        "titleLead": "Already",
+        "titleAccent": "opened.",
+        "subtitle_one": "One card now rests in your collection.",
+        "subtitle_other": "{{count}} cards now rest in your collection.",
+        "newSticker": "NEW"
+      },
+      "sections": {
+        "collection": "Collection",
+        "collectionView": "view ›",
+        "dust": "Magic Dust",
+        "dustUpgrade": "Upgrade ›",
+        "dustFromDuplicates_one": "earned from {{count}} duplicate",
+        "dustFromDuplicates_other": "earned from {{count}} duplicates",
+        "dustFromDuplicatesEmpty": "none collected yet",
+        "makeStory": "Make a story",
+        "footerView": "Collection ›"
+      },
+      "tonightTile": {
+        "eyebrow": "Tonight",
+        "title": "Four",
+        "titleAccent": "pitches",
+        "blurbWaiting": "curated, ready to play",
+        "blurbNewlyPlayable_one": "+{{count}} newly playable today",
+        "blurbNewlyPlayable_other": "+{{count}} newly playable today",
+        "open": "open",
+        "playable_one": "{{count}} playable",
+        "playable_other": "{{count}} playable"
+      },
+      "builderTile": {
+        "eyebrow": "My Deck",
+        "title": "Three",
+        "titleAccent": "cards",
+        "blurb": "Hero · Setting · Conflict",
+        "build": "build",
+        "rollAll": "roll all",
+        "slotHero": "HERO",
+        "slotSetting": "PLACE",
+        "slotConflict": "CONFL."
+      }
+    },
+    "welcome": {
+      "eyebrow": "Welcome to Mira",
+      "title": "Here's your starter deck.",
+      "subtitle": "15 cards to begin with — 12 curated, 3 random.",
+      "cta": "Receive cards ›",
+      "granting": "Preparing your cards…"
+    },
+    "pack": {
+      "title": "Open your pack",
+      "tapToReveal": "Tap to open",
+      "stayAMoment": "Pause for a moment.",
+      "whichCardWillCome": "Which card will come to you today?",
+      "wonderDay": "Wonder day · 2 cards",
+      "collect": "Collect ›",
+      "alreadyOpened": "You've already opened your pack today.",
+      "comeBackTomorrow": "Back tomorrow — your next pack will be waiting.",
+      "closed": {
+        "titleLead": "Mira has something",
+        "titleAccent": "for you.",
+        "whisper": "\"One slipped in overnight — or maybe two, if today is a Wonder Day.\"",
+        "cta": "Break the seal",
+        "tapHint": "tap to open",
+        "freeDaily": "Always free · daily",
+        "later": "later",
+        "ariaOpen": "Open pack"
+      },
+      "reveal": {
+        "wonderDayEyebrow": "Wonder day · 2 cards",
+        "title1": "Today there is <accent>one</accent> inside.",
+        "title2": "Today there were <accent>two</accent> inside.",
+        "cardLabelNew": "New · {{rarity}}",
+        "cardLabelDuplicate": "Already seen · {{rarity}}",
+        "collectionNow": "Collection now {{owned}}/{{total}}",
+        "cta": "file away ›"
+      },
+      "duplicate": {
+        "title": "You already know this card",
+        "becomesDust": "It turns into Magic Dust.",
+        "dustAdded": "+{{amount}} Dust",
+        "eyebrow": "Already seen",
+        "titleLead": "You know this one — it turns into",
+        "titleAccent": "Magic Dust.",
+        "plaqueLabel": "Magic Dust",
+        "currentDustLabel": "Balance now",
+        "cta": "continue ›"
+      },
+      "next": "Next",
+      "done": "Make a story ›"
+    },
+    "deck": {
+      "title": "My Deck",
+      "countLabel": "{{owned}} / {{total}}",
+      "filterAll": "All {{count}}",
+      "filterHeroes": "Heroes {{owned}}/{{total}}",
+      "filterSettings": "Places {{owned}}/{{total}}",
+      "filterConflicts": "Conflicts {{owned}}/{{total}}",
+      "filterObjects": "Objects {{owned}}/{{total}}",
+      "filterVirtues": "Virtues {{owned}}/{{total}}",
+      "lockedCard": "?",
+      "archetypes": {
+        "hero": "Heroes",
+        "setting": "Places",
+        "conflict": "Conflicts",
+        "object": "Objects",
+        "virtue": "Virtues"
+      },
+      "specimenEyebrow": "Collection · Cardex",
+      "totalLabel": "{{total}} cards",
+      "collectedSuffix": "— {{owned}} collected",
+      "filterAllShort": "All · {{count}}",
+      "filterArchetypeShort": "{{label}} · {{owned}}/{{total}}",
+      "sectionCount": "{{owned}}/{{total}}",
+      "subtitles": {
+        "hero": "who carries the story",
+        "setting": "where it unfolds",
+        "conflict": "what stands in the way",
+        "object": "what they carry",
+        "virtue": "what guides them"
+      },
+      "footerCta": "Story ›"
+    },
+    "cardDetail": {
+      "playedTimes": "Told with you {{count}}× times",
+      "neverPlayed": "Not yet told",
+      "acquiredOn": "Collected on {{date}}",
+      "topbarEyebrow": "Cardex · No. {{n}}/{{total}} {{label}}",
+      "rarityDistribution": "65 / 22 / 10 / 3 %",
+      "rarityLineSuffix": "{{percent}} %",
+      "rarityPercents": {
+        "common": "65",
+        "magic": "22",
+        "epic": "10",
+        "legendary": "3"
+      },
+      "crystalLegendEyebrow": "Brilliant — rarity at draw",
+      "rarityShort": {
+        "common": "Common",
+        "magic": "Magical",
+        "epic": "Epic",
+        "legendary": "Legendary"
+      },
+      "persona": {
+        "strength": "Strength",
+        "weakness": "Quirk",
+        "bio": "Story"
+      },
+      "upgrades": {
+        "title": "Upgrades",
+        "balance": "You have <icon></icon>{{amount}} Magic Dust",
+        "gold": "Gold frame",
+        "goldDesc": "Fine gold frame around the card",
+        "holo": "Glitter holo",
+        "holoDesc": "Shimmering holographic surface",
+        "animated": "Living card",
+        "animatedDesc": "Gentle pan & zoom on the image",
+        "cost": "{{amount}} ✦",
+        "alreadyOwned": "Already unlocked",
+        "insufficient": "Not enough Magic Dust",
+        "buy": "Upgrade ›",
+        "openShowcase": "upgrade ›"
+      },
+      "upgradeStatus": {
+        "none": "Not yet upgraded — spend Magic Dust to unlock.",
+        "active": "Active: {{features}}"
+      }
+    },
+    "tonight": {
+      "title": "Tonight",
+      "subtitle": "Four suggestions — some need another card.",
+      "shuffle": "New selection",
+      "play": "Tell story ›",
+      "lockedSingular": "Collect {{card}} to play.",
+      "lockedPlural": "Collect {{count}} more cards to play.",
+      "noPitches": "No matching stories for this age — try another age.",
+      "kuratiertEyebrow": "Tonight · Curated",
+      "titleLead": "Four stories for",
+      "titleAccent": "tonight.",
+      "subtitleAllPlayable": "all four are playable today",
+      "subtitleMixed": "{{playable}} playable today — {{locked}} still need a card",
+      "subtitleAllLocked": "none playable yet — collect more cards",
+      "shuffleAction": "Reshuffle",
+      "statusPlayable": "Playable",
+      "statusLocked": "Locked",
+      "lockedHintPrefix": "collect",
+      "durationSuffix": "≈ {{count}} min",
+      "ageRangeLabel": "{{min}}-{{max}} y.",
+      "moodFallback": "quiet",
+      "footerCta": "My Deck ›",
+      "playModal": {
+        "title": "Tell story?",
+        "freetextLabel": "Today, especially … (optional)",
+        "freetextPlaceholder": "e.g. \"with a quiet ending\"",
+        "playCta": "Tell story ›",
+        "cancel": "Cancel"
+      }
+    },
+    "builder": {
+      "title": "My Deck",
+      "subtitle": "Three cards, one story.",
+      "rollAll": "Roll all",
+      "rollSlot": "Roll",
+      "selectSlot": "Choose",
+      "tellStory": "Tell story ›",
+      "missingHero": "Pick a hero",
+      "missingSetting": "Pick a setting",
+      "missingConflict": "Pick a conflict",
+      "incomplete": "Cards are still missing",
+      "optionalExtras": "Optional extras",
+      "addObject": "Add object",
+      "addVirtue": "Add virtue",
+      "freeformPrompt": "Your own idea (optional)",
+      "freeformPlaceholder": "Add an extra idea here…",
+      "atelierEyebrow": "Story builder",
+      "titleLead": "Three cards, one",
+      "titleAccent": "story.",
+      "subtitleAtelier": "rolls only from your collection",
+      "rollAllAction": "Roll all",
+      "slotEmpty": "still empty",
+      "actionSelect": "choose",
+      "actionSwap": "swap",
+      "actionRoll": "roll",
+      "slotHints": {
+        "hero": "who carries the story",
+        "setting": "where it unfolds",
+        "conflict": "what stands in the way",
+        "object": "what they carry",
+        "virtue": "what guides them"
+      },
+      "optionalEyebrow": "Optional",
+      "optionalHint": "one object · one virtue",
+      "addSlotLabel": {
+        "object": "+ Object",
+        "virtue": "+ Virtue"
+      },
+      "footerCta": "Tell story ›",
+      "pickerModal": {
+        "title": {
+          "hero": "Pick a hero",
+          "setting": "Pick a setting",
+          "conflict": "Pick a conflict",
+          "object": "Pick an object",
+          "virtue": "Pick a virtue"
+        },
+        "rowHint": "tap or drag",
+        "rollLabel": "Roll",
+        "clearLabel": "clear",
+        "emptyDeck": "You don't own any cards of this kind yet — collect one first."
+      },
+      "confirmModal": {
+        "title": "Tell story?",
+        "summaryEyebrow": "Your cards",
+        "freetextLabel": "Today, especially … (optional)",
+        "freetextPlaceholder": "e.g. \"with a quiet ending\"",
+        "playCta": "Tell story ›",
+        "cancel": "Cancel"
+      }
+    },
+    "kidChip": {
+      "prefix": "For",
+      "years": "years",
+      "edit": "edit",
+      "missing": "Who's listening?",
+      "sheet": {
+        "title": "Who is Mira writing for today?",
+        "name": "Name",
+        "namePlaceholder": "Child's first name",
+        "age": "Age",
+        "save": "Save",
+        "cancel": "Cancel"
+      }
+    },
+    "celebration": {
+      "eyebrow": "Fresh from the workshop",
+      "ready": "Your story is ready.",
+      "readNow": "Read ›",
+      "backToHub": "Back to Mira"
+    },
+    "rarity": {
+      "common": "Common",
+      "magic": "Magical",
+      "epic": "Epic",
+      "legendary": "Legendary"
+    },
+    "archetypeLabel": {
+      "hero": "Hero",
+      "setting": "Place",
+      "conflict": "Conflict",
+      "object": "Object",
+      "virtue": "Virtue"
+    },
+    "dust": {
+      "label": "Magic Dust",
+      "balance": "{{amount}} Dust",
+      "upgradeCards": "Upgrade cards ›"
+    },
+    "dashboard": {
+      "eyebrow": "Today · Mira",
+      "title": "A pack is waiting.",
+      "openLink": "Open ›",
+      "firstVisit": {
+        "eyebrow": "Welcome · Mira",
+        "title": "Your starter deck awaits.",
+        "subtitle": "15 cards to begin — free.",
+        "cta": "Open atelier ›",
+        "notation": "tap to begin your collection"
+      },
+      "waiting": {
+        "subtitle": "delivered last night",
+        "notation": "a new pack each morning"
+      },
+      "waitingOffline": {
+        "subtitle": "go online to open it",
+        "notation": "you can still browse your collection offline"
+      },
+      "opened": {
+        "title": "Pack opened.",
+        "subtitle_one": "+{{count}} card · this morning, {{time}}",
+        "subtitle_other": "+{{count}} cards · this morning, {{time}}",
+        "notation": "next pack tomorrow morning",
+        "hubLink": "Hub ›"
+      }
+    },
+    "errors": {
+      "loadFailed": "Mira could not be loaded.",
+      "tryAgain": "Try again",
+      "pipelineFailed": "The story could not be created.",
+      "insufficientDust": "Not enough Magic Dust. Keep collecting to upgrade this card."
+    },
+    "modeSelection": {
+      "title": "Mira Cards",
+      "blurb": "Daily card ritual + stories from your deck",
+      "feature1": "Collect cards",
+      "feature2": "Tell stories",
+      "feature3": "free"
+    },
+    "upgradePage": {
+      "eyebrow": "SHOWCASE",
+      "titleLead": "Three ways to",
+      "titleAccent": "adorn a card.",
+      "subtitle": "Rarity is fate — radiance is choice.",
+      "cellLabelNone": "BASE",
+      "cellLabelGold": "GOLD FRAME",
+      "cellLabelHolo": "GLITTER HOLO",
+      "cellLabelLiving": "LIVING CARD",
+      "cellHintNone": "Base state. Already strong — but silent.",
+      "cellHintGold": "A streak of light glides diagonally across the frame.",
+      "cellHintHolo": "Six iridescent sparks twinkle across the surface.",
+      "cellHintLiving": "Gentle Ken-Burns on the image, soft breath glow.",
+      "cellBaseState": "base state",
+      "cellAction": "unlock",
+      "cellApplied": "applied",
+      "legendEyebrow": "RARITY — SET AT DRAW",
+      "legendDust": "✦ {{amount}} / dup.",
+      "backToCard": "‹ card"
+    }
+  }
+}

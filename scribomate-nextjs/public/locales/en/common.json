@@ -1,0 +1,250 @@
+{
+  "errors": {
+    "notFound": {
+      "title": "Page not found",
+      "description": "The page you're looking for doesn't exist or has moved.",
+      "home": "Go to homepage",
+      "back": "Go back",
+      "hint": "Tip: double-check the URL for typos."
+    },
+    "general": {
+      "title": "Something went wrong",
+      "description": "That shouldn't have happened. We've logged the error.",
+      "details": "Technical details",
+      "retry": "Try again",
+      "home": "Go to homepage"
+    },
+    "insufficientCredits": {
+      "title": "Not enough credits",
+      "message": "You need {{required}} credits — available: {{available}}.",
+      "cta": "Buy credits"
+    }
+  },
+  "imagePicker": {
+    "title": "Select Images",
+    "maxHint": "Select up to {{max}}",
+    "noStyleSelected": "No style reference",
+    "noImageSelected": "No image reference",
+    "noCharacters": "No characters available",
+    "noMoments": "No scene images available",
+    "charactersNoImage": "No image generated yet"
+  },
+  "footer": {
+    "terms": "Terms",
+    "privacy": "Privacy",
+    "imprint": "Imprint",
+    "withdrawal": "Widerruf",
+    "faq": "FAQ",
+    "blog": "Blog",
+    "about": "About",
+    "copyright": "© {{year}} {{brand}}"
+  },
+  "floatingMenu": {
+    "nav": {
+      "home": "Home",
+      "bookCreator": "Book Creator",
+      "sectionCreator": "Section Creator",
+      "backToBookCreator": "Back to Book Creator",
+      "backToWhiteboardConversation": "Back to Conversation",
+      "backToWhiteboard": "Return to Whiteboard",
+      "worldEditor": "World Editor",
+      "backToWorldEditor": "Back to World Editor",
+      "plotManagement": "Plot Management"
+    },
+    "theme": "Theme",
+    "themeLight": "Light",
+    "themeDark": "Dark",
+    "language": "Language",
+    "languageEn": "EN",
+    "languageDe": "DE"
+  },
+  "modelSelectorSimple": {
+    "title": "Choose Engine",
+    "creativeFreedom": "Creative Liberty",
+    "loading": "Loading Engines...",
+    "noModels": "No compatible engines discovered",
+    "advancedMode": "Advanced Architecture",
+    "parameters": "Parameters",
+    "overspendWarning": {
+      "title": "Really Pro?",
+      "useRecommended": "Use Flash ✓",
+      "confirm": "Use Pro anyway"
+    }
+  },
+  "common": {
+    "new": "New",
+    "add": "Add",
+    "newKeyName": "New key name...",
+    "continue": "Continue",
+    "cancel": "Cancel",
+    "save": "Save",
+    "edit": "Edit",
+    "delete": "Delete",
+    "back": "Back",
+    "pricing": "Pricing",
+    "tryAgain": "Try Again",
+    "retry": "Try again",
+    "login": "Login",
+    "logout": "Logout",
+    "userMenu": "User menu for {{name}}",
+    "refreshing": "Refreshing...",
+    "completed": "Completed",
+    "collapse": "Collapse",
+    "clear": "Clear",
+    "close": "Close",
+    "confirm": "Confirm",
+    "copied": "Copied!",
+    "copy": "Copy",
+    "copyFailed": "Copy failed",
+    "copyResponse": "Copy Response",
+    "error": "Error",
+    "expand": "Expand",
+    "enlarge": "Enlarge",
+    "showDetails": "Show details",
+    "hideDetails": "Hide details",
+    "remove": "Remove",
+    "none": "None",
+    "failed": "Failed",
+    "loading": "Loading...",
+    "pin": "Pin",
+    "reset": "Reset",
+    "select": "Select",
+    "selected": "Selected",
+    "send": "Send",
+    "success": "Success",
+    "unpin": "Unpin",
+    "unlockedAfterPreviousStep": "Complete previous step to unlock",
+    "notSelectedYet": "No {{entity}} selected yet",
+    "welcome": "Welcome",
+    "dismiss": "Dismiss",
+    "aria": {
+      "removeTag": "Remove tag",
+      "synonymSuggest": "Get synonym suggestions"
+    },
+    "relativeTime": {
+      "justNow": "Just now",
+      "minutesAgo": "{{count}} min ago",
+      "hoursAgo": "{{count}}h ago",
+      "yesterday": "Yesterday",
+      "daysAgo": "{{count}} days ago",
+      "weeksAgo": "{{count}} weeks ago"
+    },
+    "credits": "credits",
+    "viewAll": "View all",
+    "start": "Start",
+    "goHome": "Go to Home",
+    "previous": "Previous",
+    "next": "Next",
+    "done": "Done",
+    "showMetadata": "Show metadata",
+    "more": "more"
+  },
+  "modelSelector": {
+    "badges": {
+      "reasoning": "Reasoning",
+      "verbose": "Verbose",
+      "concise": "Concise",
+      "creative": "Creative",
+      "analytical": "Analytical",
+      "fast": "Fast",
+      "balanced": "Balanced",
+      "super-budget": "Super Budget",
+      "budget": "Budget",
+      "allround": "Allround",
+      "premium": "Premium"
+    },
+    "changeHint": "Click to change AI model",
+    "error": "Failed to load models",
+    "label": "AI Model",
+    "loading": "Loading models...",
+    "noModels": "No models available",
+    "noModelsInTier": "No models available in this quality tier.",
+    "selectModel": "Select Model",
+    "simple": "Simple",
+    "simpleSelection": "Simple selection",
+    "tierNotAvailable": "Not available for this task - minimum quality required",
+    "tierRecommended": "Recommended tier for this task",
+    "unavailable": "Model currently unavailable"
+  },
+  "creatorFlow": {
+    "steps": {
+      "outset": "Starting Point",
+      "type": "Type",
+      "details": "Details"
+    }
+  },
+  "modeTypeSelection": {
+    "title": "Choose your",
+    "accent": "starting point.",
+    "dek": "Two paths — a quick story, or your own crafted through assisted brainstorming, with exactly the help you want.",
+    "bookTypeLabel": "What type of book?",
+    "selectTypeFirst": "Select a book type to unlock modes",
+    "createError": "Failed to create book. Please try again.",
+    "whiteboard": {
+      "blurb": "Your personal story — built together.",
+      "feature1": "assisted brainstorming",
+      "feature2": "your own story"
+    },
+    "wizard": {
+      "blurb": "Classic book wizard — step by step through every field.",
+      "feature1": "deep control",
+      "feature2": "all options"
+    }
+  },
+  "budgetMode": {
+    "title": "Budget Mode",
+    "description": "Minimal API costs."
+  },
+  "nav": {
+    "home": "Home",
+    "settings": "Settings",
+    "channels": "Channels",
+    "blog": "Blog",
+    "showcase": "Showcase",
+    "menu": "Menu",
+    "language": "Language"
+  },
+  "sidepanel": {
+    "noItems": "No items to display"
+  },
+  "expiration": {
+    "expired": "Expired",
+    "expiresOn": "Expires: {{date}}"
+  },
+  "json": {
+    "title": "JSON View"
+  },
+  "auth": {
+    "login": "Login",
+    "welcomeTitle": "Welcome to Scribomate",
+    "welcomeSubtitle": "Sign in to create AI-powered books",
+    "continueWithGoogle": "Continue with Google",
+    "tosRequiredHint": "Please accept the Terms of Service and Privacy Policy to continue",
+    "autoAccountCreation": "Signing in with Google creates an account automatically if you don't have one yet.",
+    "logout": "Logout",
+    "loginRequired": "Login Required",
+    "loginRequiredDesc": "Please log in to access this page.",
+    "password": {
+      "divider": "or",
+      "emailLabel": "Email",
+      "passwordLabel": "Password",
+      "submit": "Sign in with email",
+      "invalidCredentials": "Wrong email or password.",
+      "emailNotConfirmed": "This email address has not been confirmed yet.",
+      "pendingApproval": "This account has not been approved yet. An admin can approve it under Admin → Beta Users.",
+      "failed": "Sign-in failed. Please try again."
+    }
+  },
+  "ageGroupSelector": {
+    "shortLabel": "Age:"
+  },
+  "beta": {
+    "bannerGreeting": "Welcome, {{name}}!",
+    "bannerStatus": "Your account is on the waitlist. We'll notify you when beta access is available. Meanwhile, explore our content!",
+    "exploreContent": "Explore our content while you wait:"
+  },
+  "cost": {
+    "estimate": "~{{credits}} credits",
+    "tooltip": "Realistic estimate. Actual usage may be slightly higher or lower."
+  }
+}

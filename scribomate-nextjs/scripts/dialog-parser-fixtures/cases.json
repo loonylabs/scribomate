@@ -1,0 +1,84 @@
+{
+  "$schema": "Lab fixtures for ParseDialog prompt iteration. Each case represents one section text + assertions on what the LLM-emitted style tokens should (or must not) be. Assertions are EITHER token-based (speakerInTurn + containsText + forbidden/preferredTokens) OR structural (forbidPhantomSegments: true). All section texts are invented for this lab.",
+  "cases": [
+    {
+      "id": "ruft-leise",
+      "description": "Cue-Verb-Konflikt: 'ruft' (laut) + Adverb 'leise'. Modifier 'flüsternd' ist semantisch falsch — niemand kann 'flüsternd rufen'. Der Modifier muss verb-kompatibel bleiben.",
+      "sectionText": "Der Wind schaukelt die Wäscheleinen im Hinterhof. Mirko und die anderen Kinder stapeln Kisten zu einem Turm. \"Wer hat den roten Drachen gesehen?\" ruft Mirko leise. Sie schauen hinter die Regentonne. Es riecht nach nasser Erde und frischem Brot.",
+      "bookLanguage": "de",
+      "allowedSpeakers": [
+        {
+          "name": "Mirko",
+          "aliases": ["Anführer"],
+          "voicePhrase": "kleiner vorsichtiger neugieriger Junge"
+        }
+      ],
+      "assertions": [
+        {
+          "speakerInTurn": "Mirko",
+          "containsText": "Wer hat den roten Drachen gesehen",
+          "forbiddenTokens": ["flüsternd", "fluesternd", "hauchend", "raunend", "whispering", "whispered"],
+          "preferredTokens": ["default", "leise", "gedämpft", "leise rufend"],
+          "rationale": "Verb 'ruft' regiert die Lautstärke. 'leise' färbt nur die Färbung, kann aber die Verb-Energie nicht in 'flüstern' umkehren."
+        }
+      ]
+    },
+    {
+      "id": "phantom-passagier",
+      "description": "Phantom-Segment-Reproducer (2026-05-12). LLM emittierte ein Narrator-Segment mit Text '„\\n\\n„' zwischen zwei Char-Turns. Vertex TTS gab 'no audio data' zurück → Pipeline crashed. Test: kein Turn im Output darf nur aus Quote-Glyphs + Whitespace bestehen.",
+      "sectionText": "Auf dem Bahnhof von Kupferfeld zischte der Dampf aus den Ventilen, und es roch nach Kohle, heißem Öl und gerösteten Maronen. Ilvy drückte sich mit ihrer Botanisiertrommel an die Wand des Gepäckwagens und hoffte, dass niemand das Rascheln der Farnblätter darin hörte. Der Zug nach Norden fuhr nur einmal in der Woche, und eine Fahrkarte hatte sie nicht.\n\nSie hatte sich gerade zwischen zwei Postsäcken eingerichtet, als eine Laterne über sie schwenkte. Ein Paar karierte Gamaschen blieb direkt vor ihr stehen. „Na sieh mal einer an“, brummte eine Stimme, rau wie eine Holzraspel. „Seit wann verschicken wir Mädchen per Fracht?“\n\nSchaffner Brodowski hob die Laterne höher. An seiner Uniform baumelten ein Bündel Schlüssel, eine Taschenuhr und eine Pfeife an einer Schnur. Er tippte mit dem Zeigefinger auf die Trommel. „Am nächsten Halt steigst du aus. Das hier ist ein Postwagen und kein Gewächshaus.“\n\n„Bitte nicht!“, rief Ilvy und hielt die Trommel fest. „In der Trommel ist der letzte Mondfarn aus dem Stadtpark. Wenn er bis Freitag nicht ins Gebirge kommt, wo es kalt genug für ihn ist, verwelkt er. Im Gebirge gibt es eine Gärtnerin, die ihn retten kann. Ich habe den Weg auf einer alten Karte gefunden, aber nur ich kann die Zeichen darauf lesen.“\n\nBrodowski kratzte sich am Kinn. Er sah von dem zerknitterten Kartenblatt in ihrer Hand zu den silbrigen Blättern, die aus dem Deckel lugten. Dann zog er seine Taschenuhr hervor und betrachtete sie eine ganze Weile. „Eine Pflanze, die eine Fahrkarte braucht? Das hatte ich in dreißig Dienstjahren noch nicht.“ Er klappte die Uhr zu. „Gut. Du sortierst mir bis zum Gebirge die Briefe nach Postleitzahl. Aber wehe, das Grünzeug fängt an zu reden!“\n\nIlvy nickte erleichtert. Der Zug ruckte an, und durch die Ritzen des Wagens fiel das orange Licht der untergehenden Sonne.",
+      "bookLanguage": "de",
+      "allowedSpeakers": [
+        {
+          "name": "Schaffner Brodowski",
+          "aliases": ["Brodowski", "der Schaffner"],
+          "voicePhrase": "brummiger gutmütiger Mann"
+        },
+        {
+          "name": "Ilvy",
+          "aliases": ["das Mädchen"],
+          "voicePhrase": "entschlossenes neugieriges Mädchen"
+        }
+      ],
+      "assertions": [
+        {
+          "forbidPhantomSegments": true,
+          "rationale": "Reproducer von 2026-05-12. Aufeinanderfolgende Char-Turns mit dazwischen liegendem doppelten Quote-Wechsel verleitet den LLM dazu, das schließende + öffnende Quote-Paar in ein eigenes Narrator-Segment zu packen — strukturell speicherbar, aber TTS-untauglich."
+        }
+      ]
+    },
+    {
+      "id": "phantom-flucht",
+      "description": "Phantom-Segment-Reproducer. Dialog-lastige Szene mit 3 Sprechern + Cue-Verben in Anführungszeichen ('presste sie hervor', 'erwiderte er'). Doppelt repro'd Phantom (2 Phantom-Turns gleichzeitig).",
+      "sectionText": "In der Werkstatt der Glasbläser war es so heiß, dass die Luft über den Öfen flimmerte. Corvin reichte Adele schon zum dritten Mal die lange Pfeife, obwohl sie gar nicht danach gefragt hatte. Sie stellte sie zurück in den Ständer. Der Geruch von geschmolzenem Sand und verbranntem Holz lag schwer im Raum.\n\n„Ich muss kurz an die frische Luft, Corvin. Mir dreht sich alles“, presste sie hervor.\n\n„Allein? Auf dem Hof ist es stockfinster, Adele“, erwiderte er in diesem belehrenden Ton, den sie früher für Fürsorge gehalten hatte und der sie heute nur noch müde machte.\n\n„Ja. Allein.“ Sie wischte sich die Hände an der Schürze ab und ging durch die schmale Hintertür hinaus.\n\nDer Hof war kühl und still. Adele lief an den Stapeln zerbrochener Flaschen vorbei bis zu dem alten Brunnen, über dessen Rand Efeu wucherte. Dort roch es nach Regen und Moos. Sie setzte sich auf den Brunnenrand und atmete tief durch.\n\n„Der Brunnen ist schon seit Jahren leer. Man kann trotzdem gut hineinrufen.“\n\nSie schreckte hoch. Meister Gerold lehnte am Tor, die Mütze tief in der Stirn, und kam keinen Schritt näher. Nur seine Pfeife glomm im Dunkeln.\n\n„Schleicht Ihr mir jetzt hinterher, Meister?“, fragte sie und gab sich Mühe, nicht zu zittern.\n\n„Ich wollte nur sehen, ob die Hitze Euch nicht umgeworfen hat“, sagte er gelassen. „Hier draußen denkt es sich klarer als am Ofen.“\n\nAdele sah hinauf zu den Wolken. „Warum kümmert Euch das? Corvin hält sicher schon die nächste Pfeife für mich bereit.“\n\n„Corvin hält sich vor allem selbst für unentbehrlich“, antwortete Gerold und nahm die Pfeife aus dem Mund. „Mich wundert eher, warum Ihr Eure eigenen Formen versteckt. In Eurer Schublade liegen die schönsten Entwürfe der ganzen Werkstatt.“\n\n„Die sind ... nichts wert“, sagte sie, doch ihre Stimme wackelte.\n\n„Das glaubt Ihr selbst nicht“, murmelte er. „Ihr habt nur Angst, dass jemand sie sieht. Deshalb lasst Ihr Euch von Corvin herumreichen wie ein Werkzeug. Dann muss niemand erfahren, was Ihr eigentlich könnt.“",
+      "bookLanguage": "de",
+      "allowedSpeakers": [
+        { "name": "Adele" },
+        { "name": "Corvin" },
+        { "name": "Gerold", "aliases": ["Meister"] }
+      ],
+      "assertions": [
+        {
+          "forbidPhantomSegments": true,
+          "rationale": "Dichtere Dialog-Choreographie als 'phantom-passagier' — drei Speaker, häufige Turn-Wechsel. Erhöhter Druck auf den Parser, Quote-Wechsel sauber zwischen den Speakern zu verteilen ohne Phantom-Narrator-Brücken."
+        }
+      ]
+    },
+    {
+      "id": "phantom-zirkusleiter",
+      "description": "Phantom-Segment-Reproducer. Kindgerechte Geschichte mit ASCII-Quotes (\"..\") statt typographischen — testet, dass die Strip-Logik beide Quote-Stile abdeckt.",
+      "sectionText": "Wumpel, der kleine Elefant, stand vor dem Zirkuswagen und starrte auf die Leiter. \"Zehn Sprossen\", zählte er leise. \"Zehn!\"\n\nVon oben schaute Kroni, die Schildkröte, aus dem Fenster. \"Komm hoch, Wumpel! Der Kuchen wird kalt!\", rief sie.\n\nWumpel setzte einen Fuß auf die erste Sprosse. Knacks! \"Oje\", murmelte er. \"Die ist bestimmt nicht für Elefanten gebaut.\"\n\n\"Doch, doch!\", rief Kroni. \"Der Zirkusdirektor hat sie extra verstärkt. Mit Eisen!\"\n\nWumpel probierte die zweite Sprosse. Sie hielt. Die dritte auch. \"Hui!\", trötete er. \"Das wackelt ja gar nicht!\"\n\nBei der fünften Sprosse blies ein Windstoß um den Wagen, und die Zeltplane flatterte laut: \"FLAPP! FLAPP!\"\n\nWumpel klammerte sich mit dem Rüssel fest. \"Kroni! Ist das ein Sturm?\"\n\n\"Nur der Wind!\", lachte Kroni. \"Der spielt immer mit der Plane. Schau nicht nach unten, schau zu mir!\"\n\nWumpel schaute zu Kroni. Sprosse sechs, sieben, acht. \"Ich schaffe das!\", rief er. \"Neun! Zehn!\"\n\nMit einem letzten Schwung plumpste er durch das Fenster direkt neben den Tisch. Der Wagen schaukelte, die Tassen klirrten, und Kroni hielt den Kuchenteller fest.\n\n\"Geschafft!\", jubelte Kroni. \"Und der Kuchen auch!\"\n\nWumpel strahlte über das ganze Gesicht und schnupperte am Teller. \"Pflaumenkuchen!\", rief er. \"Für den klettere ich jeden Tag zehn Sprossen. Oder zwanzig!\"",
+      "bookLanguage": "de",
+      "allowedSpeakers": [
+        { "name": "Wumpel" },
+        { "name": "Kroni" }
+      ],
+      "assertions": [
+        {
+          "forbidPhantomSegments": true,
+          "rationale": "ASCII-Quote-Variante — testet ob der LLM auch bei \" (U+0022) statt typografischen „/\" das Phantom-Pattern produziert. Wenn ja, ist die Härtung nicht stil-spezifisch genug."
+        }
+      ]
+    }
+  ]
+}

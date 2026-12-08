@@ -1,0 +1,110 @@
+/**
+ * Usage Context Types
+ *
+ * Business attribution of AI costs to modules and actions.
+ * Stored in bill_usage_logs (module, action columns).
+ */
+
+export type UsageModule =
+  | 'Story Spark'
+  | 'Whiteboard'
+  | 'Book Creator'
+  | 'Section Creator'
+  | 'Export Studio'
+  | 'Adventure'
+  | 'System'
+  | 'Other';
+
+export type UsageActor = 'user' | 'agent' | 'system';
+
+export type UsageAction =
+  // Book Creator
+  | 'Character Create'
+  | 'Character Compress'
+  | 'Genre Create'
+  | 'Audience Create'
+  | 'Plot Create'
+  | 'Narrative Create'
+  | 'Book Title Create'
+  | 'Book Summary Generate'
+  | 'Cover Concept Create'
+  | 'Section Create'
+  | 'Setting Create'
+  | 'Style Create'
+  | 'World Lore Create'
+  | 'Series Ideas Generate'
+  | 'Series Plot Create'
+  | 'Characters Extract'
+  | 'Synonym Suggest'
+  | 'Thumbnail Title Suggest'
+  | 'Thumbnail Context Extract'
+  // Section Creator / Section Wizard
+  | 'Section Text Generate'
+  | 'Section Beats Create'
+  | 'Section Draft Create'
+  | 'Section Critique Create'
+  | 'Section Rewrite Create'
+  // Whiteboard
+  | 'Chatphase Create'
+  | 'Compressphase Create'
+  | 'Extractphase Create'
+  | 'Wild Ideas Generate'
+  | 'Story Concept Create'
+  | 'Story Preview Create'
+  | 'Story Section Create'
+  | 'Story Blurb Create'
+  | 'Story Intelligence Analyze'
+  | 'Story Entity Rename'
+  // Illustration
+  | 'Illustration Prompt Create'
+  | 'Protagonist Extract'
+  | 'Protagonist Translate'
+  | 'Image Elements Discover'
+  | 'Moment Discover'
+  | 'Moment Extract'
+  | 'Moment Prompt Generate'
+  | 'Image Describe'
+  | 'Moment Ref Analyze'
+  | 'Moment Ref Compose'
+  | 'Prompt Interpolate'
+  | 'Location Reassign'
+  // Exports (Non-LLM)
+  | 'TTS Audio Generate'
+  | 'Image Generate'
+  | 'Video Generate'
+  | 'PDF Export'
+  | 'EPUB Export'
+  | 'Book Audio Merge'
+  | 'Audio Master Generate'
+  | 'Thumbnail Generate'
+  | 'Voice Timeline Create'
+  | 'Dialog Parse'
+  | 'Dialog TTS Generate'
+  | 'Character Cast'
+  | 'Voice Phrase Extraction'
+  | 'Style Variants'
+  | 'Character Persona Extract'
+  // Misc
+  | 'SEO Generate'
+  | 'SEO TikTok Generate'
+  | 'SEO Instagram Generate'
+  | 'Section Translate'
+  | 'Title Translate'
+  | 'Assistant Process'
+  // Adventure Mode
+  | 'Adventure Hooks Extract'
+  | 'Adventure Beats Build'
+  | 'Adventure Cast Build'
+  | 'Adventure Map Build'
+  | 'Adventure Actions Build'
+  | 'Adventure Items Build'
+  | 'Adventure Interactables Build'
+  | 'Adventure Dares Build'
+  | 'Adventure Self Build'
+  | 'Adventure Intro Build'
+  | 'Adventure Skeleton Validate'
+  | 'Adventure Turn Play'
+  | 'Adventure Freetext Interpret'
+  | 'Adventure First-Visit Move'
+  | 'Adventure Section Context Extract'
+  | 'Unknown';

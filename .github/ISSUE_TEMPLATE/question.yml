@@ -1,0 +1,14 @@
+name: Question
+description: A question about the code, the architecture or running it locally.
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Answers are best effort. The architecture overview and the case studies in docs/ may already cover it.
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+    validations:
+      required: true

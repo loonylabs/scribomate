@@ -1,0 +1,20 @@
+{
+  "_comment": "Brainstorm-Seeds Segment 'Roman' (18+). v1 — handgemacht, literarisch/erwachsen.",
+  "seeds": [
+    {
+      "id": "rueckkehr-heimatdorf",
+      "prompt": "Ein Roman über eine Frau, die nach zwanzig Jahren ins Dorf ihrer Kindheit zurückkehrt, um das Haus der verstorbenen Mutter zu räumen, und dabei einem Familiengeheimnis begegnet.",
+      "theme": "Erinnerung, Schuld, Versöhnung"
+    },
+    {
+      "id": "zwei-zeitebenen",
+      "prompt": "Eine Geschichte, die zwischen einer Restauratorin heute und der unbekannten Malerin eines Bildes vor hundert Jahren wechselt, deren Leben sich auf unerwartete Weise spiegeln.",
+      "theme": "Kunst, Vergänglichkeit, Parallelen über die Zeit"
+    },
+    {
+      "id": "letzter-sommer",
+      "prompt": "Ein leiser Roman über drei alte Freunde, die sich einen letzten Sommer in einem Ferienhaus treffen, während einer von ihnen ihnen etwas verschweigt.",
+      "theme": "Freundschaft, Abschied, Ehrlichkeit"
+    }
+  ]
+}
