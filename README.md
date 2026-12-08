@@ -6,6 +6,21 @@
 **An AI-assisted studio for personalised children's books and audiobooks.**
 Next.js 16 · React 19 · TypeScript · Supabase (Postgres, Auth, Realtime) · Vertex AI (EU) · Remotion · PWA
 
+<div align="center">
+<table>
+  <tr>
+    <td align="center" valign="top">
+      <img src="docs/screenshots/mira-cards.gif" width="400" alt="Browsing the Mira card collection"><br>
+      <b>Mira Cards</b> – browsing the card collection
+    </td>
+    <td align="center" valign="top">
+      <img src="docs/screenshots/listen-player.gif" width="400" alt="Reading a book, then opening its audiobook player"><br>
+      <b>Reader and audiobook player</b> – from reading to listening
+    </td>
+  </tr>
+</table>
+</div>
+
 Scribomate helped parents create bedtime stories made for their own child: a story idea is developed in a
 conversation, written chapter by chapter, illustrated, and turned into a multi-voice audiobook that can be
 played offline. Around the books sit two playful formats for children: a daily ritual of collectible story
@@ -84,19 +99,56 @@ The English UI was switched off before launch: `ENABLED_LOCALES` in `src/lib/i18
 
 Captured from a local instance with the author's own AI-generated books (the UI is German).
 
-| | |
-|---|---|
-| ![Fullscreen audiobook player](docs/screenshots/audiobook-player.webp) | ![Export Studio: chapter text, multi-voice audio and illustrations](docs/screenshots/export-studio.webp) |
-| **Audiobook player** – illustrated cover, chapters, offline download | **Export Studio** – per-chapter text, audio and scene illustrations with character and location tags |
-| ![Whiteboard: finished story with chapters](docs/screenshots/whiteboard.webp) | ![Mira Cards hub](docs/screenshots/mira-cards.webp) |
-| **Whiteboard** – a story developed in conversation, 15 chapters | **Mira Cards** – daily pack, collection, magic dust |
-<p align="center">
-  <img src="docs/screenshots/reader.webp" width="480" alt="Reader with the English demo book (the demo book that ships with the seed)">
-  <img src="docs/screenshots/audiobook-player-mobile.webp" width="240" alt="Audiobook player on a phone">
-  <img src="docs/screenshots/mira-cards-mobile.webp" width="240" alt="Mira card collection on a phone">
-  <img src="docs/screenshots/mira-cards.gif" width="480" alt="Browsing the Mira card collection">
-  <img src="docs/screenshots/listen-player.gif" width="480" alt="Reading a book, then opening its audiobook player">
-</p>
+<div align="center">
+<table width="100%">
+  <tr>
+    <td align="center" valign="top">
+      <img src="docs/screenshots/reader.webp" width="760" alt="Reader with the English demo book (the demo book that ships with the seed)"><br>
+      <b>Reader</b> – the English demo book that ships with the seed
+    </td>
+  </tr>
+</table>
+</div>
+
+<div align="center">
+<table width="100%">
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="docs/screenshots/audiobook-player.webp" width="380" alt="Fullscreen audiobook player"><br>
+      <b>Audiobook player</b> – illustrated cover, chapters, offline download
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="docs/screenshots/export-studio.webp" width="380" alt="Export Studio: chapter text, multi-voice audio and illustrations"><br>
+      <b>Export Studio</b> – per-chapter text, audio and scene illustrations with character and location tags
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="docs/screenshots/whiteboard.webp" width="380" alt="Whiteboard: finished story with chapters"><br>
+      <b>Whiteboard</b> – a story developed in conversation, 15 chapters
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="docs/screenshots/mira-cards.webp" width="380" alt="Mira Cards hub"><br>
+      <b>Mira Cards</b> – daily pack, collection, magic dust
+    </td>
+  </tr>
+</table>
+</div>
+
+<div align="center">
+<table>
+  <tr>
+    <td align="center" valign="top">
+      <img src="docs/screenshots/audiobook-player-mobile.webp" width="240" alt="Audiobook player on a phone"><br>
+      <b>Audiobook player</b> on a phone
+    </td>
+    <td align="center" valign="top">
+      <img src="docs/screenshots/mira-cards-mobile.webp" width="240" alt="Mira card collection on a phone"><br>
+      <b>Mira Cards</b> collection on a phone
+    </td>
+  </tr>
+</table>
+</div>
 
 ## Architecture
 
