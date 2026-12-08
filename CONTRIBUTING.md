@@ -19,6 +19,8 @@ new snapshot replaces the previous one.
   repository, credited to you with a `Co-authored-by` trailer in the next snapshot, and the pull request
   is then closed with a link to that commit.
 - **Forks are the way to build on it.** Nothing here depends on the private repository.
+- **What changed** since the public release is listed in [CHANGELOG.md](CHANGELOG.md); entries are
+  written when a change is taken over, so contributors don't need to edit it.
 
 ## Running the checks
 
